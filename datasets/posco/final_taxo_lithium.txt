@@ -1,0 +1,1231 @@
+Label: battery
+Dimension: lithium
+Description: Lithium resource extraction and manufacturing is the process of producing lithium compounds from various sources that contain lithium, such as lithium ores (spodumene, lepidolite, etc.), brines (continental, geothermal, oilfield brines), and clay resources. The main objective of this process is to convert lithium into compound forms like lithium carbonate (Li₂CO₃), lithium hydroxide (LiOH), lithium chloride (LiCl), and lithium metal to meet the high demand in the electric vehicle and battery industries. Related patents focus on methods of efficiently extracting lithium through various processes such as physical and chemical separation, evaporation, leaching, and electrochemical separation. For instance, there are methods of mixing organic solvents to extract lithium from brine, generating lithium eluate solutions using ion exchange reactors, and manufacturing lithium hydroxide through multi-stage filtration systems. Additionally, techniques for mixing, crushing, and surface modification for producing active materials for lithium secondary batteries are also included. Such technologies maximize the purity and efficiency of lithium and contribute to improving productivity through customized processes based on resource characteristics. This classification includes innovations in lithium resource extraction and battery material manufacturing but excludes the production of completed lithium-ion batteries or non-commercial uses of lithium resources.
+Level: 0
+Source: Initial
+# of Papers: 1887
+Example Papers: [(0, 'Electrochemical cell, e.g., solid-state battery, comprises solid-state electrolyte, anode, and interfacial layer between the solid-state electrolyte and the anode, where interfacial layer comprises lithium metal sulfide'), (1, 'Lithium-metal negative electrode used in lithium-metal liquid-electrolyte electrochemical cell, comprises negative-electrode base layer comprising base-layer metal including aluminum and titanium, protection layer arranged on and supported by negative-electrode base layer'), (2, 'Silicon nanostructure-based anode used for lithium-ion battery for e.g. portable electronics, toys and cars, consists of composite of amorphous polysilicon or crystalline silicon-containing films having preset thickness')]
+----------------------------------------
+Children:
+     Label: lithium_upstream_process
+     Dimension: lithium
+     Description: The Lithium Upstream Process technology refers to the process of extracting and refining lithium from lithium ore (hard rock type) or brine resources, serving as a precursor stage for the production of lithium carbonate (Li₂CO₃) or lithium hydroxide (LiOH) for batteries. The hard rock upstream process primarily involves mining lithium-containing ores such as spodumene and lepidolite, followed by processes such as crushing, grinding, classification, and flotation (or magnetic separation) to produce concentrates. These concentrates are then treated using either the Acid Roast Method or Lime Roast Method to produce lithium sulfate (Li₂SO₄) solutions. The brine upstream process involves pumping lithium-containing brine from underground, concentrating it at large-scale evaporation ponds, removing impurities (such as Na, Ca, Mg, SO₄, etc.), and converting it into lithium compounds through carbonation, re-dissolution, and compositional transformation. Recently, efforts to enhance recovery rates and reduce climate and location dependency have spread with the application of Direct Lithium Extraction (DLE) technology. The core objective of the lithium upstream process is to produce high-purity intermediates (such as lithium sulfate and lithium chloride) from low-grade ore or brine to supply the downstream process (lithium salt conversion and crystallization). The hard rock method has lower initial investment costs and quicker market response but is associated with high mining and energy costs and greater environmental burden. In contrast, the brine method has lower operating costs and allows for by-product recovery, but the recovery rate is low, around 10-20%, and requires large evaporation ponds and extended concentration times. Overall, the lithium upstream process provides the foundational key pre-treatment technology for battery-grade lithium compound production by applying optimized mining, concentration, and refining techniques depending on the form and grade of lithium resources. In the future, the introduction of high-efficiency and low-environmental-impact processes (such as DLE, wastewater recycling, and energy-saving roasting technologies) is expected to be crucial for securing competitiveness.
+     Level: 1
+     Source: Initial
+     # of Papers: 7
+     Example Papers: [(817, 'Extracting lithium from black powder involves pre-slurrying battery black powder with waste acid and waste water, adding slurry into dissolving reaction kettle, adding sulfuric acid to fully dissolve, and adding black powder to slurrying liquid'), (959, 'Extracting lithium from phosphorus-containing clay type lithium ore, comprises e.g. performing leaching on acidified roasted sand to obtain leaching ore slurry, performing first impurity removal and performing solid-liquid separation'), (960, 'Selectively leaching lithium from clay-type lithium ore for lightweight alloy, involves crushing and grinding clay-type lithium ore, calcining, and mixing with water and water-soluble fluorine salt for leaching')]
+     ----------------------------------------
+     Children:
+          Label: lithium_upstream_ore
+          Dimension: lithium
+          Description: Lithium Upstream-Ore technology involves the extraction and purification of lithium from hard rock ores, such as spodumene and lepidolite, as well as ore resources like clay and jadarite. Traditional resources like spodumene are known for their high lithium content (up to 8%) and established processing methods; however, there has been active development of extraction technologies for non-traditional hard rock ores and clay resources, such as lepidolite, petalite, and jimbaldite, to diversify supply chains. The general stages of ore upstream processing consist of crushing/flotation, calcination, leaching, and refining. The sulfuric acid method is primarily used for spodumene, where it is mixed with sulfuric acid after high-temperature calcination to alter its crystal structure. In contrast, lepidolite and clay minerals can extract lithium without calcination, or under relatively lower temperatures due to their layered silicate structure. The advantages of this technology include shorter production times compared to brine sources, less climate influence, and relatively lower capital expenditures (CAPEX), allowing for flexible responsiveness to market demand. Notably, clay or jadarite have softer properties compared to rocks, presenting potential for energy savings in beneficiation processes like crushing. However, there are drawbacks, such as high energy consumption and operating expenses (OPEX) during ore mining and high-temperature processing, leading to significant amounts of tailings and slag that pose environmental burdens. Additionally, non-traditional ores have lower lithium grades compared to spodumene, necessitating more precise impurity removal and process optimization. Recently, the focus of ore upstream processing has been on developing environmentally friendly extraction processes, such as low-temperature processes and the use of NaOH. Overall, lithium upstream-ore technology is a key technology that extends from a spodumene-centric focus to include non-traditional ores and clay resources, securing a stable supply of lithium for batteries. The critical factors for future commercialization will be improving recovery rates from low-grade ores, enhancing energy efficiency, and increasing profitability through the valorization of by-products produced during the process, such as feldspar and calcium silicate.
+          Level: 2
+          Source: Initial
+          ----------------------------------------
+          Children:
+               Label: spodumene_processing
+               Dimension: lithium
+               Description: Lithium spodumene processing technology is a fundamental processing technique aimed at securing precursors of lithium compounds used in downstream processes, utilizing spodumene (lithium aluminum silicate), a representative hard rock lithium mineral. Spodumene is the most widely used lithium ore globally, establishing itself as a key raw material in the current lithium industry due to its relatively high lithium content and stable supply. Spodumene processing generally begins with mining, followed by crushing and classification, and then proceeds to flotation or magnetic separation to produce concentrated spodumene with enhanced lithium grade. The goal of this stage is to separate lithium-bearing minerals from unwanted gangue minerals such as quartz and feldspar, thereby improving efficiency in subsequent processes. Since the spodumene concentrate obtained from beneficiation has low chemical reactivity, it undergoes a calcination process where the mineral's crystal structure is altered through high-temperature treatment. During this process, the dense α-spodumene structure is converted into the more reactive β-spodumene structure, enabling lithium to be chemically extracted more easily. After calcination, a leaching process utilizing sulfuric acid is predominantly applied. Sulfuric acid is reacted with β-spodumene to produce a lithium sulfate solution, which is then purified through solid-liquid separation and impurity removal processes. The resulting lithium sulfate solution is the final product of the upstream process, which is subsequently converted into lithium compounds for batteries, such as lithium carbonate or lithium hydroxide, in the downstream process. Although alternative processes, such as lime methods, are applied in some cases, the sulfuric acid method is the most widely utilized in the industry. The most notable feature of spodumene-based upstream processes is their shorter processing time and higher lithium recovery rates compared to brine-based lithium production methods, allowing for a rapid response to changes in market demand. However, high energy consumption due to mining and high-temperature calcination, along with the large amounts of tailings and slag generated during the beneficiation process, remain challenges to be addressed. Consequently, recent efforts have been made to optimize process conditions for energy savings in calcination, utilize low-grade ores, and develop resource recycling technologies that repurpose by-products for construction materials. Overall, spodumene processing technology currently constitutes the core of the global lithium supply chain and is expected to evolve towards not only simple lithium extraction but also improvements in energy efficiency, reduction of environmental burdens, and utilization of by-products in the future.
+               Level: 3
+               Source: Initial
+               ----------------------------------------
+               Label: lepidolite_processing
+               Dimension: lithium
+               Description: The lithium - hydrometallurgical processing technology of lepidolite, a non-traditional hard rock lithium mineral, involves processing lepidolite (a mica group lithium ore) as raw material to secure lithium compound precursors. Lepidolite has a layered silicate structure and an average lithium content of about 3.0-4.1%, which is lower compared to spodumene; however, it is characterized by its relatively wide distribution and some physical properties similar to clay minerals. The lepidolite processing process fundamentally follows the common flow of hard rock ore hydrometallurgy, including stages of crushing, concentration, leaching, and refining, but the process conditions are designed differently due to variations in mineral structure and reaction characteristics. First, the mined ore undergoes crushing and classification to control particle size, followed by concentration of lithium-containing minerals through flotation and other beneficiation processes. However, lepidolite has a lower grade compared to spodumene and contains a lot of mica, thus requiring more ore to secure the same amount of lithium production, resulting in relatively high amounts of tailings and slag. In the subsequent stages, lepidolite is known to enable lithium extraction through acid leaching without calcination due to its mineral structure. Accordingly, some processes optimize conditions to skip the calcination step or simplify it under low-temperature conditions, thereby reducing energy consumption and carbon emissions. In the leaching process, sulfuric acid is primarily used to leach lithium into a lithium sulfate solution, which is then purified through solid-liquid separation and impurity removal to secure a lithium-containing solution as the output of the hydrometallurgical process. The advantages of lepidolite-based hydrometallurgy lie in its potential for energy savings due to the possibility of reducing the calcination process and diversifying lithium supply sources through the utilization of non-traditional resources. On the other hand, the increase in processing volume due to low ore grade, the complexity of the leaching and refining processes from impurity components (such as aluminum and potassium), and the issue of handling large amounts of tailings and slag act as technical and economic burdens. To overcome these limitations, recent efforts have been focused on optimizing leaching conditions, developing selective impurity removal technologies, and utilizing byproducts as construction materials through resource circulation process technologies. Overall, lepidolite processing technology is seen as a means to complement spodumene-centered lithium hydrometallurgy, possessing both potential for energy efficiency improvement and process simplification; however, securing economic viability due to low grade remains a key challenge for commercialization. With the anticipated increase in lithium demand and the growing scarcity of high-grade ores, the strategic importance of lepidolite processing technology is expected to gradually expand.
+               Level: 3
+               Source: Initial
+               ----------------------------------------
+               Label: lithium_clay_processing
+               Dimension: lithium
+               Description: Lithium clay/other processing technology is a hydrometallurgical technology that secures lithium compound precursors using clay-type lithium minerals such as Hectorite and Illite, as well as other non-traditional hard rock ores as raw materials. Clay-type ores have a very low lithium content of about 0.2-0.4%, but they easily break down in water due to their sedimentary properties and apply similar processes to hard rock development methods, excluding the crushing process. Although commercial processing methods for clay-type lithium have not been fully developed yet, a recent low-temperature sintering process utilizing hydrogen sulfate and sulfates as additives has been developed, achieving a high lithium leaching rate of over 85% without the introduction of strong acids. This process recovers lithium through water leaching after sintering at relatively low temperatures of 350-750℃, while reducing the acidity of the leachate to prevent equipment corrosion and reduce subsequent process costs. The key challenge in clay/other ore processing is to secure economic viability due to extremely low grades and the issue of processing large amounts of tailings. However, as the scarcity of high-grade lithium resources increases in the future, the strategic importance of technologies utilizing these low-grade resources is expected to gradually expand.
+               Level: 3
+               Source: Initial
+               ----------------------------------------
+          ----------------------------------------
+          Label: lithium_upstream_brine
+          Dimension: lithium
+          Description: Lithium Upstream-Brine technology is a pretreatment process that uses lithium-containing brine as a raw material to produce intermediate products such as lithium carbonate (Li₂CO₃) and lithium hydroxide through concentration and purification processes. Brine resources are primarily sourced from the lithium triangle in South America (Chile, Argentina, Bolivia) and geothermal/oil field brines, with process design varying according to lithium content and impurity composition. The representative methods are categorized into evaporation method and DLE (Direct Lithium Extraction). The evaporation method is a traditional process that involves the long-term (12 to 18 months) evaporation and concentration of brine in large solar evaporation ponds to increase lithium concentration, followed by the removal of impurities (such as Na, K, Mg, Ca) and the subsequent carbonation and crystallization. This method has a simple setup and low operating costs (OPEX), but it is highly dependent on climate and location, with recovery rates limited to 40-50%. DLE is a technology that selectively extracts lithium and includes methods such as adsorption, ion exchange, membrane separation, electrochemical processes, and solvent extraction. The adsorption method uses alumina and titanium-based adsorbents to selectively capture and desorb lithium, while ion exchange uses strong acidic cation exchange resins to remove impurities. The membrane method simultaneously performs concentration and purification utilizing nanofiltration and reverse osmosis, and the electrochemical method separates lithium ions through electrolysis and electrodialysis. The solvent extraction method selectively elutes lithium using organic solvents. DLE boasts recovery rates exceeding 80-90%, excellent impurity removal efficiency, and lower climate dependence, reducing production time, but it involves high initial investment costs (CAPEX) and process complexity, with some technologies still in early commercialization stages. Recently, the DLE-Pond hybrid method has emerged, which involves pre-concentrating brine using evaporation ponds before recovering high-purity lithium via DLE, achieving both production volume control and cost reduction. Moreover, there is a trend toward establishing modular DLE platforms and post-process collaboration systems to develop customized production systems that can accommodate various brine raw materials. In conclusion, lithium upstream-brine technology is a key pretreatment technology for producing high-purity lithium intermediates from low-concentration, high-impurity brine. For future competitiveness, high-recovery, low-energy DLE technologies, hybrid concentration systems, and byproduct recycling will be essential.
+          Level: 2
+          Source: Initial
+          ----------------------------------------
+          Children:
+               Label: lithium_evaporation_and_concentration_method
+               Dimension: lithium
+               Description: The evaporation method is a traditional process that utilizes solar energy to evaporate and concentrate saline water in large evaporation ponds over a long period (12 to 18 months) to increase lithium concentration, followed by the removal of impurities (such as Na, K, Mg, Ca, etc.) and carbonation/crystallization. This method features simple equipment and low operating costs (OPEX), but it has a high dependence on climate and location, and the recovery rate is limited to around 40-50%.
+               Level: 3
+               Source: Initial
+               ----------------------------------------
+               Label: lithium_salts_dle
+               Dimension: lithium
+               Description: DLE is a technology for the selective extraction of lithium, which includes methods such as Adsorption, Ion Exchange, Membrane Separation, Electrochemical Process, and Solvent Extraction. The adsorption method selectively collects and desorbs lithium using alumina and titanium-based adsorbents, while the ion exchange method removes impurities through strong acid cation exchange resins. The membrane method performs concentration and purification simultaneously by utilizing nanofiltration and reverse osmosis, and the electrochemical method separates lithium ions through electrolysis and electrodialysis. The solvent extraction method selectively elutes lithium using organic solvents. DLE has a high recovery rate of over 80-90%, excellent impurity removal efficiency, and low climate dependence, which can shorten the production period; however, it has high initial investment costs (CAPEX) and process complexity, and some technologies are still in the early stages of commercialization. Recently, the DLE-Pond hybrid method has emerged, which concentrates brine in advance using evaporation ponds and then recovers high-purity lithium through DLE, achieving both production volume control and cost reduction. Additionally, there is a trend to establish a modular DLE platform and a post-process collaborative system to develop customized production systems that respond to various brine feedstocks.
+               Level: 3
+               Source: Initial
+               ----------------------------------------
+          ----------------------------------------
+     ----------------------------------------
+     Label: lithium_downstream_process
+     Dimension: lithium
+     Description: The Lithium Downstream Process technology refers to the process of manufacturing final lithium products from intermediates (lithium sulfate, lithium phosphate, lithium chloride, lithium metal, etc.) or byproducts obtained during the upstream process. The primary goal of the downstream process is to produce battery-grade lithium carbonate (Li₂CO₃) or lithium hydroxide (LiOH), passing through stages of chemical conversion, purification, and crystallization according to the product's application. The lithium sulfate (Li₂SO₄) solution produced from ore-based upstream processes is converted into lithium carbonate through carbonation reactions or into lithium hydroxide via causticization reactions. In this process, auxiliary materials such as Na₂CO₃ and Ca(OH)₂ are used, and purification technologies such as filtration, washing, ion exchange, and bipolar electrodialysis (BPED) are applied to remove impurities (Na, K, Mg, Ca, Fe, etc.). In the brine-based downstream process, concentrated brine after impurity removal is carbonated to crystallize lithium carbonate, or lithium hydroxide is produced directly through BPED. The core of the downstream process is to ensure high purity of the products and to improve process efficiency. Battery-grade lithium compounds must have impurity levels reduced to below ppm levels, necessitating multi-stage purification and crystallization processes. Existing methods are limited by high usage of auxiliary materials and significant waste generation (Na₂SO₄, CaCO₃, etc.), leading to high costs and environmental burdens. Recently, technologies have been developed to minimize the use of auxiliary materials, recycle waste, and recover and reuse byproducts (sulfuric acid, phosphoric acid, etc.) to reduce costs. Overall, the lithium downstream process constitutes the final manufacturing stage that converts intermediates produced from the upstream process into high-purity lithium products for various industries such as batteries, ceramics, and lubricants, and is a critical technology that influences product quality and production costs. To secure competitiveness in the future, low-energy, low-waste conversion technologies, high-efficiency purification and crystallization systems, and the utilization of byproducts in a circular manner are essential.
+     Level: 1
+     Source: Initial
+     # of Papers: 17
+     Example Papers: [(305, 'Large-width ultra-thin metal lithium belt preparation device comprises unreeling device fixed on side of base material back roller, base material on unreeling device wound on rolling device'), (327, 'Dual-face composite lithium belt manufacturing device, has electrode power supply unit connected to composite base, and cathode lithium belt supply part connected with cathode power supply that is matched with electric roller'), (430, 'Composite lithium belt preparing plasma spraying system, has feeding pipe whose end is extended into lithium bath, where feeding pipe is connected with driving pump, and feeding mouth fixed close to plasma torch nozzle')]
+     ----------------------------------------
+     Children:
+          Label: lithium_downstream_lithium_carbonate
+          Dimension: lithium
+          Description: The Lithium Downstream – Lithium Carbonate technology is a downstream process that converts and refines lithium intermediate products (e.g., lithium sulfate solution, lithium chloride solution, low-purity lithium carbonate, etc.) produced in upstream processes into battery-grade high-purity lithium carbonate (Li₂CO₃). The core of this process is to remove impurities (such as Mg, Ca, Na, K, B, Fe, etc.) contained in low-purity lithium carbonate (Technical Grade, TG) or lithium solutions, while controlling particle size, crystal form, and purity to stably produce lithium carbonate that meets the specifications for secondary battery cathode materials (Battery Grade). The typical Lithium Downstream – Lithium Carbonate technology consists of carbonation, purification, and crystallization stages. The precipitation method, which involves adding sodium carbonate (Na₂CO₃) to lithium solutions to precipitate lithium carbonate, is the most commonly used method, forming the mainstream of commercial processes due to its advantages of low energy consumption and process complexity. However, to secure battery-grade quality, it typically requires two or more steps of re-dissolution and re-precipitation (double purification), which can lead to increased costs and scaling issues. Consequently, recent technological developments are focused on enhancing precipitation efficiency and simplifying purification stages through improved mixing uniformity, reaction control using CO₂ gas injection, and optimization of stirring, temperature, and concentration conditions. To achieve high purity, processes such as filtration, washing, re-dissolution, and crystallization are applied following precipitation, along with auxiliary purification techniques such as solvent extraction, ion exchange, and bipolar electrodialysis (BPED) as needed. Through these processes, low-purity lithium carbonate (with a purity of around 90-95%) can be converted into high-purity lithium carbonate (above 99.5%), and controlling crystal size and shape ensures suitability for battery processes. Furthermore, recently, resource-recycling processes that reclaim high-purity lithium carbonate by recycling residues or deposits generated during the lithium carbonate manufacturing process have gained attention. In summary, the Lithium Downstream – Lithium Carbonate technology is a key downstream process that determines the added value of products through the conversion from low-purity to high-purity, assessed as a critical factor for commercial competitiveness due to the expansion of the battery market, which involves cost reduction in purification, scaling suppression, and simplification and continuous improvement of processes. In this regard, the following subsequent questions may also be helpful.
+          Level: 2
+          Source: Initial
+          # of Papers: 1
+          Example Papers: [(826, 'Preparing high-purity lithium carbonate used in preparing lithium ion battery, involves dissolving lithium iron phosphate and sodium hypochlorite into water, obtaining mixed solution, stirring and performing solid-liquid separation to obtain filtrate, adding sodium carbonate, and circularly heating')]
+          ----------------------------------------
+          Label: lithium_hydroxide_manufacturing
+          Dimension: lithium
+          Description: Lithium-hydrothermal-hydroxide lithium (LiOH) technology is an advanced conversion process that uses lithium sulfate (LS) or lithium phosphate (LP), which are intermediates in the upper stream, as raw materials to produce battery-grade high-purity lithium hydroxide, essential for high-performance high-nickel cathode materials. The core of this technology is Bipolar Membrane Electrodialysis (BPED), which selectively separates lithium ions through electric energy, achieving ultra-high purity products with impurity levels reduced to one-third of the conventional methods. Notably, the process incorporates a resource recycling structure that minimizes waste generation by reusing the sulfuric or phosphoric acid produced within the system and secures both process shortening and economic viability through a direct conversion method that omits the lithium carbonate intermediate step. Ultimately, achieving over 80% lithium recovery rate and high-quality stability is assessed as a key factor influencing commercialization competitiveness in the global high-end battery materials market.
+          Level: 2
+          Source: Initial
+          # of Papers: 2
+          Example Papers: [(599, 'Preparing pure-phase titanium lithium phosphate electrolyte, comprises wet ball milling lithium hydroxide monohydrate, titanium oxide, ammonium phosphate, aluminum oxide and polyol retarder to obtain mixed raw material, and sieving'), (610, 'Making lithium phosphate-based solid electrolyte, involves preparing precursor solution including e.g. lithium and phosphate compounds, forming intermediate by performing hydrothermal reaction on the solution, and crystallizing intermediate')]
+          ----------------------------------------
+          Label: lithium_halve_process_lithium_sulfide
+          Dimension: lithium
+          Description: The lithium‑hydrothermal‑lithium sulfide (Li₂S) technology is a conversion and purification process for producing high-purity lithium sulfide from lithium salts/compounds. Lithium sulfide is a key raw material for the synthesis of sulfide-based solid electrolytes, and higher purity enhances ionic conductivity and synthesis quality, thereby influencing the performance and stability of all-solid-state batteries. The industry aims for a target purity of 99.99%, with particle size control and uniformity being key technical challenges. The solvent method involves mixing lithium hydroxide with an organic solvent and injecting hydrogen sulfide (H₂S) gas to produce lithium sulfide, allowing for the production of high-purity products at levels of 99.995%. However, addressing the toxicity issues of solvents and gases is necessary. The high-temperature gas-solid sintering method manufactures lithium sulfide by reacting lithium and sulfur compounds in a high-temperature gaseous atmosphere, enabling process time reduction and continuous production, but key factors include ensuring particle uniformity and reaction control. The carbo-thermal reduction method involves reacting metal oxides with carbon at high temperatures to remove oxygen and obtain lithium sulfide, allowing the use of low-grade raw materials, though cost-saving technologies for high-temperature processes are required. In summary, the lithium‑hydrothermal‑lithium sulfide technology is a crucial downstream process that maximizes the performance of all-solid-state batteries through quality, purity, and particle control of the solid electrolyte raw materials. The realization of cost reduction and environmentally friendly processes is assessed as the key to competitive advantage in the future.
+          Level: 2
+          Source: Initial
+          # of Papers: 1
+          Example Papers: [(614, 'Producing lithium halide used for producing sulfide solid electrolyte, involves performing mixed heat treatment step of mixing lithium sulfide and ammonium halide and heating')]
+          ----------------------------------------
+          Label: lithium_metal_production
+          Dimension: lithium
+          Description: Lithium-hydrothermal-metallic lithium (Li-metal) technology is a conversion process that manufactures metallic lithium using lithium salts or lithium compounds (e.g., lithium carbonate (Li₂CO₃), lithium chloride (LiCl), lithium hydroxide (LiOH)) as raw materials. Metallic lithium is regarded as a key raw material in advanced energy materials such as secondary battery anodes and solid electrolyte batteries. A representative manufacturing method is the electrolysis of molten salts, where high-purity lithium salts (LiCl, Li₂CO₃, etc.) are melted at high temperatures and lithium metal is extracted through electrolysis. Recently, a process has been developed that uses lithium carbonate as a feedstock and electrolyzes it in a LiCl-KCl molten salt, which can reduce raw material costs and energy consumption compared to existing LiCl-based processes, while improving current efficiency to around 80-90%. Additionally, the introduction of environmentally friendly solvents (such as ethanol) in wet metallurgy and closed-loop processes is enhancing the sustainability of high-purity LiCl purification and metallic lithium production. The advantages of metallic lithium manufacturing technology include the production of high-purity products, improved process energy efficiency, and diversification of raw materials (such as lithium carbonate and lithium hydroxide); however, challenges such as energy consumption due to high-temperature processes, the hygroscopic nature of LiCl, and handling difficulties have been identified as technical issues. Recently, process innovations through low-temperature electrolysis, raw material purification optimization, and waste reduction have strengthened the commercialization competitiveness of metallic lithium. Overall, the metallic lithium hydrothermal process is evaluated as a key conversion technology that determines cost competitiveness and quality stability in the next-generation battery materials market.
+          Level: 2
+          Source: Initial
+          # of Papers: 7
+          Example Papers: [(305, 'Large-width ultra-thin metal lithium belt preparation device comprises unreeling device fixed on side of base material back roller, base material on unreeling device wound on rolling device'), (430, 'Composite lithium belt preparing plasma spraying system, has feeding pipe whose end is extended into lithium bath, where feeding pipe is connected with driving pump, and feeding mouth fixed close to plasma torch nozzle'), (3406, 'Method of producing microporous lithium foil for lithium ion battery used in e.g. aerospace field, involves coating lithium liquid mixed with inert gas on cooled substrate by coating, and continuously moving substrate to obtain continuous lithium foil strip')]
+          ----------------------------------------
+          Label: other_lithium_downstream
+          Dimension: lithium
+          Description: The Other Lithium Downstream technology refers to the application technologies that manufacture new lithium products using non-traditional resources such as lithium process by-products or wastewater, in addition to the major lithium products. For example, this includes recovering lithium compounds such as lithium carbonate (Li₂CO₃) or lithium hydroxide (LiOH) from wastewater, sludge, or residual solutions generated during lithium processing, or modifying the residual slag after lithium extraction to be used as construction materials such as concrete admixtures. Recently, technologies have been developed that utilize a bipolar membrane electrodialysis (BPED) process to simultaneously capture carbon dioxide (CO₂) while selectively concentrating and recovering lithium ions to continuously produce high-purity lithium carbonate. Moreover, resource recycling processes that recover valuable metals such as magnesium and calcium phosphate at high purity from lithium process by-products are also being commercialized. These technologies play an important role in reducing process waste, maximizing resource efficiency, and achieving eco-friendly material use, thereby enhancing the sustainability and cost competitiveness of the lithium industry. In summary, Other Lithium Downstream technologies are assessed as key applied conversion technologies for creating added value in lithium production and realizing sustainable resource recycling.
+          Level: 2
+          Source: Initial
+          # of Papers: 4
+          Example Papers: [(809, 'Purifying and removing impurities from lithium iron phosphate anode waste leaching liquid, comprises e.g. adding acid solution with alkali, using resin to remove calcium and magnesium, heating impurity removing liquid, adding trisodium phosphate solution, reacting and washing crude lithium phosphate'), (841, 'Preparing lithium dihydrogen phosphate from waste lithium iron phosphate battery powder, involves adding waste lithium iron phosphate battery powder into de-ionized water, adding phosphoric acid solution, stirring, filtering and adding hydrogen peroxide to lithium-containing filtrate'), (3028, 'Nickel-containing hydroxide powder useful for producing lithium-nickel composite oxide, comprises at least nickel as constituent element')]
+          ----------------------------------------
+     ----------------------------------------
+     Label: lithium_electrode_materials
+     Dimension: lithium
+     Description: This cluster encompasses various materials used for lithium electrodes in different battery systems, focusing on their composition and applications.
+     Level: 1
+     Source: width
+     # of Papers: 637
+     Example Papers: [(1, 'Lithium-metal negative electrode used in lithium-metal liquid-electrolyte electrochemical cell, comprises negative-electrode base layer comprising base-layer metal including aluminum and titanium, protection layer arranged on and supported by negative-electrode base layer'), (2, 'Silicon nanostructure-based anode used for lithium-ion battery for e.g. portable electronics, toys and cars, consists of composite of amorphous polysilicon or crystalline silicon-containing films having preset thickness'), (3, 'Lithium cell used for lithium metal battery, comprises electrolyte material, cathode structure arranged on one side of electrolyte material, cathode structure including cathode electrode and cathode current collector, and anode structure arranged on opposite side of electrolyte material')]
+     ----------------------------------------
+     Children:
+          Label: silicon_based_lithium_electrode_materials
+          Dimension: lithium
+          Description: This cluster focuses on various silicon-based materials utilized for lithium electrode applications, emphasizing their structural and electrochemical properties.
+          Level: 2
+          Source: depth
+          # of Papers: 128
+          Example Papers: [(2, 'Silicon nanostructure-based anode used for lithium-ion battery for e.g. portable electronics, toys and cars, consists of composite of amorphous polysilicon or crystalline silicon-containing films having preset thickness'), (4, 'Making anode for electrochemical energy storage device, involves mixing silicon particles and at least one polymer to form mixture, coating mixture onto copper current collector to form coated copper current collector and subjecting coated copper current collector to temperature treatment'), (6, 'Energy storage device electrode, comprises silicon substrate with one or more trenches, each of trenches has trench base with electrically active surface with electrically insulated sidewalk and field regions, active silicon surface')]
+          ----------------------------------------
+          Children:
+               Label: silicon_carbon_negative_electrode_materials
+               Dimension: lithium
+               Description: This cluster focuses on various silicon-carbon composite materials specifically designed for use as negative electrodes in lithium batteries, highlighting their structural and electrochemical performance.
+               Level: 3
+               Source: depth
+               # of Papers: 26
+               Example Papers: [(37, 'Method for preparing silicon-carbon cathode material used in lithium-ion battery, by soaking silicon source in catalyst solution, filtering, mixing with lithium hydroxide, pyrolyzing at high temperature in mixed gas atmosphere, mixing precursor and solid carbon source, granulating and carbonizing'), (49, 'Silicon-carbon composite material comprises core comprising silicon-carbon material, where silicon-carbon material comprises porous carbon, part of porous carbon embedded with graphene, and part of porous carbon filled with nano-silicon'), (55, 'Preparing silicon-carbon cathode material useful for lithium-ion battery comprises mixing, stirring and heating asphalt, metal powder and pore-forming agent, cooling and crushing, grinding, performing chemical vapor deposition cooling and grinding uniformly')]
+               ----------------------------------------
+               Label: silicon_nanostructure_anodes
+               Dimension: lithium
+               Description: This cluster encompasses innovative silicon nanostructured materials designed for enhancing the performance of lithium battery anodes, focusing on their unique properties and advantages.
+               Level: 3
+               Source: depth
+               # of Papers: 3
+               Example Papers: [(2, 'Silicon nanostructure-based anode used for lithium-ion battery for e.g. portable electronics, toys and cars, consists of composite of amorphous polysilicon or crystalline silicon-containing films having preset thickness'), (3405, 'Sub-nanostructure silicon negative electrode material useful in preparation of lithium batteries comprises graphene/amorphous carbon substrate loaded with sub-nanometer structure silicon grains and carbon/silicon carbide composite material layer'), (3549, 'Manufacture of silicon nanowires used for forming electrode, involves using laser to perform surface remelting treatment on aluminum silicon alloy, separating remelted layer on surface of aluminum silicon alloy, and grinding remelted layer')]
+               ----------------------------------------
+               Label: silicon_based_composite_electrode_materials
+               Dimension: lithium
+               Description: This cluster includes various composite electrode materials based on silicon, emphasizing their applications in lithium battery technology for improved performance.
+               Level: 3
+               Source: depth
+               # of Papers: 27
+               Example Papers: [(9, 'Composition of matter used as electrode in electrochemical cell e.g., electrochemical cell, fuel cell, or lithium-ion battery, comprises composite comprising reduced compound, where reduced compound comprises particles, particles comprises grain embedded in silicon dioxide, grain comprises silicon'), (79, 'Coated cathode material useful for cathode sheet of battery comprises first coating layer provided on surface of inner core, second coating layer provided on surface of first coating layer away from inner core, where first coating layer comprises conductive polymer material'), (132, 'Anode material useful in secondary for electrical device comprises porous carbon base and composite material containing carbon-silicon-oxygen bonds and silicon-silicon bonds distributed in pores of porous carbon base')]
+               ----------------------------------------
+               Label: silicon_lithium_negative_electrode_materials
+               Dimension: lithium
+               Description: This cluster focuses on silicon-based materials specifically engineered for lithium negative electrodes, aiming to enhance battery efficiency and lifespan.
+               Level: 3
+               Source: depth
+               # of Papers: 86
+               Example Papers: [(4, 'Making anode for electrochemical energy storage device, involves mixing silicon particles and at least one polymer to form mixture, coating mixture onto copper current collector to form coated copper current collector and subjecting coated copper current collector to temperature treatment'), (6, 'Energy storage device electrode, comprises silicon substrate with one or more trenches, each of trenches has trench base with electrically active surface with electrically insulated sidewalk and field regions, active silicon surface'), (17, 'Manufacture of material for anode, involves coating several core structures comprising silicon particles with sol-gel solution comprising vanadium oxide and thermal treating partially coated core structures and coating core-shell structures with sol-gel solution and thermal treating')]
+               ----------------------------------------
+          ----------------------------------------
+          Label: lithium_metal_electrode_materials
+          Dimension: lithium
+          Description: This cluster encompasses various lithium metal materials used for electrodes in lithium batteries, focusing on their performance and interfaces.
+          Level: 2
+          Source: depth
+          # of Papers: 18
+          Example Papers: [(46, 'Lithium metal negative electrode used for lithium metal solid-state battery, comprises lithium metal and solid electrolyte layer comprising lithium-fluorine-chlorine bromide'), (90, 'Three-dimensional negative electrode active material used in negative electrode for all-solid-state lithium-ion battery, comprises three-dimensional framework containing lithium-tin-sulfur containing compound and lithium-silicon compound'), (124, 'Alloying interface protection cathode used in lithium ion all-solid-state battery, comprises current collector, where current collector provided with metal lithium layer, lithium-philic material layer and polymer layer, and polymer layer includes polyvinyl carbonate and ion conductor')]
+          ----------------------------------------
+          Children:
+               Label: solid_state_lithium_metal_electrodes
+               Dimension: lithium
+               Description: This cluster focuses on lithium metal electrodes designed for solid-state battery applications, emphasizing their performance and stability.
+               Level: 3
+               Source: depth
+               # of Papers: 15
+               Example Papers: [(46, 'Lithium metal negative electrode used for lithium metal solid-state battery, comprises lithium metal and solid electrolyte layer comprising lithium-fluorine-chlorine bromide'), (124, 'Alloying interface protection cathode used in lithium ion all-solid-state battery, comprises current collector, where current collector provided with metal lithium layer, lithium-philic material layer and polymer layer, and polymer layer includes polyvinyl carbonate and ion conductor'), (183, 'Solid-state battery e.g. lithium-ion secondary battery has negative electrode layer that has negative electrode current collector and negative electrode active material layer in order in direction from negative electrode layer toward solid electrolyte layer')]
+               ----------------------------------------
+               Label: anti_dendritic_lithium_metal_cathodes
+               Dimension: lithium
+               Description: This cluster encompasses innovative strategies to design lithium metal cathodes that prevent dendrite formation, enhancing battery safety and longevity.
+               Level: 3
+               Source: depth
+               # of Papers: 3
+               Example Papers: [(124, 'Alloying interface protection cathode used in lithium ion all-solid-state battery, comprises current collector, where current collector provided with metal lithium layer, lithium-philic material layer and polymer layer, and polymer layer includes polyvinyl carbonate and ion conductor'), (185, 'Anti-dendritic crystal lithium metal cathode comprises active material layer and control layer arranged on active material layer and contacted with active material layer; where active material layer is lithium metal and/or lithium alloy layer; control layer is three-dimensional network structure'), (3619, 'Negative electrode of lithium battery used for inhibiting lithium dendrites, all-solid-state lithium ion battery used in field of new energy industry, comprises gallium salt located on side of metallic lithium close to solid electrolyte')]
+               ----------------------------------------
+               Label: lithium_metal_composite_materials
+               Dimension: lithium
+               Description: This cluster includes various composite materials that incorporate lithium metal for improved electrochemical properties and performance in batteries.
+               Level: 3
+               Source: depth
+               # of Papers: 2
+               Example Papers: [(395, 'Negative electrode layer used for all-solid secondary battery, comprises negative current collector and negative active material layer comprising lithium metal composite comprising lithium metal and inorganic negative active material'), (3662, 'Preparing high rate lithium metal composite cathode useful in solid-state battery, comprises dissolving polyvinylidene fluoride in N,N dimethylformamide, coating, drying and peeling off film layer, performing electric polarization treatment, cutting, covering surface and pressing')]
+               ----------------------------------------
+               Label: three_dimensional_negative_electrode_materials
+               Dimension: lithium
+               Description: This cluster focuses on the development of three-dimensional structures for lithium metal negative electrodes, aimed at improving capacity and conductivity.
+               Level: 3
+               Source: depth
+               # of Papers: 1
+               Example Papers: [(90, 'Three-dimensional negative electrode active material used in negative electrode for all-solid-state lithium-ion battery, comprises three-dimensional framework containing lithium-tin-sulfur containing compound and lithium-silicon compound')]
+               ----------------------------------------
+               Label: modified_lithium_metal_electrodes
+               Dimension: lithium
+               Description: This cluster investigates various modifications to lithium metal electrodes to enhance their electrochemical performance and stability in batteries.
+               Level: 3
+               Source: depth
+               # of Papers: 3
+               Example Papers: [(3333, 'Negative electrode used in solid battery and electric device, comprises metal lithium and modified layer on surface of metal layer lithium, where modified layer comprises organic matter and non-metal'), (3458, 'Solid-state battery used in electric device, comprises lithium metal sheet, solid electrolyte layer, and modified layer comprising lithium fluoride'), (3853, 'Preparing modified metal lithium cathode material useful in preparing all-solid-state lithium battery, comprises heating mixture of metal lithium and silicon powder, stirring uniformly, and naturally cooling in inert atmosphere glove box')]
+               ----------------------------------------
+          ----------------------------------------
+          Label: composite_lithium_electrode_materials
+          Dimension: lithium
+          Description: This cluster focuses on composite materials that integrate various components for enhanced lithium electrode performance.
+          Level: 2
+          Source: depth
+          # of Papers: 157
+          Example Papers: [(8, 'Nanocomposite used in energy storage device, comprises set of dispersed nanoparticles comprising core and shell and are configured to absorb and release lithium ions, and set of electrically coupled carbon particles'), (9, 'Composition of matter used as electrode in electrochemical cell e.g., electrochemical cell, fuel cell, or lithium-ion battery, comprises composite comprising reduced compound, where reduced compound comprises particles, particles comprises grain embedded in silicon dioxide, grain comprises silicon'), (12, 'Battery comprises separator separating anode and cathode, and lithium electrolyte, where cathode comprising active powder plus binder, active powder does not have atomic layer deposition coating, and anode comprising coated graphite powder and binder')]
+          ----------------------------------------
+          Children:
+               Label: nanocomposite_lithium_electrode_materials
+               Dimension: lithium
+               Description: This cluster focuses on lithium electrode materials that incorporate nanocomposite technologies to enhance performance and efficiency.
+               Level: 3
+               Source: depth
+               # of Papers: 5
+               Example Papers: [(8, 'Nanocomposite used in energy storage device, comprises set of dispersed nanoparticles comprising core and shell and are configured to absorb and release lithium ions, and set of electrically coupled carbon particles'), (65, 'Lithium metal composite cathode based on one-dimensional nanoreactor, prepared by rolling and compounding metal lithium substrate and self-supporting nanofiber (one-dimensional nanoreactor including e.g. core layer including hollow layer dispersed with anion catalyst (lead niobate) and shell layer'), (536, 'Composition used for forming electrode of lithium-ion battery comprises composite material comprising nanocomposite comprising a planar substrate backbone having a curved geometrical structure, and active material forming continuous film')]
+               ----------------------------------------
+               Label: silicon-carbon_composite_lithium_electrode_materials
+               Dimension: lithium
+               Description: This cluster includes lithium electrode materials that utilize silicon and carbon composites for improved electrochemical properties.
+               Level: 3
+               Source: depth
+               # of Papers: 38
+               Example Papers: [(8, 'Nanocomposite used in energy storage device, comprises set of dispersed nanoparticles comprising core and shell and are configured to absorb and release lithium ions, and set of electrically coupled carbon particles'), (12, 'Battery comprises separator separating anode and cathode, and lithium electrolyte, where cathode comprising active powder plus binder, active powder does not have atomic layer deposition coating, and anode comprising coated graphite powder and binder'), (41, 'Graphite-silicon composite material for battery pole component used for battery, comprises porous graphite matrix with distributed carbon nanotube structure, nano-silicon layer, carbon layer and outer coating layer')]
+               ----------------------------------------
+               Label: graphite-based_composite_lithium_electrode_materials
+               Dimension: lithium
+               Description: This cluster encompasses lithium electrode materials that are based on graphite composites, focusing on their structural and conductive properties.
+               Level: 3
+               Source: depth
+               # of Papers: 23
+               Example Papers: [(12, 'Battery comprises separator separating anode and cathode, and lithium electrolyte, where cathode comprising active powder plus binder, active powder does not have atomic layer deposition coating, and anode comprising coated graphite powder and binder'), (41, 'Graphite-silicon composite material for battery pole component used for battery, comprises porous graphite matrix with distributed carbon nanotube structure, nano-silicon layer, carbon layer and outer coating layer'), (231, 'Lithium-aluminum alloy composite graphite cathode material used in cathode plate of lithium-ion battery, comprises graphite inner core and carbon layer coated on outer surface of graphite inner core; the carbon layer has carbonaceous substrate and lithium-aluminum alloy particles')]
+               ----------------------------------------
+               Label: composite_materials_for_lithium_battery_anodes
+               Dimension: lithium
+               Description: This cluster targets composite materials specifically designed for use as anodes in lithium batteries, enhancing capacity and stability.
+               Level: 3
+               Source: depth
+               # of Papers: 113
+               Example Papers: [(8, 'Nanocomposite used in energy storage device, comprises set of dispersed nanoparticles comprising core and shell and are configured to absorb and release lithium ions, and set of electrically coupled carbon particles'), (9, 'Composition of matter used as electrode in electrochemical cell e.g., electrochemical cell, fuel cell, or lithium-ion battery, comprises composite comprising reduced compound, where reduced compound comprises particles, particles comprises grain embedded in silicon dioxide, grain comprises silicon'), (12, 'Battery comprises separator separating anode and cathode, and lithium electrolyte, where cathode comprising active powder plus binder, active powder does not have atomic layer deposition coating, and anode comprising coated graphite powder and binder')]
+               ----------------------------------------
+               Label: lithium-carbon_composite_materials
+               Dimension: lithium
+               Description: This cluster focuses on lithium electrode materials that are composites of lithium and carbon, aimed at improving electrochemical performance.
+               Level: 3
+               Source: depth
+               # of Papers: 4
+               Example Papers: [(19, 'Lithium-carbon composite material used in negative electrode sheet for secondary battery, comprises lithium metal core, protective layer coated on surface of lithium metal core, and porous carbon layer coated on surface of protective layer'), (267, 'Porous carbon composite material used for preparing electrode material, comprises carbon coating layer, and inner core, which comprises porous carbon and lithium metal attached to porous carbon pore wall'), (2881, 'Preparing high-compression lithium iron phosphate-carbon composite material involves mixing uniformly dilute phosphoric acid and iron source, heating to react, reducing to room temperature after reaction finishes, adding lithium source, reacting lithium source with unreacted dilute phosphoric acid')]
+               ----------------------------------------
+          ----------------------------------------
+          Label: manganese_based_lithium_electrode_materials
+          Dimension: lithium
+          Description: This cluster focuses on various manganese-based materials utilized for lithium electrodes, highlighting their electrochemical properties and performance characteristics.
+          Level: 2
+          Source: width
+          # of Papers: 142
+          Example Papers: [(921, 'Preparing lithium doped manganese dioxide-carbon cloth compound with oxygen defect, involves stirring and leaching waste lithium manganate material with mixed solution of hydrogen peroxide solution and acetic acid, and stirring in magnetic stirrer to obtain lithium manganate leaching solution'), (974, 'Preparing spherical lithium-ion battery negative electrode material comprises preparing nickel salt, cobalt and manganese salt mixed aqueous solution, mixing with carbonate solution and ammonium salt aqueous solution, reacting and drying'), (976, 'Lithium-ion battery negative electrode material for preparing lithium-ion batteries that are utilized in electronic product storage i.e. mobile phone, camera, notebook computer and flat computer, comprises lithium-rich ternary composition')]
+          ----------------------------------------
+          Children:
+               Label: lithium_manganese_oxide_negative_electrode_materials
+               Dimension: lithium
+               Description: This cluster focuses on various lithium manganese oxide materials specifically designed for negative electrode applications, highlighting their electrochemical performance and structural properties.
+               Level: 3
+               Source: depth
+               # of Papers: 22
+               Example Papers: [(976, 'Lithium-ion battery negative electrode material for preparing lithium-ion batteries that are utilized in electronic product storage i.e. mobile phone, camera, notebook computer and flat computer, comprises lithium-rich ternary composition'), (980, 'Negative electrode material used for lithium-ion battery, comprises aluminum-doped lithium-nickel-cobalt-manganese composite oxide'), (1013, 'Method for preparing lithium nickel manganese oxide negative electrode material, involves mixing lithium salt, nickel salt and manganese salt, milling lithium- manganese nickel-oxide premixed powder, followed by sintering, annealing and cooling')]
+               ----------------------------------------
+               Label: lithium_manganese_phosphate_negative_electrode_materials
+               Dimension: lithium
+               Description: This cluster encompasses lithium manganese phosphate materials utilized in negative electrode applications, focusing on their electrochemical characteristics and potential for high-performance batteries.
+               Level: 3
+               Source: depth
+               # of Papers: 10
+               Example Papers: [(983, 'Method for preparing lithium manganese iron phosphate composite material i.e. utilized as negative electrode material, involves mixing polyethylene glycol and water, adding phosphoric acid and lithium hydroxide, and adding lithium hydroxide solution'), (1078, 'Method for preparing lithium ion battery negative electrode material, involves weighing lithium and phosphorus compounds, dispersing in solvent, preparing pure phase of lithium manganese phosphate followed by dispersing with carbon source and cooling'), (1147, 'Black talc-derived carbon fluoride coated lithium manganese phosphate negative electrode material for lithium-ion batteries, comprises black talc mineral raw material which is crushed, ball milled, and ultrasonically peeled')]
+               ----------------------------------------
+               Label: lithium_manganese_based_anode_materials
+               Dimension: lithium
+               Description: This cluster includes various lithium manganese-based materials specifically tailored for use as anode electrodes, emphasizing their structural and electrochemical properties.
+               Level: 3
+               Source: depth
+               # of Papers: 92
+               Example Papers: [(974, 'Preparing spherical lithium-ion battery negative electrode material comprises preparing nickel salt, cobalt and manganese salt mixed aqueous solution, mixing with carbonate solution and ammonium salt aqueous solution, reacting and drying'), (1021, 'Preparation of ternary high-capacity lithium battery negative electrode material involves adding nickel-cobalt-manganese precursor to lithium salt solution, spray-drying, dividing obtained product into two portions and successively calcining'), (1049, 'Method for producing cobalt-nickel-manganese lithium battery negative electrode precursor, involves ball-milling manganese nitrate, cobalt nitrate and nickel nitrate hexahydrate and mixing particles and solid lithium carbonate followed by drying')]
+               ----------------------------------------
+               Label: lithium_manganese_based_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster focuses on lithium manganese-based materials designed for positive electrode applications, highlighting their advantages in energy storage performance.
+               Level: 3
+               Source: depth
+               # of Papers: 15
+               Example Papers: [(921, 'Preparing lithium doped manganese dioxide-carbon cloth compound with oxygen defect, involves stirring and leaching waste lithium manganate material with mixed solution of hydrogen peroxide solution and acetic acid, and stirring in magnetic stirrer to obtain lithium manganate leaching solution'), (1141, 'Preparation of nickel-manganese binary precursor with high electrochemical performance by mixing mixed solution A, mixed solution B, structure control agent solution and strong alkali solution, and injecting to bottom liquid C of reactor'), (1171, 'Preparing carbon in-situ coated lithium cobalt manganese iron phosphate negative electrode material involves preparing solution and phosphate solution containing lithium salt, cobalt salt, manganese salt, and iron salt')]
+               ----------------------------------------
+          ----------------------------------------
+          Label: cobalt_based_lithium_electrode_materials
+          Dimension: lithium
+          Description: This cluster encompasses various cobalt-based materials used for lithium electrodes, focusing on their structural stability and electrochemical performance.
+          Level: 2
+          Source: width
+          # of Papers: 67
+          Example Papers: [(160, 'Electrode composite material used as electrode sheet in battery of electric device, comprises base material and coating layer on at least part of surface of base material, where base material comprises etched graphite and carbon nanotube on surface of etched graphite'), (973, 'Method for improving potential of lithium cobalt oxide negative electrode material that is utilized in lithium ion battery, involves selecting battery grade lithium carbonate or lithium hydroxide and battery grade cobalt oxide as raw materials'), (974, 'Preparing spherical lithium-ion battery negative electrode material comprises preparing nickel salt, cobalt and manganese salt mixed aqueous solution, mixing with carbonate solution and ammonium salt aqueous solution, reacting and drying')]
+          ----------------------------------------
+          Children:
+               Label: nickel_cobalt_manganese_lithium_electrode_materials
+               Dimension: lithium
+               Description: This cluster focuses on electrode materials composed of nickel, cobalt, and manganese used in lithium batteries, emphasizing their electrochemical performance and stability.
+               Level: 3
+               Source: depth
+               # of Papers: 28
+               Example Papers: [(1069, 'Preparation of spherical lithium-rich layered negative electrode material involves heating manganese-nickel-cobalt-carbonate precursor, cooling, mixing obtained nickel-cobalt-manganese oxide and lithium carbonate, and calcining obtained mixture'), (1216, 'New metal compound coated ternary negative electrode material which has excellent cycle stability and excellent rate performance'), (1223, 'Preparation of lithium battery ternary negative electrode material surface involves dispersing nickel-cobalt-manganese ternary negative electrode particles in organic-aqueous solution, coating with metal element, dispersing in aqueous solution and filtering')]
+               ----------------------------------------
+               Label: cobalt_based_lithium_cobaltate_materials
+               Dimension: lithium
+               Description: This cluster encompasses materials based on lithium cobaltate, which are known for their applications in lithium-ion batteries and their structural characteristics.
+               Level: 3
+               Source: depth
+               # of Papers: 15
+               Example Papers: [(973, 'Method for improving potential of lithium cobalt oxide negative electrode material that is utilized in lithium ion battery, involves selecting battery grade lithium carbonate or lithium hydroxide and battery grade cobalt oxide as raw materials'), (1025, 'Modified lithium cobalt oxide negative electrode material useful in acupuncture, and extrusion comprises modified lithium cobaltate, lithium acetate, acrylonitrile, polysulcanic acid, trimethylolaminomethane and nano aluminum carbonate'), (1087, 'High-voltage negative electrode material comprises lithium-cobalt oxide for manufacture of high-voltage negative electrode material')]
+               ----------------------------------------
+               Label: aluminum_doped_cobalt_based_lithium_materials
+               Dimension: lithium
+               Description: This cluster includes electrode materials that are aluminum-doped cobalt-based lithium compounds, highlighting their unique properties and applications in battery technology.
+               Level: 3
+               Source: depth
+               # of Papers: 3
+               Example Papers: [(1347, 'Preparing hollow core-shell structure nickel cobalt lithium aluminate negative electrode material comprises injecting deionized water into reactor, adding ammonia water to make pH value of bottom solution, mixing precursor with lithium carbonate'), (2352, 'Preparing cobalt-aluminum co-coated lithium nickelate anode material, comprises e.g. mixing aluminum hydroxide solution with cobalt ammine complex solution, mixing with nickel ammine complex solution, adding into reactor, precipitating, mixing with lithium hydroxide and calcining'), (3646, 'Preparing honeycomb nitrogen-doped carbon material loaded with lithium-friendly nanoparticles, comprises dissolving cobalt source, aluminum source and urea in solvent, collecting solid product after reaction, adding organic solvent containing cobalt salt and organic solvent and carbonizing')]
+               ----------------------------------------
+               Label: high_nickel_cobalt_based_lithium_electrode_materials
+               Dimension: lithium
+               Description: This cluster focuses on high-nickel content cobalt-based materials used for lithium electrodes, which are designed to enhance energy density and efficiency.
+               Level: 3
+               Source: depth
+               # of Papers: 13
+               Example Papers: [(1231, 'Preparing high nickel ternary negative electrode material for lithium ion battery, involves mixing nickel-cobalt-manganese precursor with lithium source, performing first calcination to obtain nickel-cobalt-manganese ternary negative electrode material'), (1405, 'High-nickel precursor material used for preparing ternary anode material for lithium ion battery, comprises microspheres formed by stacking crystal whiskers having diameter of below preset value, and aspect ratio of above preset value'), (1776, 'Method for preparing co-coated modified high-nickel negative electrode material comprises using lithium salt and nickel cobalt manganese hydroxide precursor to prepare coating matrix, mixing cobalt-containing compound, coating matrix evenly, sintering, refining, and sieving')]
+               ----------------------------------------
+               Label: multi_component_cobalt_based_lithium_materials
+               Dimension: lithium
+               Description: This cluster encompasses multi-component cobalt-based materials for lithium electrodes, focusing on their synthesis and performance characteristics.
+               Level: 3
+               Source: depth
+               # of Papers: 10
+               Example Papers: [(160, 'Electrode composite material used as electrode sheet in battery of electric device, comprises base material and coating layer on at least part of surface of base material, where base material comprises etched graphite and carbon nanotube on surface of etched graphite'), (978, 'Method for improving compacting density in lithium-ion battery negative electrode material, involves mixing lithium salt and nickel-cobalt-aluminum uniformly followed by pre-sintering, sintering, crushing and mixing'), (1037, 'Preparation of magnesium-doped nickel-cobalt-lithium-aluminate negative electrode material used for battery, involves adding prepared solid solution containing nickel source and magnesium source to lithium source, calcining and crushing mixture')]
+               ----------------------------------------
+          ----------------------------------------
+          Label: transition_metal_lithium_electrode_materials
+          Dimension: lithium
+          Description: This cluster includes various transition metal-based materials for lithium electrodes, emphasizing their innovative chemical compositions and applications.
+          Level: 2
+          Source: width
+          # of Papers: 97
+          Example Papers: [(63, 'Composite material used for cathode pole piece of non-membrane battery and lithium metal battery in electric device, comprises two-dimensional layered material, carbon material and lithium-philic metal material, where two-dimensional layered material comprises sulfide and nitride of transition metal'), (984, 'Preparing doped modified high nickel anode material useful for lithium ion battery in portable electronic device, comprises e.g. reacting high nickel precursor and oxidant in aqueous medium system, adding lithium and doped metal salt and carrying out high temperature crystallization of precursor'), (1017, 'Preparation of lithium iron silicate-carbon negative electrode material used for e.g. lithium-ion battery, evaporating solvent from prepared orange transparent solution containing iron salt, heating dried precursor and cooling calcined product')]
+          ----------------------------------------
+          Children:
+               Label: surface_modified_transition_metal_lithium_electrode_materials
+               Dimension: lithium
+               Description: This cluster focuses on transition metal lithium electrode materials that have undergone surface modification to enhance performance.
+               Level: 3
+               Source: depth
+               # of Papers: 9
+               Example Papers: [(63, 'Composite material used for cathode pole piece of non-membrane battery and lithium metal battery in electric device, comprises two-dimensional layered material, carbon material and lithium-philic metal material, where two-dimensional layered material comprises sulfide and nitride of transition metal'), (1047, 'Negative electrode material used for high-power lithium-ion battery, consists of surface-modified grain polycrystalline secondary particles, and inert coating layer formed on the grain boundaries of polycrystalline secondary particles'), (1094, 'Preparation of electroconductive polymer material-coated beta-lithium-vanadium-phosphate negative electrode material used for lithium-ion battery, involves preparing solid product using vanadium source and lithium source, and calcining')]
+               ----------------------------------------
+               Label: lithium_iron_phosphate_electrode_materials
+               Dimension: lithium
+               Description: This cluster encompasses lithium iron phosphate-based electrode materials, highlighting their application in lithium-ion batteries.
+               Level: 3
+               Source: depth
+               # of Papers: 22
+               Example Papers: [(1017, 'Preparation of lithium iron silicate-carbon negative electrode material used for e.g. lithium-ion battery, evaporating solvent from prepared orange transparent solution containing iron salt, heating dried precursor and cooling calcined product'), (1071, 'Preparation of lithium-iron phosphate negative electrode material involves dispersing lithium source compound, iron source compound and phosphorus source compound in aqueous solution to form hydrosol, granulating, calcining, and cooling'), (1398, 'Preparing lithium iron phosphate by filtering chemical chromium plating waste liquid, adding photochemical oxidant ozone to waste liquid, aging to obtain iron phosphate slurry, adding lithium source and carbon source, mixing and calcining')]
+               ----------------------------------------
+               Label (Visited): nickel_cobalt_manganese_lithium_electrode_materials
+               Label: high_nickel_lithium_electrode_materials
+               Dimension: lithium
+               Description: This cluster includes materials characterized by high nickel content, suited for lithium electrode applications.
+               Level: 3
+               Source: depth
+               # of Papers: 24
+               Example Papers: [(984, 'Preparing doped modified high nickel anode material useful for lithium ion battery in portable electronic device, comprises e.g. reacting high nickel precursor and oxidant in aqueous medium system, adding lithium and doped metal salt and carrying out high temperature crystallization of precursor'), (1028, 'Coated lithium ion battery negative electrode material, prepared by dissolving the soluble metal salt in deionized water to obtain an aqueous solution of a soluble metal salt, and adding the base material into aqueous solution of soluble metal salt'), (1082, 'Method for preparing aluminum doped and surface modified high nickel negative electrode material for lithium ion battery, involves adding high-nickel negative electrode material precursor into aluminum sol-gel to form slurry')]
+               ----------------------------------------
+               Label: ternary_lithium_electrode_materials
+               Dimension: lithium
+               Description: This cluster focuses on ternary materials used in lithium electrodes, emphasizing their diverse compositions.
+               Level: 3
+               Source: depth
+               # of Papers: 21
+               Example Papers: [(1021, 'Preparation of ternary high-capacity lithium battery negative electrode material involves adding nickel-cobalt-manganese precursor to lithium salt solution, spray-drying, dividing obtained product into two portions and successively calcining'), (1216, 'New metal compound coated ternary negative electrode material which has excellent cycle stability and excellent rate performance'), (1223, 'Preparation of lithium battery ternary negative electrode material surface involves dispersing nickel-cobalt-manganese ternary negative electrode particles in organic-aqueous solution, coating with metal element, dispersing in aqueous solution and filtering')]
+               ----------------------------------------
+          ----------------------------------------
+     ----------------------------------------
+     Label: solid_state_battery_materials
+     Dimension: lithium
+     Description: This cluster includes materials and technologies related to solid-state batteries, emphasizing their unique properties and advantages over traditional batteries.
+     Level: 1
+     Source: width
+     # of Papers: 221
+     Example Papers: [(0, 'Electrochemical cell, e.g., solid-state battery, comprises solid-state electrolyte, anode, and interfacial layer between the solid-state electrolyte and the anode, where interfacial layer comprises lithium metal sulfide'), (10, 'Solid electrolyte material used for electrolyte of lithium-ion battery, comprises lithium, phosphorus and sulfur as constitutent element, and amounts of constitutent element satisfies specified relation'), (32, 'All-solid-state battery has cathode current collector, whose cathode layer is set on negative current collector, solid electrolyte layer disposed on cathode layer, anode active material layer placed on solid electrolytic layer and positive current collector set on positive activated material layer')]
+     ----------------------------------------
+     Children:
+          Label: sulfide_based_solid_electrolytes
+          Dimension: lithium
+          Description: This cluster encompasses materials and technologies related to sulfide-based solid electrolytes used in solid-state batteries, focusing on their conductivity and stability.
+          Level: 2
+          Source: depth
+          # of Papers: 135
+          Example Papers: [(0, 'Electrochemical cell, e.g., solid-state battery, comprises solid-state electrolyte, anode, and interfacial layer between the solid-state electrolyte and the anode, where interfacial layer comprises lithium metal sulfide'), (10, 'Solid electrolyte material used for electrolyte of lithium-ion battery, comprises lithium, phosphorus and sulfur as constitutent element, and amounts of constitutent element satisfies specified relation'), (78, 'Lithium dispenser system for manufacturing battery electrode of lithium-based rechargeable battery, has conductive foil layer deposited onto solid-state electrolyte (SSE) layer through gravitational force on foil layer and surface energy between foil and SSE layers')]
+          ----------------------------------------
+          Children:
+               Label: lithium_sulfide_based_solid_electrolytes
+               Dimension: lithium
+               Description: This cluster focuses on the various formulations and characteristics of lithium sulfide-based solid electrolytes used in solid-state batteries.
+               Level: 3
+               Source: depth
+               # of Papers: 50
+               Example Papers: [(218, 'Manufacture of sulfide-type solid electrolyte used in battery for communication apparatus, involves reacting alkali sulfide metal and halogen in solvent'), (318, 'Method for preparing sulfide solid electrolyte that is utilized in solid secondary battery, involves contacting starting material comprising lithium sulfide in first solvent followed by contacting precursor with second solvent'), (325, 'Manufacture of solid electrolyte e.g. crystallized solid electrolyte for manufacturing negative and positive electrode composite, involves mixing lithium compound and phosphorus sulfide containing tetraphosphorus nonasulfide')]
+               ----------------------------------------
+               Label: sulfide_solid_electrolyte_manufacturing
+               Dimension: lithium
+               Description: This cluster encompasses techniques and methods for the manufacturing of sulfide solid electrolytes for solid-state batteries.
+               Level: 3
+               Source: depth
+               # of Papers: 114
+               Example Papers: [(10, 'Solid electrolyte material used for electrolyte of lithium-ion battery, comprises lithium, phosphorus and sulfur as constitutent element, and amounts of constitutent element satisfies specified relation'), (78, 'Lithium dispenser system for manufacturing battery electrode of lithium-based rechargeable battery, has conductive foil layer deposited onto solid-state electrolyte (SSE) layer through gravitational force on foil layer and surface energy between foil and SSE layers'), (123, 'Solid electrolyte glass used for solid electrolyte glass-ceramic, comprises alkali metal element(s), phosphorus element, sulfur element, and iodine, chlorine, bromine or fluorine, and has two mutually separated exothermic peaks')]
+               ----------------------------------------
+               Label: high_conductivity_sulfide_electrolytes
+               Dimension: lithium
+               Description: This cluster includes research focused on the development and evaluation of high-conductivity sulfide solid electrolytes.
+               Level: 3
+               Source: depth
+               # of Papers: 14
+               Example Papers: [(82, 'Solid electrolyte coated silicon-carbon cathode material useful in all-solid-state battery, comprises e.g. silicon-carbon cathode material and solid electrolyte coating layer arranged on surface of silicon-carbon cathode material, and solid electrolyte coating layer comprises sulfide'), (567, 'Sulfide solid electrolyte membrane useful for secondary battery of electric device, comprises sulfide matrix, organic binder, and metal nitrogen oxide'), (568, 'Sulfide-based solid electrolyte used for lithium-ion secondary battery for portable electronic device, comprises argyrodite crystal containing lithium, phosphorus, sulfur, and halogen containing at least one of fluorine, chlorine, bromine and iodine, preferably at least one of chlorine and bromine')]
+               ----------------------------------------
+               Label: sulfide_electrolyte_composite_materials
+               Dimension: lithium
+               Description: This cluster focuses on composite materials incorporating sulfide electrolytes for enhanced performance in solid-state batteries.
+               Level: 3
+               Source: depth
+               # of Papers: 3
+               Example Papers: [(603, 'Sulfide electrolyte composite material used for all-solid-state battery, comprises core particle comprising sulfide solid electrolyte and coating layer comprising amorphous compound containing lithium-containing compound'), (688, 'Sulfide electrolyte useful in composition for preparing composite electrolyte membrane for lithium ion battery, has sulfur-silver-germanium ore crystal structure, where space group of crystal structure comprises sulfur, silver and germanium'), (2353, 'Composite positive electrode active material for sulfide all-solid-state battery, includes lithium metal oxide as positive electrode active material and covering layer covering portion of surface of positive electrode active material, and covering layer contains lithium element')]
+               ----------------------------------------
+               Label: sulfide_solid_electrolytes_with_modifications
+               Dimension: lithium
+               Description: This cluster covers advancements in modifying sulfide solid electrolytes to enhance their properties and performance.
+               Level: 3
+               Source: depth
+               # of Papers: 9
+               Example Papers: [(566, 'Sulfide solid electrolyte for use in solid-state battery, has lithium, phosphorus, nitrogen, sulfur and oxygen'), (584, 'Preparation of modified solid electrolyte film for all-solid battery, involves mixing solid electrolyte powder and binder, rolling, obtaining substrate, taking aluminum oxide as target, performing magnetron sputtering, and forming layer comprising lithium metaaluminate or sodium metaaluminate'), (593, 'New germanium oxide modified sulfide solid electrolyte useful for preparing electrode material, composite electrode material and all-solid-state lithium battery, obtained by uniformly mixing raw materials, ball milling, pressing precursor in sheet material, and placing sheet material for sintering')]
+               ----------------------------------------
+          ----------------------------------------
+          Label: solid_electrolyte_materials
+          Dimension: lithium
+          Description: This cluster focuses on the various materials used for solid electrolytes in solid-state batteries, emphasizing their composition and performance characteristics.
+          Level: 2
+          Source: depth
+          # of Papers: 193
+          Example Papers: [(0, 'Electrochemical cell, e.g., solid-state battery, comprises solid-state electrolyte, anode, and interfacial layer between the solid-state electrolyte and the anode, where interfacial layer comprises lithium metal sulfide'), (10, 'Solid electrolyte material used for electrolyte of lithium-ion battery, comprises lithium, phosphorus and sulfur as constitutent element, and amounts of constitutent element satisfies specified relation'), (32, 'All-solid-state battery has cathode current collector, whose cathode layer is set on negative current collector, solid electrolyte layer disposed on cathode layer, anode active material layer placed on solid electrolytic layer and positive current collector set on positive activated material layer')]
+          ----------------------------------------
+          Children:
+               Label: sulfide_solid_electrolytes
+               Dimension: lithium
+               Description: This cluster includes various types of sulfide solid electrolytes that demonstrate high ionic conductivity and stability for solid-state battery applications.
+               Level: 3
+               Source: depth
+               # of Papers: 101
+               Example Papers: [(0, 'Electrochemical cell, e.g., solid-state battery, comprises solid-state electrolyte, anode, and interfacial layer between the solid-state electrolyte and the anode, where interfacial layer comprises lithium metal sulfide'), (82, 'Solid electrolyte coated silicon-carbon cathode material useful in all-solid-state battery, comprises e.g. silicon-carbon cathode material and solid electrolyte coating layer arranged on surface of silicon-carbon cathode material, and solid electrolyte coating layer comprises sulfide'), (218, 'Manufacture of sulfide-type solid electrolyte used in battery for communication apparatus, involves reacting alkali sulfide metal and halogen in solvent')]
+               ----------------------------------------
+               Label: lithium_phosphorus_sulfide_solid_electrolytes
+               Dimension: lithium
+               Description: This cluster focuses on lithium phosphorus sulfide solid electrolytes, which are known for their high ionic conductivity and potential in all-solid-state battery systems.
+               Level: 3
+               Source: depth
+               # of Papers: 61
+               Example Papers: [(10, 'Solid electrolyte material used for electrolyte of lithium-ion battery, comprises lithium, phosphorus and sulfur as constitutent element, and amounts of constitutent element satisfies specified relation'), (123, 'Solid electrolyte glass used for solid electrolyte glass-ceramic, comprises alkali metal element(s), phosphorus element, sulfur element, and iodine, chlorine, bromine or fluorine, and has two mutually separated exothermic peaks'), (218, 'Manufacture of sulfide-type solid electrolyte used in battery for communication apparatus, involves reacting alkali sulfide metal and halogen in solvent')]
+               ----------------------------------------
+               Label (Visited): lithium_sulfide_based_solid_electrolytes
+               Label: polymer_based_solid_electrolyte_materials
+               Dimension: lithium
+               Description: This cluster includes solid electrolyte materials that are polymer-based, providing flexibility and potential for use in various battery configurations.
+               Level: 3
+               Source: depth
+               # of Papers: 3
+               Example Papers: [(185, 'Anti-dendritic crystal lithium metal cathode comprises active material layer and control layer arranged on active material layer and contacted with active material layer; where active material layer is lithium metal and/or lithium alloy layer; control layer is three-dimensional network structure'), (618, 'Electrolyte membrane with single particle thickness used for preparing solid-state battery, comprises hollow structure sulfur-based solid electrolyte particle material and polymer electrolyte filler, where polymer electrolyte filler includes polymer comprising polyethylene oxide, and lithium salt'), (2433, 'Preparing polymer solid-state battery used in secondary battery, comprises processing anode sheet, infiltrating active material of anode sheet by first type of electrolyte, and combining polymer solid electrolyte, cathode sheet and anode sheet')]
+               ----------------------------------------
+               Label: all-solid-state_battery_materials
+               Dimension: lithium
+               Description: This cluster focuses on materials specifically designed for all-solid-state batteries, emphasizing their compatibility and performance in such systems.
+               Level: 3
+               Source: depth
+               # of Papers: 91
+               Example Papers: [(32, 'All-solid-state battery has cathode current collector, whose cathode layer is set on negative current collector, solid electrolyte layer disposed on cathode layer, anode active material layer placed on solid electrolytic layer and positive current collector set on positive activated material layer'), (46, 'Lithium metal negative electrode used for lithium metal solid-state battery, comprises lithium metal and solid electrolyte layer comprising lithium-fluorine-chlorine bromide'), (82, 'Solid electrolyte coated silicon-carbon cathode material useful in all-solid-state battery, comprises e.g. silicon-carbon cathode material and solid electrolyte coating layer arranged on surface of silicon-carbon cathode material, and solid electrolyte coating layer comprises sulfide')]
+               ----------------------------------------
+          ----------------------------------------
+          Label (Visited): lithium_metal_electrode_materials
+     ----------------------------------------
+     Label: sodium_ion_battery_materials
+     Dimension: lithium
+     Description: This cluster focuses on materials specifically designed for sodium-ion batteries, highlighting their development and potential applications.
+     Level: 1
+     Source: width
+     # of Papers: 47
+     Example Papers: [(14, 'Preparation of composite materials for forming composite and alloy films on materials involves preparing electroless deposition solution and immersing substrate consisting of copper, brass, silicon, and/or carbon into electroless deposition'), (171, 'Preparing polymer solid electrolyte interface layer for lithium metal cathode modification useful in field of lithium-sodium-zinc ion battery, involves dissolving covalent organic framework graphene oxide material in dimethoxyethane solution, and stirring'), (530, 'Porous graphene particulate alkali metal battery, comprises graphene shell encapsulating a porous core, where the porous core comprises multiple pores and pore walls and lithium-attracting metal or sodium-attracting metal residing')]
+     ----------------------------------------
+     Children:
+          Label: sodium_ion_battery_anode_materials
+          Dimension: lithium
+          Description: This cluster focuses on materials specifically designed for anodes in sodium-ion batteries, emphasizing their composition and performance characteristics.
+          Level: 2
+          Source: depth
+          # of Papers: 23
+          Example Papers: [(14, 'Preparation of composite materials for forming composite and alloy films on materials involves preparing electroless deposition solution and immersing substrate consisting of copper, brass, silicon, and/or carbon into electroless deposition'), (530, 'Porous graphene particulate alkali metal battery, comprises graphene shell encapsulating a porous core, where the porous core comprises multiple pores and pore walls and lithium-attracting metal or sodium-attracting metal residing'), (535, 'Composition for use as anode for secondary electrochemical cell such as secondary lithium or sodium ion battery utilized in portable electronics and electric vehicles, comprises silicon nanoparticle having surface-attached groups')]
+          ----------------------------------------
+          Children:
+               Label: composite_materials_for_sodium_ion_battery_anodes
+               Dimension: lithium
+               Description: This cluster focuses on composite materials specifically developed for sodium-ion battery anodes, emphasizing their unique compositions and performance benefits.
+               Level: 3
+               Source: depth
+               # of Papers: 16
+               Example Papers: [(14, 'Preparation of composite materials for forming composite and alloy films on materials involves preparing electroless deposition solution and immersing substrate consisting of copper, brass, silicon, and/or carbon into electroless deposition'), (530, 'Porous graphene particulate alkali metal battery, comprises graphene shell encapsulating a porous core, where the porous core comprises multiple pores and pore walls and lithium-attracting metal or sodium-attracting metal residing'), (1202, 'The anode material lithium manganate for sodium ion battery, involves dissolving alkaline compound of lithium salt or lithium in de-ionized water, adding manganese salt and citric acid, drying to obtain precursor, pre-baking and calcining')]
+               ----------------------------------------
+               Label: high_entropy_anode_materials
+               Dimension: lithium
+               Description: This cluster highlights high-entropy materials designed for sodium-ion battery anodes, which are engineered to enhance electrochemical performance and stability.
+               Level: 3
+               Source: depth
+               # of Papers: 1
+               Example Papers: [(3052, 'Manufacture of high-entropy anode material for sodium or potassium-ion battery, involves adding material made from alkali metal salt, manganese source, cobalt source, iron source, copper source, titanium source, lithium source, sulfur source and nitrogen source, to fluorine solution and quenching')]
+               ----------------------------------------
+               Label: silicon_nanoparticle_anode_materials
+               Dimension: lithium
+               Description: This cluster focuses on the use of silicon nanoparticles as anode materials in sodium-ion batteries, exploring their advantages in energy density and charge capacity.
+               Level: 3
+               Source: depth
+               # of Papers: 1
+               Example Papers: [(535, 'Composition for use as anode for secondary electrochemical cell such as secondary lithium or sodium ion battery utilized in portable electronics and electric vehicles, comprises silicon nanoparticle having surface-attached groups')]
+               ----------------------------------------
+               Label: layered_sodium_anode_materials
+               Dimension: lithium
+               Description: This cluster encompasses various layered materials developed for sodium-ion battery anodes, emphasizing their structural and electrochemical properties.
+               Level: 3
+               Source: depth
+               # of Papers: 3
+               Example Papers: [(1369, 'Mixed-phase layered anode material, whose crystal structure of the mixed-phase layered anode material includes sequentially stacked P-phase layer including lithium cobalt sodium manganese oxide, and O-phase layer including lithium-rich lithium manganese oxide'), (2414, 'Dual-site doped P2-type sodium ion battery anode material comprises a transition metal layer including manganese, iron, nickel and doped metal element and a sodium layer including sodium ions'), (2933, 'New ion-doped low-nickel layered oxide sodium ion battery anode material, obtained by placing sodium ion battery anode material precursor in corundum crucible, and transferring to box-type atmosphere furnace, naturally cooling material to room temperature, grinding and sieving')]
+               ----------------------------------------
+               Label: sodium_alloy_anode_materials
+               Dimension: lithium
+               Description: This cluster focuses on sodium alloy materials utilized in anodes for sodium-ion batteries, showcasing their unique properties and performance enhancements.
+               Level: 3
+               Source: depth
+               # of Papers: 1
+               Example Papers: [(3749, 'High plasticity two-phase alkali metal alloy material, comprises alloy with a dual-phase structure, which is composed of alkali metal element phase and alloy phase, forming co-continuous phase domain structure')]
+               ----------------------------------------
+          ----------------------------------------
+          Label: sodium_ion_battery_positive_electrode_materials
+          Dimension: lithium
+          Description: This cluster encompasses materials specifically engineered for positive electrodes in sodium-ion batteries, highlighting their structural and electrochemical properties.
+          Level: 2
+          Source: depth
+          # of Papers: 21
+          Example Papers: [(787, 'Preparing sodium ion layered positive electrode material, comprises e.g. preparing sodium source and lithium-ion electric core recycling liquid into solution, mixing with sodium electric layered positive electrode material, filtering and drying mixed slurry and sintering precursor powder'), (1045, 'Layered composite positive electrode electrode material used in sodium-ion batteries comprises P2 type layered oxide and ozone type layered oxide'), (1076, 'Sodium and manganese-codoped lithium iron silicate material comprises lithium acetate dihydrate, ferrous oxalate dihydrate, tetraethoxysilane, sodium nitrate, manganese acetate tetrahydrate and sucrose')]
+          ----------------------------------------
+          Children:
+               Label: sodium_ion_layered_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster focuses on layered oxide materials specifically designed for positive electrodes in sodium-ion batteries, emphasizing their structural stability and electrochemical performance.
+               Level: 3
+               Source: depth
+               # of Papers: 7
+               Example Papers: [(787, 'Preparing sodium ion layered positive electrode material, comprises e.g. preparing sodium source and lithium-ion electric core recycling liquid into solution, mixing with sodium electric layered positive electrode material, filtering and drying mixed slurry and sintering precursor powder'), (1045, 'Layered composite positive electrode electrode material used in sodium-ion batteries comprises P2 type layered oxide and ozone type layered oxide'), (1199, 'Lithium-activated copper-iron-manganese-based layered oxide material used in sodium ion secondary battery used for solar power generation, is prepared by mixing required stoichiometric amount of sodium carbonate, and and other compound')]
+               ----------------------------------------
+               Label: sodium_ion_single_crystal_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster includes single crystal materials utilized for positive electrodes in sodium-ion batteries, highlighting their performance characteristics and potential applications.
+               Level: 3
+               Source: depth
+               # of Papers: 2
+               Example Papers: [(2298, 'Preparing single crystal layered oxide positive electrode material comprises (i) dissolving multiple metal salts in water, adding precipitant and complexing agent, adjusting pH to perform co-precipitation reaction, ball-milling, adding sodium source- lithium source and fluxing agent, and sintering'), (2387, 'Preparing sodium ion single crystal anode material useful as anode material, comprises taking transition metal source compound as raw material, taking sodium hydroxide solution as precipitator, mechanically mixing precursor with sodium source and lithium source, and sintering')]
+               ----------------------------------------
+               Label: sodium_ion_doped_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster encompasses doped materials for sodium-ion battery positive electrodes, focusing on enhancements in conductivity and capacity through doping strategies.
+               Level: 3
+               Source: depth
+               # of Papers: 4
+               Example Papers: [(1076, 'Sodium and manganese-codoped lithium iron silicate material comprises lithium acetate dihydrate, ferrous oxalate dihydrate, tetraethoxysilane, sodium nitrate, manganese acetate tetrahydrate and sucrose'), (2173, 'Preparing lithium, and copper dual-element doped P2-type layered oxide sodium ion battery positive electrode material used as positive electrode of sodium ion battery, involves dissolving nickel acetate tetrahydrate, and manganese acetate tetrahydrate in deionized water, and reacting solution C'), (2220, 'Positive electrode active material used in battery for electric device, is prepared by mixing copper source, iron source and manganese source, adding precipitating agent and complexing agent, reacting and mixing with dopant element source and sodium source, and sintering')]
+               ----------------------------------------
+               Label: sodium_ion_compound_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster represents compound materials specifically formulated for sodium-ion battery positive electrodes, showcasing their unique properties and performance metrics.
+               Level: 3
+               Source: depth
+               # of Papers: 6
+               Example Papers: [(1535, 'Sodium ion battery positive electrode material comprises lithium manganate as core material and e.g. at least one of sodium manganese calcium pyrophosphate and manganese-based mixed phosphates as shell material'), (1578, 'Manufacture of polyanion positive electrode active material for e.g. lithium ion secondary battery involves carrying carbon derived from cellulose nanofiber on particle surface of polyanion material and mixing metal salts'), (1624, 'Common production line production of positive electrode material used for sodium-ion, lithium iron manganese phosphate, and lithium iron phosphate batteries, involves feeding and mixing feed materials, primary and secondary high-temperature sintering, and demagnetizing and packaging')]
+               ----------------------------------------
+               Label: sodium_ion_cobalt_based_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster is dedicated to cobalt-based materials for positive electrodes in sodium-ion batteries, focusing on their electrochemical properties and stability.
+               Level: 3
+               Source: depth
+               # of Papers: 3
+               Example Papers: [(1574, 'Secondary battery e.g. lithium-sodium ion hybrid secondary battery used in electronic device, has positive electrode material layer which includes lithium cobalt oxide, and electrolyte which contains sodium salt'), (1748, 'Preparation of positive electrode material useful in battery, involves mixing compound containing sodium element and compound containing cobalt element uniformly, carrying out sintering processing, and dispersing compound and lithium-containing compound'), (2380, 'Preparing sodium-intercalated cobalt-manganese composite oxide comprises e.g. adding precursor, sodium metal composite, water, additives and oxidant to reactor, subjecting reaction material to solid-liquid separation, collecting solid phase for heat treatment, and obtaining composite oxide')]
+               ----------------------------------------
+          ----------------------------------------
+          Label: sodium_ion_battery_compound_materials
+          Dimension: lithium
+          Description: This cluster focuses on compound materials utilized in sodium-ion batteries, emphasizing their chemical composition and functional properties.
+          Level: 2
+          Source: depth
+          # of Papers: 3
+          Example Papers: [(171, 'Preparing polymer solid electrolyte interface layer for lithium metal cathode modification useful in field of lithium-sodium-zinc ion battery, involves dissolving covalent organic framework graphene oxide material in dimethoxyethane solution, and stirring'), (722, 'Preparing sodium silicon oxynitride-type solid electrolyte aluminum-containing phosphate, by adding lithium salt to phosphoric acid solution for dissolving, adding aluminum hydroxide, adding metal-containing compound, drying and sintering'), (1417, 'Preparing dealkalized metal ion material capable of removing alkali metal comprises mixing intercalable alkali metal ion material, assembling cathode solution and adjusting alkali metal-flow battery')]
+          ----------------------------------------
+     ----------------------------------------
+     Label: lithium_positive_electrode_materials
+     Dimension: lithium
+     Description: This cluster addresses various materials utilized for positive electrodes in lithium batteries, aiming to enhance performance and efficiency.
+     Level: 1
+     Source: width
+     # of Papers: 891
+     Example Papers: [(182, 'Silicon-carbon composite material used in field of cathode material preparation involves first shell layer covering silicon-carbon inner core and second shell layer covering first shell layer, nano-silicon provided on doped porous carbon, and doped porous carbon doped with metal and rare earth oxide'), (210, 'Preparation of cathode for lithium battery, involves placing nickel foam in liquid environment containing zinc ions and 2-methylimidazole to synthesize zinc-based organometallic framework, heat-treating to form nitrogen-doped carbon-coated zinc nanoparticles, and preparing lithium metal on surface'), (217, 'Modified graphite cathode material useful in cathode sheet of lithium-ion battery, comprises graphite main material, lithium-containing coating agent and hydrophobic surface modifier')]
+     ----------------------------------------
+     Children:
+          Label: lithium_iron_phosphate_positive_electrode_materials
+          Dimension: lithium
+          Description: This cluster focuses on various forms and modifications of lithium iron phosphate used as positive electrode materials in lithium batteries.
+          Level: 2
+          Source: depth
+          # of Papers: 95
+          Example Papers: [(855, 'Method for repairing lithium iron phosphate positive electrode material used in new energy automobile power battery, involves mixing recovered positive electrode powder with inorganic salt solution, supplementing lithium salt in sintering process, removing magnetism, washing, and drying'), (891, 'Directly regenerating positive electrode material used in waste lithium iron phosphate battery, comprises e.g. adding waste lithium iron phosphate black powder in eutectic solvent, soaking heat treated solid-liquid mixture by de-ionized water, filtering, dehydrating filtrate, and drying filter cake'), (969, 'Preparing composite positive electrode material comprises dissolving ferrous salt in solvent, adding water-soluble lithium phosphate and organic surfactant, hydrothermally reacting the mixture, washing, grinding the dried precipitate and calcining')]
+          ----------------------------------------
+          Children:
+               Label: high_capacity_lithium_iron_phosphate_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster focuses on high-capacity variants of lithium iron phosphate used as positive electrode materials, emphasizing performance improvements.
+               Level: 3
+               Source: depth
+               # of Papers: 3
+               Example Papers: [(1278, 'Preparing lithium iron phosphate positive electrode material for battery, involves stirring lithium source, phosphorus source, iron source, carbon source and solvent, grinding, drying, sintering, and placing with thermal conducting material'), (3172, 'Preparing high-capacity lithium iron phosphate useful in lithium battery of electric device, comprises taking regulator, cation dopant, polyanion dopant, dispersant and de-ionized water, adding into lithium source and organic carbon source, grinding, drying, sintering and airflow crushing mixture'), (3838, 'Preparing high volume energy density lithium iron phosphate lithium-ion battery comprises e.g. preparing anode pole piece, cathode pole piece and separator into battery cell by lamination, and obtaining soft-pack lithium-ion battery by using aluminum-plastic film encapsulation method')]
+               ----------------------------------------
+               Label: surface_modified_lithium_iron_phosphate_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster encompasses lithium iron phosphate materials that have been enhanced through surface modifications to improve electrochemical performance.
+               Level: 3
+               Source: depth
+               # of Papers: 8
+               Example Papers: [(1198, 'Method for preparing lithium iron phosphate with surface loaded carbon quantum dots, involves comprising lithium iron phosphate as lithium iron phosphate containing carbon quantum dots'), (1633, 'Preparation of modified lithium-iron phosphate anode material used for lithium-ion battery, involves coating surface of lithium-iron phosphate particles with carbon, sensitizing obtained composite material, activating, placing treated composite material in electroless plating solution, and reacting'), (1815, 'Preparation of interface low-impedance lithium iron phosphate positive electrode material for battery, involves mixing lithium-iron-phosphate and metal element, crushing, mixing obtained base material with monovalent or binary compound of metal element and sintering, crushing and demagnetizing')]
+               ----------------------------------------
+               Label: composite_lithium_iron_phosphate_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster includes composite materials that integrate lithium iron phosphate with other components to enhance performance and stability.
+               Level: 3
+               Source: depth
+               # of Papers: 29
+               Example Papers: [(969, 'Preparing composite positive electrode material comprises dissolving ferrous salt in solvent, adding water-soluble lithium phosphate and organic surfactant, hydrothermally reacting the mixture, washing, grinding the dried precipitate and calcining'), (1023, 'Preparation of lithium-iron phosphate-coated nickel-cobalt-manganese-lithium composite used as positive electrode material, involves mixing carbon source, lithium source and aqueous lithium phosphate, dispersing, drying and calcining'), (1169, 'Preparing lithium-ion battery positive electrode involves taking mixed material layer including active materials and stabilizing layer including conductive polymer, sieving, mixing, coating slurry on current collector and drying')]
+               ----------------------------------------
+               Label: doped_lithium_iron_phosphate_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster focuses on lithium iron phosphate materials that are doped with various elements to enhance their electrochemical properties.
+               Level: 3
+               Source: depth
+               # of Papers: 16
+               Example Papers: [(981, 'Method for preparing lithium iron phosphate cobalt phosphate doped positive electrode material for lithium ion battery, involves preparing mixed solution followed by stirring ball mill product and drying to obtain precursor and calcinicing'), (1030, 'Preparation of cation-anion complex-doped lithium-iron phosphate used as positive electrode material for lithium-ion battery, involves ball milling e.g. lithium salt, iron salt, phosphate, oxygen-doped salt and deionized water, and heat insulating'), (1149, 'Preparing carbon-coated lithium iron manganese phosphate negative electrode material involves using deionized water as solvent, and using divalent manganese source compound and divalent iron source compound with transition metal ion salt solution A')]
+               ----------------------------------------
+               Label: repaired_lithium_iron_phosphate_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster focuses on lithium iron phosphate positive electrode materials that have undergone repair processes to restore or enhance their performance.
+               Level: 3
+               Source: width
+               # of Papers: 2
+               Example Papers: [(855, 'Method for repairing lithium iron phosphate positive electrode material used in new energy automobile power battery, involves mixing recovered positive electrode powder with inorganic salt solution, supplementing lithium salt in sintering process, removing magnetism, washing, and drying'), (891, 'Directly regenerating positive electrode material used in waste lithium iron phosphate battery, comprises e.g. adding waste lithium iron phosphate black powder in eutectic solvent, soaking heat treated solid-liquid mixture by de-ionized water, filtering, dehydrating filtrate, and drying filter cake')]
+               ----------------------------------------
+               Label: lithium_iron_borate_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster encompasses lithium iron borate materials used as positive electrodes, highlighting their unique properties and applications.
+               Level: 3
+               Source: width
+               # of Papers: 1
+               Example Papers: [(988, 'Method for preparing lithium iron borate-carbon positive electrode material that is utilized in lithium-ion battery, involves dissolving lithium source, iron source, boric acid source and citric acid in water followed by drying, grinding and sintering')]
+               ----------------------------------------
+               Label: aqueous_lithium_iron_phosphate_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster includes lithium iron phosphate positive electrode materials synthesized or processed using aqueous methods for improved performance.
+               Level: 3
+               Source: width
+               # of Papers: 4
+               Example Papers: [(987, 'Method for preparing lithium iron phosphate/carbon positive electrode material, involves dissolving lithium salt and phosphorus salt in distilled water to obtain lithium and phosphorus salt solution followed by drying to obtain powder'), (1073, 'Preparation of aqueous lithium ion battery material, involves adding raw materials which comprise lithium source, iron source, phosphorus source, carbon source and additives to dispersant containing hydrophobic functional group and grinding'), (2786, 'Preparing lithium-iron phosphate material for lithium-iron phosphate battery system, involves mixing lithium-iron phosphate, graphene paste, carbon nanotubes and precursor-containing precious metals in aqueous solution, drying, sintering')]
+               ----------------------------------------
+               Label: high_voltage_lithium_iron_phosphate_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster focuses on lithium iron phosphate materials designed for high voltage applications, enhancing energy density and stability.
+               Level: 3
+               Source: width
+               # of Papers: 6
+               Example Papers: [(1143, 'Preparation of high-pressure-compacted lithium iron phosphate anode material for lithium ion battery, involves adding lithium source, iron source, phosphorus source and carbon source to solvent, grinding, drying to obtain precursor, sintering under protection of nitrogen atmosphere, and crushing'), (1201, 'Preparation method of high voltage solid lithium iron phosphate pole element, involves mixing and pasting lithium iron phosphate active material, conductive agent and binder according to proportion, and applying on aluminum foil to obtain high-compact positive electrode'), (1762, 'Preparing high voltage solid-graded lithium iron phosphate useful in lithium ion battery, comprises selecting doped iron phosphate with different iron-phosphorus ratios, uniformly mixing, adding lithium source, carbon source, conductive agent, dispersing agent and solvent, stirring and sintering')]
+               ----------------------------------------
+               Label: high_performance_lithium_iron_phosphate_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster encompasses lithium iron phosphate materials that exhibit enhanced performance characteristics for advanced battery applications.
+               Level: 3
+               Source: width
+               # of Papers: 22
+               Example Papers: [(1281, 'Lithium iron phosphate battery paste comprises positive electrode active material preferably lithium iron phosphate, conductive agent, preferably ultra-dense high graphite, binder, preferably polyvinylidene fluoride chloride and dispersion solvent, preferably N-methylpyrrolidone'), (1406, 'Manufacturing nano lithium iron phosphate positive electrode material with ultra-low temperature charging and discharging performance, comprises e.g. adding lithium hydroxide, iron(II)hydroxide and ammonium dihydrogen phosphate into deionized water and stirring'), (1587, 'Preparation of lithium-iron phosphate used as positive electrode material, involves adding lithium source to reactor, adding phosphorus source, heating, dripping iron source solution, aging, cooling, filtering, drying filter cake, mixing with e.g. carbon source, sintering, and cooling')]
+               ----------------------------------------
+          ----------------------------------------
+          Label: lithium_nickel_cobalt_manganese_positive_electrode_materials
+          Dimension: lithium
+          Description: This cluster includes materials that combine lithium with nickel, cobalt, and manganese for enhanced performance in positive electrodes.
+          Level: 2
+          Source: depth
+          # of Papers: 314
+          Example Papers: [(795, 'Method for regenerating positive electrode material of waste lithium-ion battery used in e.g. energy automobile, involves performing hydrothermal treatment to raw material solution of additive, and separating solid and liquid to obtain filtrate and filter residue'), (965, 'Modified nickel-cobalt lithium manganate positive electrode material preparation method, involves adding organic substance in sodium citrate, sodium tartrate, ammonium citrate and ethylene diamine tetraacetic acid, and ball milling product'), (975, 'Modified graphene coated nickel acid lithium battery positive electrode material comprises graphene oxide, lithium nickel oxide, lithium iron nitrate, flake graphite and adhesive material')]
+          ----------------------------------------
+          Children:
+               Label: high_nickel_lithium_nickel_cobalt_manganese_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster includes high nickel content materials that enhance the performance of lithium nickel cobalt manganese positive electrodes.
+               Level: 3
+               Source: depth
+               # of Papers: 56
+               Example Papers: [(985, 'Method for preparing high power nickel-based lithium ion positive electrode material, involves mixing nickel composite material with organic carbon source solution, and spray drying to obtain carbon precursor followed by calcining and cooling'), (1011, 'Method for manufacturing lithium battery positive electrode material, involves mixing nickel sulfate solution, cobalt sulfate solution and manganese sulfate solution, adding alkali solution and filtering mixture followed by sintering and pulverizing'), (1100, 'Nickel-based composite positive electrode active material for lithium secondary battery, has surface portion positioned on core portion, where surface portion comprises composite structure including spinel phase and layered phase')]
+               ----------------------------------------
+               Label: nickel_rich_lithium_nickel_cobalt_manganese_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster focuses on materials with a nickel-rich composition aimed at improving the energy density of lithium nickel cobalt manganese electrodes.
+               Level: 3
+               Source: depth
+               # of Papers: 58
+               Example Papers: [(979, 'Positive electrode material for use in lithium-ion battery, and having excellent cyclic stability, high capacity, excellent discharge circuit, high purity, high crystal quality and high electrochemical performance, comprises molecular structure'), (1004, 'Preparing nickel-rich material used for positive plate, battery and electric device, comprises providing chemical metering ratio of formula, taking lithium salt and other metal salt other than lithium salt, and mixing nickel-rich precursor with rest lithium salt and sintering'), (1039, 'Preparation high-capacity lithium ion battery positive electrode material used for electric vehicle by dissolving nickel sulfate hexahydrate, cobalt sulfate heptahydrate and aluminum nitrate nonahydrate in deionized water, reacting, aging and sintering')]
+               ----------------------------------------
+               Label: lithium_rich_nickel_cobalt_manganese_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster encompasses materials that are rich in lithium and designed for high-performance nickel cobalt manganese positive electrodes.
+               Level: 3
+               Source: depth
+               # of Papers: 21
+               Example Papers: [(1016, 'Lithium-rich high nickel positive electrode material, is made of cobalt, manganese, magnesium, titanium, zirconium, fluorine, boron and aluminum, where SEM picture is formed as spherical shaped structure'), (1085, 'Lithium-rich positive electrode material for use in positive electrode of lithium ion battery, comprises lithium-nickel-cobalt-manganese-oxide component'), (1100, 'Nickel-based composite positive electrode active material for lithium secondary battery, has surface portion positioned on core portion, where surface portion comprises composite structure including spinel phase and layered phase')]
+               ----------------------------------------
+               Label: doped_lithium_nickel_cobalt_manganese_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster includes various doping strategies applied to lithium nickel cobalt manganese positive electrode materials to enhance their electrochemical performance.
+               Level: 3
+               Source: depth
+               # of Papers: 43
+               Example Papers: [(965, 'Modified nickel-cobalt lithium manganate positive electrode material preparation method, involves adding organic substance in sodium citrate, sodium tartrate, ammonium citrate and ethylene diamine tetraacetic acid, and ball milling product'), (1074, 'Preparing fluorine-doped nickel-cobalt-manganese ternary positive material involves adding aqueous solution of transition metal source, alkali liquid and ammonia water, stirring uniformly, heating to react and filtering to obtain mixture'), (1100, 'Nickel-based composite positive electrode active material for lithium secondary battery, has surface portion positioned on core portion, where surface portion comprises composite structure including spinel phase and layered phase')]
+               ----------------------------------------
+               Label: graphene_modified_lithium_nickel_cobalt_manganese_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster includes lithium nickel cobalt manganese positive electrode materials modified with graphene to enhance conductivity and performance.
+               Level: 3
+               Source: width
+               # of Papers: 6
+               Example Papers: [(975, 'Modified graphene coated nickel acid lithium battery positive electrode material comprises graphene oxide, lithium nickel oxide, lithium iron nitrate, flake graphite and adhesive material'), (1254, 'Positive electrode composite material useful in positive electrode active material layer of secondary battery used in electronic device, is graphene and lithium-containing positive electrode active material containing composite material'), (1425, 'Manufacture of oxide-coated graphene-supported nickel-cobalt-manganese cathode material for battery, involves mixing nickel-cobalt-manganese ternary positive material precursor, lithium salt, oxide and fluoride, calcining, and cooling')]
+               ----------------------------------------
+               Label: single_crystal_lithium_nickel_cobalt_manganese_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster focuses on the development of single crystal forms of lithium nickel cobalt manganese positive electrode materials for improved electrochemical properties.
+               Level: 3
+               Source: width
+               # of Papers: 34
+               Example Papers: [(1106, 'Large single crystal shaped positive electrode material, comprises lithium-nickel-manganese-oxide compound, where positive electrode material is prepared by mixing lithium, nickel and manganese sources and auxiliary agent followed by nano-treatment and heat treating'), (1116, 'Preparing high density positive electrode material, by obtaining spherical nickel cobalt manganese oxide hydroxyl precursor and single crystal nickel cobalt manganese oxide precursor, and reacting with lithium source, and calcining product'), (1125, 'Preparation of single-crystal nickel-rich ternary positive electrode material for lithium-ion battery, involves mixing single-crystal nickel-rich ternary positive electrode material with tungsten source, calcining and cooling')]
+               ----------------------------------------
+               Label: coated_lithium_nickel_cobalt_manganese_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster encompasses lithium nickel cobalt manganese positive electrode materials that have been coated with various substances to enhance their performance and stability.
+               Level: 3
+               Source: width
+               # of Papers: 90
+               Example Papers: [(990, 'Graphene-coated positive electrode material for use in lead-acid battery, comprises graphene oxide, active material, functional material, electric conductive material and adhesive material'), (992, 'Phosphorus containing lithium ion battery positive pole material, comprises composite oxide particle core and coating layer, where composite oxide particle core comprises lithium and nickel, and/or cobalt and manganese'), (997, 'Polypyrrole coated full gradient anode material, comprises full gradient anode material and surface modifier')]
+               ----------------------------------------
+               Label: low_cobalt_lithium_nickel_cobalt_manganese_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster includes lithium nickel cobalt manganese positive electrode materials with low cobalt content aimed at reducing costs and improving sustainability.
+               Level: 3
+               Source: width
+               # of Papers: 13
+               Example Papers: [(1100, 'Nickel-based composite positive electrode active material for lithium secondary battery, has surface portion positioned on core portion, where surface portion comprises composite structure including spinel phase and layered phase'), (1107, 'Micro-grid reactor useful for synthesizing lithium battery positive electrode material precursor, comprises reaction kettle cylinder body, flow guide cylinder arranged in reaction kettle cylinder, and stirring shaft extending into guide cylinder'), (1139, 'Low residual alkali, high nickel and cobalt-free positive electrode material used in power battery i.e. lithium ion battery, comprises comprises lithium nickel manganese dioxide')]
+               ----------------------------------------
+               Label: transition_metal_doped_lithium_nickel_cobalt_manganese_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster focuses on the incorporation of various transition metals into lithium nickel cobalt manganese positive electrode materials to enhance their electrochemical performance.
+               Level: 3
+               Source: width
+               # of Papers: 5
+               Example Papers: [(2580, 'Battery monomer useful for battery device and electric device, comprises anode sheet, where anode sheet comprises anode current collector, and anode film layer arranged on at least one side of anode current collector'), (2682, 'Transition metal-containing composite hydroxide particles for forming positive electrode, comprises nickel-manganese-cobalt-metal hydroxide and plate-like primary particles and secondary particles containing central portion formed by aggregation of primary particles'), (2777, 'Fine particles used for anode active materials of lithium secondary batteries, contain lithium transition metal compound which permits insertion and desorption of lithium ions, and have preset peak as measured by Raman spectroscopy')]
+               ----------------------------------------
+          ----------------------------------------
+          Label: lithium_rich_manganese_based_positive_electrode_materials
+          Dimension: lithium
+          Description: This cluster encompasses positive electrode materials that are rich in lithium and manganese, focusing on their structural and functional properties.
+          Level: 2
+          Source: depth
+          # of Papers: 77
+          Example Papers: [(970, 'Preparation of layered lithium-rich manganese-based cathode material involves adding lithium source solution to oxalic acid solution, adding transition metal acetate solution, stirring, obtaining precursor, calcining and heat-treating'), (971, 'Lithium ion battery rich positive electrode material preparation method, involves dissolving manganese salt in distilled water, filling grinding powder in spherical core-shell, and coating lithium-rich positive electrode material on lithium ion battery'), (986, 'Lithium metatitanic acid lithium ion battery coating layered lithium-rich positive electrode material preparation method, involves preparing oxalate precursor by dissolving nickel sulfate and manganese sulfate')]
+          ----------------------------------------
+          Children:
+               Label: layered_lithium_rich_manganese_based_positive_electrode_material
+               Dimension: lithium
+               Description: This cluster focuses on layered structures of lithium-rich manganese-based positive electrode materials, emphasizing their unique properties and applications in batteries.
+               Level: 3
+               Source: depth
+               # of Papers: 17
+               Example Papers: [(970, 'Preparation of layered lithium-rich manganese-based cathode material involves adding lithium source solution to oxalic acid solution, adding transition metal acetate solution, stirring, obtaining precursor, calcining and heat-treating'), (986, 'Lithium metatitanic acid lithium ion battery coating layered lithium-rich positive electrode material preparation method, involves preparing oxalate precursor by dissolving nickel sulfate and manganese sulfate'), (1085, 'Lithium-rich positive electrode material for use in positive electrode of lithium ion battery, comprises lithium-nickel-cobalt-manganese-oxide component')]
+               ----------------------------------------
+               Label: doped_lithium_rich_manganese_based_positive_electrode_material
+               Dimension: lithium
+               Description: This cluster includes lithium-rich manganese-based positive electrode materials that have been modified with various dopants to enhance their electrochemical performance.
+               Level: 3
+               Source: depth
+               # of Papers: 21
+               Example Papers: [(1150, 'Lithium-rich manganese-based cathode material useful in cathode sheet for electric automobile lithium ion battery, comprises lithium-manganese-titanium-nickel complex'), (1173, 'New molybdenum, tungsten co-doped lithium-rich manganese-base positive electrode material useful in lithium ion battery, prepared by preparing precursor, washing, filtering, drying, pre-calcining, mixing with lithium compound and calcining at high temperature'), (1229, 'New tungsten and sulfur co-doped modified lithium-rich manganese-based positive electrode material used in lithium ion battery, comprises lithium, tungsten and sulfur')]
+               ----------------------------------------
+               Label: composite_lithium_rich_manganese_based_positive_electrode_material
+               Dimension: lithium
+               Description: This cluster encompasses composite materials that integrate lithium-rich manganese-based components to enhance the overall performance of positive electrodes.
+               Level: 3
+               Source: depth
+               # of Papers: 19
+               Example Papers: [(1137, 'Few-layer graphene modified lithium-rich manganese-rich positive electrode material used in lithium ion battery material preparation field'), (1253, 'Carbon nanotube modified lithium-rich manganese-based material used for forming positive electrode of lithium-ion battery, comprises lithium-manganese metal oxide'), (1309, 'Hybrid lithium-rich positive electrode material useful in lithium-ion battery, prepared by e.g. mixing layered lithium-rich manganese-based positive electrode material and lithium-rich titanium-nickel oxide based disordered rock salt structure positive electrode material')]
+               ----------------------------------------
+               Label: spherical_lithium_rich_manganese_based_positive_electrode_material
+               Dimension: lithium
+               Description: This cluster highlights spherical forms of lithium-rich manganese-based positive electrode materials, focusing on their unique structural advantages.
+               Level: 3
+               Source: depth
+               # of Papers: 4
+               Example Papers: [(971, 'Lithium ion battery rich positive electrode material preparation method, involves dissolving manganese salt in distilled water, filling grinding powder in spherical core-shell, and coating lithium-rich positive electrode material on lithium ion battery'), (1349, 'Lithium-rich carbonate precursor for positive electrode material, for lithium battery, and automobile, has a solid spherical structure, and the lithium-rich carbonate precursor is represented by linear formula'), (1673, 'Lithium-rich manganese-based positive electrode material comprises lithium-tantalum phosphate layer coated on surface of lithium-nickel manganate particles')]
+               ----------------------------------------
+               Label: fluorinated_lithium_rich_manganese_based_positive_electrode_material
+               Dimension: lithium
+               Description: This cluster includes lithium-rich manganese-based positive electrode materials that have been fluorinated to enhance their electrochemical properties.
+               Level: 3
+               Source: depth
+               # of Papers: 5
+               Example Papers: [(1324, 'Fluorine containing non-sequential rock salt lithium rich oxide used in positive electrode material of battery, is composed of lithium fluorine oxide containing compound'), (1734, 'Lithium-rich manganese-based positive electrode precursor material is synthesized by carrying out co-precipitation method, dissolving sulfates of nickel and manganese in deionized water, and dripping sodium carbonate and aqueous ammonia'), (1820, 'Preparing lithium-rich anode with three-in-one modified interface, used in preparing modified lithium-rich anode material, by e.g. placing lithium hexafluorophosphate powder and lithium-rich anode material powder in containers, placing container in reaction kettle, packaging, heating; and cooling')]
+               ----------------------------------------
+          ----------------------------------------
+          Label: ternary_positive_electrode_materials
+          Dimension: lithium
+          Description: This cluster focuses on ternary materials that combine lithium with multiple metal elements to enhance electrochemical performance in batteries.
+          Level: 2
+          Source: depth
+          # of Papers: 234
+          Example Papers: [(968, 'Method for preparing nickel-cobalt-aluminum ternary positive electrode material for use in lithium ion battery, involves preparing mixture, subjecting mixture to co-precipitation and drying to obtain precursor, followed by adding ethyl alcohol'), (979, 'Positive electrode material for use in lithium-ion battery, and having excellent cyclic stability, high capacity, excellent discharge circuit, high purity, high crystal quality and high electrochemical performance, comprises molecular structure'), (1000, 'High energy efficient lithium ion battery positive electrode composite material preparation method, involves preparing active substance material by using chemical formula, where substance material is made of lithium hydroxide and magnesium chloride')]
+          ----------------------------------------
+          Children:
+               Label: nickel_cobalt_aluminum_ternary_positive_electrode_material
+               Dimension: lithium
+               Description: This cluster focuses on ternary positive electrode materials comprising nickel, cobalt, and aluminum, known for their high electrochemical performance in batteries.
+               Level: 3
+               Source: depth
+               # of Papers: 22
+               Example Papers: [(968, 'Method for preparing nickel-cobalt-aluminum ternary positive electrode material for use in lithium ion battery, involves preparing mixture, subjecting mixture to co-precipitation and drying to obtain precursor, followed by adding ethyl alcohol'), (979, 'Positive electrode material for use in lithium-ion battery, and having excellent cyclic stability, high capacity, excellent discharge circuit, high purity, high crystal quality and high electrochemical performance, comprises molecular structure'), (1039, 'Preparation high-capacity lithium ion battery positive electrode material used for electric vehicle by dissolving nickel sulfate hexahydrate, cobalt sulfate heptahydrate and aluminum nitrate nonahydrate in deionized water, reacting, aging and sintering')]
+               ----------------------------------------
+               Label: high_nickel_ternary_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster includes high nickel concentration ternary positive electrode materials which enhance energy density and stability in lithium-ion batteries.
+               Level: 3
+               Source: depth
+               # of Papers: 45
+               Example Papers: [(1004, 'Preparing nickel-rich material used for positive plate, battery and electric device, comprises providing chemical metering ratio of formula, taking lithium salt and other metal salt other than lithium salt, and mixing nickel-rich precursor with rest lithium salt and sintering'), (1018, 'Lithium ion battery high nickel ternary positive electrode material preparation method, involves processing lithium source material using lithium source module according to mol ratio, and connecting sieving module with lithium element'), (1148, 'Ternary cathode material preparation for high-nickel single-crystal lithium ion battery, involves sintering precursor under air or oxygen conditions to obtain metal oxide A')]
+               ----------------------------------------
+               Label: lithium_rich_ternary_positive_electrode_material
+               Dimension: lithium
+               Description: This cluster focuses on lithium-rich ternary positive electrode materials that are recognized for their enhanced capacity and cycle stability.
+               Level: 3
+               Source: depth
+               # of Papers: 9
+               Example Papers: [(1095, 'Method for producing coated ternary positive electrode material, involves dissolving organic precipitator water bath in organic solvent, and dissolving cobalt salt, nickel salt, manganese salt and lithium salt in deionized water followed by sintering'), (1104, 'Preparation of lithium-rich ternary composite material used for positive electrode material of battery, involves dripping solution containing cobalt salt, nickel salt, manganese salt and lithium salt in solution of 8-hydroxyquinoline derivative'), (1351, 'Lithium-rich ternary negative electrode material, comprises lithium manganite-magnesium oxide compound, where lithium-rich ternary positive electrode material is prepared by dissolving surfactant in solvent, followed by cooling precursor dry powder')]
+               ----------------------------------------
+               Label: nickel_cobalt_manganese_ternary_positive_electrode_material
+               Dimension: lithium
+               Description: This cluster encompasses positive electrode materials based on the nickel-cobalt-manganese composition, widely used for their excellent performance in lithium batteries.
+               Level: 3
+               Source: depth
+               # of Papers: 127
+               Example Papers: [(1011, 'Method for manufacturing lithium battery positive electrode material, involves mixing nickel sulfate solution, cobalt sulfate solution and manganese sulfate solution, adding alkali solution and filtering mixture followed by sintering and pulverizing'), (1019, 'Aluminum doped ternary positive electrode material preparing method, involves determining pre-set time, adding oxidizing agent solution with reaction kettle, performing high temperature curing reaction process, and performing heat treatment process'), (1074, 'Preparing fluorine-doped nickel-cobalt-manganese ternary positive material involves adding aqueous solution of transition metal source, alkali liquid and ammonia water, stirring uniformly, heating to react and filtering to obtain mixture')]
+               ----------------------------------------
+               Label: fluoride_coated_ternary_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster focuses on ternary positive electrode materials that are coated with fluoride to enhance their electrochemical properties.
+               Level: 3
+               Source: depth
+               # of Papers: 6
+               Example Papers: [(1006, 'Method for coating positive electrode surface of lithium ion battery using ternary material, involves mixing lithium fluoride and strong polar solvent, and heating lithium fluoride volatile solvent washing filter at specific degrees Celsius'), (1099, 'New lithium-yttrium-aluminum-fluoride-based ternary positive electrode material coating agent useful in preparing ternary positive electrode material'), (1407, 'Preparation of long circulation ternary positive electrode material involves mixing ternary precursor positive electrode metal hydroxide and lithium hydroxide, calcining under preset conditions and crushing and sieving')]
+               ----------------------------------------
+               Label: magnesium_lithium_ternary_positive_electrode_material
+               Dimension: lithium
+               Description: This cluster focuses on ternary positive electrode materials that incorporate magnesium and lithium, enhancing electrochemical performance in batteries.
+               Level: 3
+               Source: width
+               # of Papers: 2
+               Example Papers: [(1000, 'High energy efficient lithium ion battery positive electrode composite material preparation method, involves preparing active substance material by using chemical formula, where substance material is made of lithium hydroxide and magnesium chloride'), (1264, 'Preparing magnesium-based metal-organic framework spherical magnesium oxide coated lithium ion battery ternary positive electrode material comprises e. g. taking N,N-dimethylformamide, absolute ethanol and deionized water and mixing')]
+               ----------------------------------------
+               Label: manganese_iron_based_ternary_positive_electrode_material
+               Dimension: lithium
+               Description: This cluster encompasses ternary positive electrode materials that utilize manganese and iron, known for their stability and capacity in lithium-ion batteries.
+               Level: 3
+               Source: width
+               # of Papers: 6
+               Example Papers: [(1027, 'Ternary composite lithium ion battery positive electrode material preparation method, involves using lithium salt, manganese salt and iron salt as raw materials to prepare saturated solution that is continuously stirred'), (1634, 'Anode active material useful in anode pole piece of battery, comprises shell covering surface of core and transition layer located between inner core comprising at least one of e.g. magnesium, zinc, nickel, manganese, iron, cobalt, titanium, yttrium, scandium and/or ruthenium and shell'), (1674, 'High-safety composite ternary material is high-safety composite material of manganese iron lithium phosphate coated ternary material, and inner layer of high-safety composite material is ternary material lithium-nickel-cobalt-manganese-metal oxide')]
+               ----------------------------------------
+               Label: cobalt_titanium_ternary_positive_electrode_material
+               Dimension: lithium
+               Description: This cluster focuses on ternary positive electrode materials that combine cobalt and titanium, aimed at improving battery performance and longevity.
+               Level: 3
+               Source: width
+               # of Papers: 3
+               Example Papers: [(1058, 'Preparation of ternary positive electrode material coated with cobalt and titanium used for lithium ion battery, involves using material made from ternary precursor and lithium carbonate, cobaltous oxide, lithium carbonate and titanium dioxide'), (1070, 'Lithium ion battery ternary layered positive electrode material, comprises lithium-nickel-cobalt-titanium-oxide component'), (3218, 'Preparing positive electrode active material involves performing sol-gel process by mixing alcohol solution of metal alkoxide with first composite oxide having lithium, atransition metal, magnesium, fluorine and oxygen, and stirring')]
+               ----------------------------------------
+               Label: nickel_manganese_tungsten_ternary_positive_electrode_material
+               Dimension: lithium
+               Description: This cluster includes ternary positive electrode materials comprising nickel, manganese, and tungsten, which enhance energy density and structural stability.
+               Level: 3
+               Source: width
+               # of Papers: 4
+               Example Papers: [(1233, 'Nickel-manganese-tungsten positive electrode material for lithium-ion battery, comprises nickel source, manganese source and tungsten source'), (1702, 'Preparing and modifying high nickel single crystal ternary material positive electrode, involves utilizing soluble nickel salt, manganese salt and tungsten compound, adding deionized water to prepare metal salt solution, and calcining material by stirring and ball milling followed by grinding'), (1872, 'Active material used for positive electrode for secondary battery, comprises lithium metal complex oxide comprising secondary particles including substance comprising lithium salt of oxoanion of transition metal, and conductive substance')]
+               ----------------------------------------
+               Label: cobalt_free_ternary_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster focuses on ternary positive electrode materials that are free from cobalt, promoting sustainability while maintaining high performance.
+               Level: 3
+               Source: width
+               # of Papers: 7
+               Example Papers: [(1463, 'Preparation of ternary cobalt-free positive electrode material involves sintering cobalt-free precursor and the lithium source under oxygen in the molar ratio of the cobalt-free precursor to the lithium source'), (1488, 'Preparing cobalt-free positive electrode material involves preparing cobalt-free positive electrode material precursor by mixing nickel salt, manganese salt solution, adding nano additive, and then processing ultrasonically'), (1907, 'Coated high-nickel cobalt-free positive electrode material comprises transition metal-doped mixed ion/electron conductor interface layer comprising lithium complex')]
+               ----------------------------------------
+          ----------------------------------------
+          Label: silicon_carbon_positive_electrode_materials
+          Dimension: lithium
+          Description: This cluster focuses on the use of silicon and carbon-based materials as positive electrodes in lithium batteries to enhance energy density and performance.
+          Level: 2
+          Source: width
+          # of Papers: 10
+          Example Papers: [(182, 'Silicon-carbon composite material used in field of cathode material preparation involves first shell layer covering silicon-carbon inner core and second shell layer covering first shell layer, nano-silicon provided on doped porous carbon, and doped porous carbon doped with metal and rare earth oxide'), (263, 'Preparing silicon-based cathode material useful in lithium-ion battery, comprises e.g. mixing silicon-based material, first component (i.e. lithium carbonate), second component (i.e. magnesium, calcium) and third component (i.e. fluorinated graphite) without solvent, and thermally treating'), (446, 'Positive electrode active substance for lithium secondary battery comprises silicon particles, ceramic material and composite material of conductive carbon')]
+          ----------------------------------------
+          Label: lithium_cobalt_based_positive_electrode_materials
+          Dimension: lithium
+          Description: This cluster encompasses various lithium-cobalt-based materials used for positive electrodes, focusing on their electrochemical properties and applications.
+          Level: 2
+          Source: width
+          # of Papers: 44
+          Example Papers: [(1009, 'Method for synthesizing lithium-cobalt oxide/carbon positive pole material, involves mixing cobalt oxide and organic carbon, followed by obtaining lithium-cobalt oxide/carbon positive pole material through air flow classification'), (1029, 'Method for preparing large-grained lithium cobalt dioxide positive material, involves calcining lithium salt and tricobalt tetroxide, and crushing synthetic material-A, followed by washing lithium cobaltate product with deionized water'), (1053, 'Method for preparing graphene composite lithium cobalt acid lithium positive electrode material, involves coating graphene thin film with lithium cobalt oxide to form graphene composite lithium cobalt acid lithium positive electrode material')]
+          ----------------------------------------
+          Children:
+               Label: lithium_cobalt_oxide_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster focuses on various lithium cobalt oxide materials used specifically for positive electrodes, highlighting their properties and applications.
+               Level: 3
+               Source: depth
+               # of Papers: 9
+               Example Papers: [(1009, 'Method for synthesizing lithium-cobalt oxide/carbon positive pole material, involves mixing cobalt oxide and organic carbon, followed by obtaining lithium-cobalt oxide/carbon positive pole material through air flow classification'), (1087, 'High-voltage negative electrode material comprises lithium-cobalt oxide for manufacture of high-voltage negative electrode material'), (1320, 'Positive electrode active material used in positive electrode for lithium secondary batteries, comprises secondary particles comprising lithium cobalt oxide comprising primary particles')]
+               ----------------------------------------
+               Label: lithium_cobaltate_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster encompasses various lithium cobaltate materials utilized in positive electrodes, focusing on their electrochemical characteristics.
+               Level: 3
+               Source: depth
+               # of Papers: 28
+               Example Papers: [(1029, 'Method for preparing large-grained lithium cobalt dioxide positive material, involves calcining lithium salt and tricobalt tetroxide, and crushing synthetic material-A, followed by washing lithium cobaltate product with deionized water'), (1053, 'Method for preparing graphene composite lithium cobalt acid lithium positive electrode material, involves coating graphene thin film with lithium cobalt oxide to form graphene composite lithium cobalt acid lithium positive electrode material'), (1059, 'New phosphorus-sulfur double-doped lithium cobaltate positive electrode material prepared by e.g. mixing cobalt salt and lithium source, grinding, calcining, and mixing with nano-sulfur powder and sodium hypophosphite monohydrate, calcining and washing')]
+               ----------------------------------------
+               Label: modified_lithium_cobalt_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster includes modified lithium cobalt materials for positive electrodes, emphasizing enhancements in performance and efficiency.
+               Level: 3
+               Source: depth
+               # of Papers: 6
+               Example Papers: [(1483, 'Preparing modified lithium ion battery positive electrode material involves mixing sodium thiosulfate, sodium dodecylbenzenesulfonate and sodium silicate with solvent, adding carbon nanotube to mixture and stirring, drying and heat preserving'), (1507, 'Preparing layered composite oxide coated positive electrode material involves uniformly mixing cobalt salt and Metal salt, sintering, mixing precursor with lithium salt and additive, separating intercalated layered titanate and heat--treating material with layered composite oxide coated'), (1590, 'Secondary battery used in e.g. vehicle, has positive electrode having active material, and negative electrode, and concentration of titanium in surface layer portion of particles higher than concentration of titanium in inside of particles')]
+               ----------------------------------------
+               Label: doped_lithium_cobalt_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster focuses on lithium cobalt materials that have been doped to improve their electrochemical properties for positive electrodes.
+               Level: 3
+               Source: depth
+               # of Papers: 4
+               Example Papers: [(1917, 'High voltage cobalt acid lithium battery positive electrode material used in lithium-ion batteries includes lithium cobalt oxide as inner core and coating layer coated on surface of lithium cobalt oxide, and lithium cobalt oxide as inner core doped with doped element'), (2371, 'New positive electrode material comprising lithium cobalt metal oxide complex, useful for lithium ion battery'), (2814, 'Lithium cobaltate composite material, comprises oxygen gas phase lithium cobaltate and coating layer coated on core body, where core body comprises oxygen gas phase lithium cobaltate')]
+               ----------------------------------------
+               Label: lithium_cobalt_nickel_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster pertains to lithium cobalt nickel-based materials used in positive electrodes, highlighting their specific applications and benefits.
+               Level: 3
+               Source: depth
+               ----------------------------------------
+          ----------------------------------------
+          Label: lithium_vanadium_positive_electrode_materials
+          Dimension: lithium
+          Description: This cluster focuses on lithium-vanadium compounds as positive electrode materials, highlighting their unique electrochemical characteristics.
+          Level: 2
+          Source: width
+          # of Papers: 12
+          Example Papers: [(982, 'Preparation of lithium vanadium phosphate positive electrode material involves taking vanadium source, lithium source and phosphorus source, mixing in ball mill, magnetically stirring, adding hydroxide, calcining, cooling and ball milling'), (1008, 'Preparation of vanadium phosphate positive electrode material of lithium-ion battery, involves reacting vanadium hydroxide with phosphoric acid solution, mixing obtained vanadium phosphate with lithium hydroxide or lithium carbonate, and sintering'), (1066, 'Preparing positive electrode material used in lithium ion battery, by dissolving vanadium source and reducing agent in deionized water for reduction reaction, adding lithium source and phosphorus source, heating, drying green gel and calcining')]
+          ----------------------------------------
+          Label: lithium_manganese_positive_electrode_materials
+          Dimension: lithium
+          Description: This cluster includes various lithium-manganese-based materials utilized in positive electrodes, emphasizing their structural and electrochemical properties.
+          Level: 2
+          Source: width
+          # of Papers: 97
+          Example Papers: [(966, 'Positive electrode active material for battery comprises lithium composite oxide containing fluorine, chlorine, nitrogen, sulfur, bromine, and/or iodine, and covering material that covers surface of lithium composite oxide'), (1010, 'Method for preparing lithium manganate positive material, involves dispersing mixed powder into aluminum nitrate solution followed by adding ammonia water, carrying out secondary heat treatment, cooling, crushing and grading'), (1043, 'Method for preparing positive electrode material of lithium ion battery, involves firing precursor material with lithium salt and/or hydrogen lithium oxide under other aerobic atmosphere, and crushing sintered material')]
+          ----------------------------------------
+          Children:
+               Label: surface_modified_lithium_manganese_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster focuses on lithium manganese positive electrode materials that have been surface modified to enhance their electrochemical performance.
+               Level: 3
+               Source: depth
+               # of Papers: 9
+               Example Papers: [(966, 'Positive electrode active material for battery comprises lithium composite oxide containing fluorine, chlorine, nitrogen, sulfur, bromine, and/or iodine, and covering material that covers surface of lithium composite oxide'), (1048, 'Surface-modification of electrode material used for lithium ion battery, involves mixing electrode material and organic solvent, stirring, performing solid-liquid separation process and performing heat-treatment of filter cake'), (1051, 'Preparing lithium ion conductor coated spinel lithium manganese oxide negative electrode material used in battery for automobile, involves performing hydrothermal coating by dispersing spinel lithium manganate precursor in anhydrous ethanol')]
+               ----------------------------------------
+               Label: lithium_manganate_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster encompasses various lithium manganate materials used in positive electrodes, highlighting their structural and electrochemical properties.
+               Level: 3
+               Source: depth
+               # of Papers: 28
+               Example Papers: [(1010, 'Method for preparing lithium manganate positive material, involves dispersing mixed powder into aluminum nitrate solution followed by adding ammonia water, carrying out secondary heat treatment, cooling, crushing and grading'), (1056, 'Modified graphene doped lithium manganate powder positive electrode material for use in lithium ion battery, comprises graphene oxide, active material, functional material, electric conduction material and bonding material'), (1101, 'Method for preparing hollow microsphere lithium manganate positive electrode material, involves dissolving manganese sulfate monohydrate in water by dropping ethanol, and ammonium bicarbonate in water, and filtering, washing and drying precipitate')]
+               ----------------------------------------
+               Label: lithium_manganese_iron_phosphate_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster includes positive electrode materials that combine lithium manganese with iron phosphate, focusing on their performance in batteries.
+               Level: 3
+               Source: depth
+               # of Papers: 18
+               Example Papers: [(1165, 'New positive electrode material precursor i.e. manganese-iron hydroxide useful in preparing positive electrode material, and in battery positive electrode material and lithium-ion battery'), (1543, 'Olivine-type lithium-based oxide primary particles used for mixed positive electrode active material, contains lithium-manganese-iron-metal phosphate and lithium-manganese-cobalt-metal-silicate, and has preset BET specific surface area'), (1777, 'Ferromanganese oxalate, prepared by flowing solution containing oxalic acid radical ion and mixed solution containing ferrous salt and bivalent manganese salt into reaction container, aging oxalic acid ferromanganese suspension and separating solid and liquid')]
+               ----------------------------------------
+               Label: lithium_manganese_complex_oxide
+               Dimension: lithium
+               Description: This cluster covers various complex oxide materials based on lithium manganese, which are used for enhancing battery performance.
+               Level: 3
+               Source: depth
+               # of Papers: 41
+               Example Papers: [(1043, 'Method for preparing positive electrode material of lithium ion battery, involves firing precursor material with lithium salt and/or hydrogen lithium oxide under other aerobic atmosphere, and crushing sintered material'), (1098, 'Method for preparing multi-element doped lithium manganese phosphate-carbon composite positive electrode material, involves sintering multi-element-doped lithium manganese phosphate precursor and heat treating sintered material'), (1138, 'Preparing lithium battery precursor in lithium battery, involves mixing the manganese salt, metal organic frameworks ligand and conductive medium with organic solvent to obtain mixed solution')]
+               ----------------------------------------
+          ----------------------------------------
+          Label: lithium_phosphate_positive_electrode_materials
+          Dimension: lithium
+          Description: This cluster focuses on lithium phosphate materials, exploring their role in enhancing the performance of positive electrodes in lithium batteries.
+          Level: 2
+          Source: width
+          # of Papers: 71
+          Example Papers: [(819, 'Preparing manganese-iron-lithium phosphate involves reducing waste lithium iron phosphate positive electrode powder for acid leaching, and then separating solid and liquid to obtain leaching solution dissolved with iron, phosphorus and lithium'), (1015, 'Phosphate-graphene foam positive electrode material preparation method, involves preparing graphene hydro-gel sheet with pyrene derivative solution and making graphene sheet self-assembly by using hydro-thermal process to obtain graphene hydro-gel'), (1135, 'Preparing positive electrode material useful for preparing lithium ion battery, comprises e.g. adding iron source, lithium source and carbon source into dispersion liquid, grinding slurry, drying, and mixing with beta-lithium aluminosilicate')]
+          ----------------------------------------
+          Children:
+               Label: manganese_iron_lithium_phosphate
+               Dimension: lithium
+               Description: This cluster focuses on manganese iron lithium phosphate compounds, which are explored for their applications in positive electrodes within lithium batteries.
+               Level: 3
+               Source: depth
+               # of Papers: 16
+               Example Papers: [(1539, 'Phosphate anode material useful in anode pole piece of lithium-ion battery, comprises inner core, middle transition layer and shell, which comprises manganese iron lithium phosphate layer and chemical vapor deposition carbon coating layer that coats the manganese iron lithium phosphate layer'), (1720, 'Positive electrode material useful in lithium-ion battery of electric device, comprises manganese iron lithium phosphate'), (1856, 'Composite phosphate positive electrode material used in lithium ion battery, comprises carbon-coated manganese-iron-lithium phosphate particles and multiple of metal oxide particles dispersed on surface of carbon-coated manganese-iron-lithium phosphate particles')]
+               ----------------------------------------
+               Label: lithium_phosphate_positive_electrode_materials_preparation_method
+               Dimension: lithium
+               Description: This cluster covers various preparation methods for lithium phosphate positive electrode materials, focusing on enhancing performance and efficiency.
+               Level: 3
+               Source: depth
+               # of Papers: 65
+               Example Papers: [(819, 'Preparing manganese-iron-lithium phosphate involves reducing waste lithium iron phosphate positive electrode powder for acid leaching, and then separating solid and liquid to obtain leaching solution dissolved with iron, phosphorus and lithium'), (1015, 'Phosphate-graphene foam positive electrode material preparation method, involves preparing graphene hydro-gel sheet with pyrene derivative solution and making graphene sheet self-assembly by using hydro-thermal process to obtain graphene hydro-gel'), (1135, 'Preparing positive electrode material useful for preparing lithium ion battery, comprises e.g. adding iron source, lithium source and carbon source into dispersion liquid, grinding slurry, drying, and mixing with beta-lithium aluminosilicate')]
+               ----------------------------------------
+               Label: lithium_manganese_phosphate_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster focuses on lithium manganese phosphate materials, emphasizing their significance in positive electrode applications for lithium batteries.
+               Level: 3
+               Source: depth
+               # of Papers: 7
+               Example Papers: [(1539, 'Phosphate anode material useful in anode pole piece of lithium-ion battery, comprises inner core, middle transition layer and shell, which comprises manganese iron lithium phosphate layer and chemical vapor deposition carbon coating layer that coats the manganese iron lithium phosphate layer'), (1842, 'Composite battery anode material comprises e.g. anode active material particle comprising core part and shell part which is multi-layer structure, where shell part comprises carbon coating layer and phosphate coating layer, and core part comprises lithium manganese phosphate doped with element'), (1873, 'Phosphate positive electrode material is metal-doped lithium manganese iron phosphate positive electrode material of carbon coating, and phosphate cathode material has a biomimetic structure, and biomimetic structure is urchin-like three-dimensional sphere')]
+               ----------------------------------------
+               Label: high_entropy_lithium_ferrous_phosphate
+               Dimension: lithium
+               Description: This cluster explores the innovative use of high entropy materials in lithium ferrous phosphate, aimed at improving electrode performance.
+               Level: 3
+               Source: depth
+               # of Papers: 1
+               Example Papers: [(1869, 'Synthesizing high-entropy lithium ferrous phosphate for energy storage material manufacturing field, involves grinding phosphorus source, metal compound, complexing agent and reducing agent, adding into comprehensive waste acid water for stirring reaction, heating and evaporating reaction product')]
+               ----------------------------------------
+               Label: lithium_sulfide_polyanion_positive_electrode_materials
+               Dimension: lithium
+               Description: This cluster investigates lithium sulfide polyanion materials for their potential as positive electrodes in lithium battery technology.
+               Level: 3
+               Source: depth
+               # of Papers: 1
+               Example Papers: [(2233, 'Positive electrode material useful in positive pole piece, secondary battery, battery module, battery pack and electric device, comprises lithium oxygenates and lithium sulfide containing poly anions')]
+               ----------------------------------------
+          ----------------------------------------
+     ----------------------------------------
+     Label: battery_recycling_process
+     Dimension: lithium
+     Description: This cluster covers the processes and technologies involved in recycling lithium batteries to recover valuable materials and reduce waste.
+     Level: 1
+     Source: width
+     # of Papers: 122
+     Example Papers: [(766, 'Preparation of cathode material for preparing lithium battery, involves discharging waste lithium-ion battery, disassembling waste graphite cathode sheet, cleaning, drying, heating obtained graphite, calcining, mixing with e.g. modified phenolic resin, stirring, filtering, drying, and carbonizing'), (767, 'Repairing and regenerating discarded lithium iron phosphate battery anode material comprises adding lithium iron phosphate battery anode material powder, carbon nanotube/graphene oxide/iron phosphate concentrate and cyclopyrrolidine to planetary ball mill, and performing high-temperature calcination'), (768, 'Method for recycling waste lithium iron phosphate pole piece, involves rolling pole piece without adhesive by rolling machine to separate aluminum foil and iron-lithium powder and completely separating active substance from current collector under action of roller sieve')]
+     ----------------------------------------
+     Children:
+          Label: lithium_iron_phosphate_recycling
+          Dimension: lithium
+          Description: This cluster encompasses the various processes and technologies involved in recycling lithium iron phosphate batteries to recover valuable materials and improve sustainability.
+          Level: 2
+          Source: depth
+          # of Papers: 38
+          Example Papers: [(767, 'Repairing and regenerating discarded lithium iron phosphate battery anode material comprises adding lithium iron phosphate battery anode material powder, carbon nanotube/graphene oxide/iron phosphate concentrate and cyclopyrrolidine to planetary ball mill, and performing high-temperature calcination'), (768, 'Method for recycling waste lithium iron phosphate pole piece, involves rolling pole piece without adhesive by rolling machine to separate aluminum foil and iron-lithium powder and completely separating active substance from current collector under action of roller sieve'), (772, 'Method for regenerating positive electrode material of waste lithium-ion battery, involves coating slurry containing high-voltage lithium salt, conductive carbon material and adhesive on surface of battery diaphragm to obtain lithium-supplementing high-voltage diaphragm')]
+          ----------------------------------------
+          Children:
+               Label: lithium_iron_phosphate_anode_material_regeneration
+               Dimension: lithium
+               Description: This cluster focuses on techniques and methods for regenerating and reusing lithium iron phosphate anode materials from recycled batteries.
+               Level: 3
+               Source: depth
+               # of Papers: 16
+               Example Papers: [(767, 'Repairing and regenerating discarded lithium iron phosphate battery anode material comprises adding lithium iron phosphate battery anode material powder, carbon nanotube/graphene oxide/iron phosphate concentrate and cyclopyrrolidine to planetary ball mill, and performing high-temperature calcination'), (772, 'Method for regenerating positive electrode material of waste lithium-ion battery, involves coating slurry containing high-voltage lithium salt, conductive carbon material and adhesive on surface of battery diaphragm to obtain lithium-supplementing high-voltage diaphragm'), (782, 'Method for recycling lithium element from waste lithium iron manganese phosphate anode material, comprises e.g. soaking nitrated roasting material in water, selectively leaching lithium during leaching process, and adding sodium carbonate to lithium-rich solution to prepare lithium carbonate')]
+               ----------------------------------------
+               Label: lithium_extraction_and_recycling_techniques
+               Dimension: lithium
+               Description: This cluster encompasses various methods for extracting lithium and recycling materials from lithium iron phosphate waste.
+               Level: 3
+               Source: depth
+               # of Papers: 27
+               Example Papers: [(768, 'Method for recycling waste lithium iron phosphate pole piece, involves rolling pole piece without adhesive by rolling machine to separate aluminum foil and iron-lithium powder and completely separating active substance from current collector under action of roller sieve'), (775, 'Selectively recovering lithium from waste lithium iron phosphate battery positive electrode coarse powder, comprises determining content of lithium iron phosphate in waste lithium iron phosphate positive electrode coarse powder, dropping hydrogen peroxide solution, and filtering reaction mixture'), (779, 'Recycling and treating waste lithium iron phosphate battery, comprises mixing lithium iron phosphate anode material, sodium bisulfate and sodium chloride, roasting, adding solvent, adding saturated sodium carbonate to lithium extracting solution, regulating pH, adding hydrogen peroxide and aging')]
+               ----------------------------------------
+               Label: waste_management_and_treatment_in_recycling
+               Dimension: lithium
+               Description: This cluster focuses on waste management strategies and treatment processes specifically for lithium iron phosphate battery recycling.
+               Level: 3
+               Source: depth
+               # of Papers: 10
+               Example Papers: [(779, 'Recycling and treating waste lithium iron phosphate battery, comprises mixing lithium iron phosphate anode material, sodium bisulfate and sodium chloride, roasting, adding solvent, adding saturated sodium carbonate to lithium extracting solution, regulating pH, adding hydrogen peroxide and aging'), (812, 'Recycling waste lithium iron phosphate involves placing pole piece containing waste lithium-iron phosphate into acid solution containing first oxidant for leaching to obtain leaching solution and residue, adjusting pH lixivium, precipitating impurities and filtering to obatin primary filtrate'), (816, 'Selectively removing copper and aluminum from waste lithium iron phosphate black powder lithium extracting slag, comprises mixing waste lithium iron phosphate black powder extracting lithium slag with trivalent iron solution, and reacting to obtain reacted slurry, and separating slurry')]
+               ----------------------------------------
+               Label: integrated_recycling_processes_for_lithium_iron_phosphate
+               Dimension: lithium
+               Description: This cluster involves integrated methods for recycling lithium iron phosphate materials alongside other battery components.
+               Level: 3
+               Source: depth
+               # of Papers: 10
+               Example Papers: [(768, 'Method for recycling waste lithium iron phosphate pole piece, involves rolling pole piece without adhesive by rolling machine to separate aluminum foil and iron-lithium powder and completely separating active substance from current collector under action of roller sieve'), (818, 'Recycling waste lithium iron phosphate core material comprises e.g. placing electric core in muffle furnace, air cooling, adding lithium carbonate, ammonium dihydrogen phosphate and ferrous oxalate to filtrate, uniformly stirring and drying, ball milling, calcining, and grinding'), (823, 'Recycling waste lithium iron phosphate black powder by rotary kiln method, comprises e.g. ball milling, granulating, oxidizing and roasting, and uniformly mixing the black powder with defluorinating agent in ball mill and granulating')]
+               ----------------------------------------
+               Label: electrochemical_recycling_methods
+               Dimension: lithium
+               Description: This cluster focuses on electrochemical methods for recycling lithium iron phosphate materials to recover lithium and other valuable components.
+               Level: 3
+               Source: depth
+               # of Papers: 5
+               Example Papers: [(846, 'Recycling and preparing lithium iron phosphate anode material, comprises reacting battery waste pole piece containing lithium iron phosphate, adding precipitant to mixed slurry, separating solid and liquid, making obtained filtrate pass by anion and cation exchange resin column and electrolysing'), (850, 'Recycling lithium iron phosphate in waste lithium battery, comprises e.g. coating slurry on boron-doped diamond and titanium sheet surface, drying, using boron-doped diamond electrode as anode, titanium sheet as cathode, electrolyzing electrolytic cell, filtering, washing, and calcining'), (870, 'Recycling lithium iron phosphate waste used in e.g. hybrid electric vehicle by adding cleaned lithium phosphate waste material to cathode electrolyte, applying current to electrolytic systems, electrolyzing lithium phosphate, passing lithium-ion through the diaphragm and recycling anode')]
+               ----------------------------------------
+          ----------------------------------------
+          Label: lithium_extraction_and_recovery
+          Dimension: lithium
+          Description: This cluster focuses on the techniques and methods for extracting and recovering lithium from various waste sources, emphasizing sustainability in lithium recycling.
+          Level: 2
+          Source: depth
+          # of Papers: 56
+          Example Papers: [(771, 'A method for selectively recycling lithium from retired battery powder comprises e.g. mixing and roasting retired battery powder, metal source additive and reducing agent to obtain reduced battery powder, pulping, carrying out carbonization reaction and oxidation selective lithium extraction'), (775, 'Selectively recovering lithium from waste lithium iron phosphate battery positive electrode coarse powder, comprises determining content of lithium iron phosphate in waste lithium iron phosphate positive electrode coarse powder, dropping hydrogen peroxide solution, and filtering reaction mixture'), (779, 'Recycling and treating waste lithium iron phosphate battery, comprises mixing lithium iron phosphate anode material, sodium bisulfate and sodium chloride, roasting, adding solvent, adding saturated sodium carbonate to lithium extracting solution, regulating pH, adding hydrogen peroxide and aging')]
+          ----------------------------------------
+          Children:
+               Label: selective_lithium_extraction
+               Dimension: lithium
+               Description: This cluster focuses on methods and techniques for selectively extracting lithium from various waste sources, ensuring high purity and efficiency.
+               Level: 3
+               Source: depth
+               # of Papers: 18
+               Example Papers: [(771, 'A method for selectively recycling lithium from retired battery powder comprises e.g. mixing and roasting retired battery powder, metal source additive and reducing agent to obtain reduced battery powder, pulping, carrying out carbonization reaction and oxidation selective lithium extraction'), (775, 'Selectively recovering lithium from waste lithium iron phosphate battery positive electrode coarse powder, comprises determining content of lithium iron phosphate in waste lithium iron phosphate positive electrode coarse powder, dropping hydrogen peroxide solution, and filtering reaction mixture'), (782, 'Method for recycling lithium element from waste lithium iron manganese phosphate anode material, comprises e.g. soaking nitrated roasting material in water, selectively leaching lithium during leaching process, and adding sodium carbonate to lithium-rich solution to prepare lithium carbonate')]
+               ----------------------------------------
+               Label: lithium_recycling_processes
+               Dimension: lithium
+               Description: This cluster encompasses various processes and technologies for recycling lithium from different battery materials and waste sources.
+               Level: 3
+               Source: depth
+               # of Papers: 54
+               Example Papers: [(771, 'A method for selectively recycling lithium from retired battery powder comprises e.g. mixing and roasting retired battery powder, metal source additive and reducing agent to obtain reduced battery powder, pulping, carrying out carbonization reaction and oxidation selective lithium extraction'), (775, 'Selectively recovering lithium from waste lithium iron phosphate battery positive electrode coarse powder, comprises determining content of lithium iron phosphate in waste lithium iron phosphate positive electrode coarse powder, dropping hydrogen peroxide solution, and filtering reaction mixture'), (779, 'Recycling and treating waste lithium iron phosphate battery, comprises mixing lithium iron phosphate anode material, sodium bisulfate and sodium chloride, roasting, adding solvent, adding saturated sodium carbonate to lithium extracting solution, regulating pH, adding hydrogen peroxide and aging')]
+               ----------------------------------------
+               Label: lithium_extraction_techniques
+               Dimension: lithium
+               Description: This cluster focuses on various techniques employed for extracting lithium from waste sources, including leaching and ion exchange methods.
+               Level: 3
+               Source: depth
+               # of Papers: 24
+               Example Papers: [(771, 'A method for selectively recycling lithium from retired battery powder comprises e.g. mixing and roasting retired battery powder, metal source additive and reducing agent to obtain reduced battery powder, pulping, carrying out carbonization reaction and oxidation selective lithium extraction'), (782, 'Method for recycling lithium element from waste lithium iron manganese phosphate anode material, comprises e.g. soaking nitrated roasting material in water, selectively leaching lithium during leaching process, and adding sodium carbonate to lithium-rich solution to prepare lithium carbonate'), (789, 'Recycling and purifying lithium-ion in ferrophosphorus comprises taking ferrophosphorus slag, pouring phosphorus iron slag calcined, adding deionized water, transferring ferrophosphorus slag slurry, adding pure water to material liquid filling, concentrating and recycling ferrophosphorus slag slurry')]
+               ----------------------------------------
+               Label: lithium_recovery_methods
+               Dimension: lithium
+               Description: This cluster focuses on methods specifically aimed at recovering lithium from various waste sources post-extraction.
+               Level: 3
+               Source: depth
+               # of Papers: 15
+               Example Papers: [(788, 'Method for recycling waste electrode materials by in-situ thermal reduction coupled with electrochemistry comprises electrolyzing water immersion solution by cation exchange membrane, dissolving lithium hydroxide, evaporating and crystallizing, and separating solid-liquid leaching solution'), (796, 'Device for preferentially extracting lithium from waste lithium ion battery material, comprises machine box, feeding box, motor, belt, where upper part of machine box connected with feeding box, right lower part connected with motor through bolt, front part crushing roller shaft connected with gear'), (808, 'Synergistic extraction of lithium and transition metal from waste battery, involves adding amine-based ionic liquid with trialkylphosphine oxide to battery leachate aqueous phase, extracting into phase of e.g. nickel and cobalt and lithium-enriched raffinate, and adding sodium carbonate to raffinate')]
+               ----------------------------------------
+          ----------------------------------------
+          Label: battery_waste_management
+          Dimension: lithium
+          Description: This cluster includes strategies and technologies for managing waste from lithium batteries, focusing on recycling processes and environmental impact reduction.
+          Level: 2
+          Source: depth
+          # of Papers: 53
+          Example Papers: [(766, 'Preparation of cathode material for preparing lithium battery, involves discharging waste lithium-ion battery, disassembling waste graphite cathode sheet, cleaning, drying, heating obtained graphite, calcining, mixing with e.g. modified phenolic resin, stirring, filtering, drying, and carbonizing'), (769, 'Preparing ultra-high strength aluminum lithium alloy, comprises e.g. preparing aluminum alloy powder by mixing pure aluminum powder with simple substance powder, and preparing battery positive electrode material powder by ball milling and crushing'), (773, 'Lithium metal battery scrapped processing device, has activated carbon absorber arranged in filter cartridge and for absorbing organic matter, and silencing fan arranged in front part of activated carbon absorbent for discharging processed smoke')]
+          ----------------------------------------
+          Children:
+               Label: lithium_battery_recycling_technologies
+               Dimension: lithium
+               Description: This cluster focuses on various technologies and methods for recycling lithium batteries, including processes for recovering valuable materials and ensuring environmental safety.
+               Level: 3
+               Source: depth
+               # of Papers: 21
+               Example Papers: [(790, 'Preparation of cross-scale lithium air battery anode material by using waste lithium battery used in energy storage system, involves e.g. dismantling waste nickel-cobalt-manganese ternary lithium-ion battery, soaking in N-N,dimethylpyrrolidone solution and ultrasonically obtaining leaching solution'), (800, 'Cleaning and recycling key metal of retired lithium battery in short range, comprises discharging, disassembling and peeling retired lithium battery, adding sodium carbonate to leaching solution to perform lithium precipitation reaction to obtain lithium precipitation slurry'), (811, 'Waste lithium battery pole piece recycling device, has magnet fixedly installed on inner wall of conveying groove, rotating column rotatably installed on surface of baffle plate, and vibration sheet fixedly installed on surface of baffle plate')]
+               ----------------------------------------
+               Label: lithium_electrode_material_recycling
+               Dimension: lithium
+               Description: This cluster encompasses the recycling processes specifically aimed at recovering and regenerating lithium electrode materials from spent batteries.
+               Level: 3
+               Source: depth
+               # of Papers: 17
+               Example Papers: [(766, 'Preparation of cathode material for preparing lithium battery, involves discharging waste lithium-ion battery, disassembling waste graphite cathode sheet, cleaning, drying, heating obtained graphite, calcining, mixing with e.g. modified phenolic resin, stirring, filtering, drying, and carbonizing'), (793, 'Method for selectively separating and regenerating graphite from waste battery black powder, involves slurring waste black powder of positive electrode active material by water to obtain slurry, blowing oxygen into slurry and performing first section modification treatment'), (795, 'Method for regenerating positive electrode material of waste lithium-ion battery used in e.g. energy automobile, involves performing hydrothermal treatment to raw material solution of additive, and separating solid and liquid to obtain filtrate and filter residue')]
+               ----------------------------------------
+               Label: lithium_battery_waste_processing
+               Dimension: lithium
+               Description: This cluster focuses on the processing and management of waste materials generated from lithium batteries, emphasizing eco-friendly and efficient methods.
+               Level: 3
+               Source: depth
+               # of Papers: 27
+               Example Papers: [(769, 'Preparing ultra-high strength aluminum lithium alloy, comprises e.g. preparing aluminum alloy powder by mixing pure aluminum powder with simple substance powder, and preparing battery positive electrode material powder by ball milling and crushing'), (773, 'Lithium metal battery scrapped processing device, has activated carbon absorber arranged in filter cartridge and for absorbing organic matter, and silencing fan arranged in front part of activated carbon absorbent for discharging processed smoke'), (778, 'Waste lithium ion power lithium battery electric crushing processing device, has interval feeding mechanism, which is set on middle upper part of one side of processing box, and material cleaning mechanism set on middle lower part of one side of processing box')]
+               ----------------------------------------
+          ----------------------------------------
+     ----------------------------------------
+----------------------------------------

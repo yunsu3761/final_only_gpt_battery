@@ -1,0 +1,42 @@
+turing lithium hydroxide through multi-stage filtration systems. Additionally, techniques for mixing, crushing, and surface modification for producing active materials for lithium secondary batteries are also included. Such technologies maximize the purity and efficiency of lithium and contribute to improving productivity through customized processes based on resource characteristics. This classification includes innovations in lithium resource extraction and battery material manufacturing but excludes the production of completed lithium-ion batteries or non-commercial uses of lithium resources.
+Running classification on 3932 papers...
+[LLM] Using: GPT
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 3932/3932 [1:26:19<00:00,  1.32s/it]
+Saving classification checkpoint to: datasets/posco/classification_checkpoint.json
+{'cathode_material': 1857, 'anode_material': 2209, 'solid_electrolyte': 460, 'recycling': 212, 'lithium': 1887}
+######## STEP 4: ITERATIVELY CLASSIFY & EXPAND ########
+VISITING battery (cathode_material) AT LEVEL 0. WE HAVE 4 NODES LEFT IN THE QUEUE!
+[LLM] Using: GPT
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 1857/1857 [1:03:19<00:00,  2.05s/it]
+classification: {'ncm_cathodes': 549, 'ncma_cathode_material': 69, 'nca_cathode_materials': 31, 'cathode_material_lmr': 95, 'cathode_material_nmx': 37, 'cobalt_based_cathode_materials': 109, 'lfp_cathode_material': 127, 'lmfp_cathode_materials': 16, 'lmo_cathodes': 71, 'cathode_material_composite_cathode_material': 225, 'sodium_based_cathode_materials': 174, 'cathode_materials_other': 220, 'cathode_material_evaluation_method': 4, 'unlabeled': 247}
+node battery (cathode_material) has 247 unlabeled papers!
+[LLM] Using: GPT
+ 45%|██████████████████████████████████████████████████████████████████████▋                                                                                     | 112/247 [02:17<02:45,  1.23s/it]
+Traceback (most recent call last):
+  File "/root/taxoadapt_only_gpt/main2.py", line 486, in <module>
+    main(args)
+  File "/root/taxoadapt_only_gpt/main2.py", line 399, in main
+    new_sibs = expandNodeWidth(args, curr_node, id2node, label2node)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/taxoadapt_only_gpt/expansion.py", line 40, in expandNodeWidth
+    exp_outputs = promptLLM(args=args, prompts=exp_prompts, schema=WidthExpansionSchema, max_new_tokens=300, json_mode=True, temperature=0.6, top_p=0.99)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/taxoadapt_only_gpt/model_definitions.py", line 135, in promptLLM
+    return promptGPT(args, prompts, schema, max_new_tokens, json_mode, temperature, top_p)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/taxoadapt_only_gpt/model_definitions.py", line 107, in promptGPT
+    response = args.client['gpt'].chat.completions.create(model=model, stream=False, messages=messages, 
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/taxoadapt_only_gpt/.venv/lib/python3.11/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/taxoadapt_only_gpt/.venv/lib/python3.11/site-packages/openai/resources/chat/completions/completions.py", line 1192, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "/root/taxoadapt_only_gpt/.venv/lib/python3.11/site-packages/openai/_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/taxoadapt_only_gpt/.venv/lib/python3.11/site-packages/openai/_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.PermissionDeniedError: Error code: 403
+(taxoadapt-only-gpt) root@fcc2c252a4ba:~/taxoadapt_only_gpt# 

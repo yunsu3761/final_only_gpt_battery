@@ -1,0 +1,1972 @@
+{
+    "label": "battery",
+    "description": "Recycling is the entire process of recovering valuable metals and materials from end-of-life products, especially waste batteries and metal scrap, to either reuse them or input them for the production of new products. This process is becoming increasingly important with the proliferation of electric vehicles and energy storage systems (ESS) and can be broadly divided into three stages: pre-treatment, post-treatment, and material remanufacturing. In particular, effective extraction of precious metals such as lithium, nickel, and cobalt is essential in waste battery recycling, along with techniques to convert these into new battery materials. For example, one method for producing cathode active materials for lithium-ion batteries involves the grinding of a mixture that includes lithium compounds, nickel compounds, manganese compounds, and cobalt compounds. Additionally, the technology for extracting lithium from brine involves generating lithium leachate using an ion exchange reactor, which plays a crucial role in recovering lithium from waste batteries. These technologies contribute to quality enhancement through impurity removal, high-purity lithium compound production, and recrystallization processes. Such recycling processes minimize environmental impacts through sustainable resource management and play a significant role in establishing new raw material supply chains, emphasizing the promotion of reuse of metals and compounds. This recycling technology primarily focuses on the recovery and recycling of waste batteries and metal scraps, differing from existing technologies related to waste disposal.",
+    "level": 0,
+    "source": "Initial",
+    "example_papers": [
+        [
+            36,
+            "Method for coating modified graphite negative electrode material for lithium ion batteries, involves carbonizing industrial-grade artificial graphite, sodium chloride-potassium chloride as molten salt medium, asphalt as carbon source, cooling, washing with water, drying, and sieving"
+        ],
+        [
+            136,
+            "Device for preparing silicon-carbon composite material by plasma, has silicon-carbon material processing mechanism that is fixedly mounted on outer surface of hollow sleeve and is provided to synchronously process prepared silicon-carbon material in real time"
+        ],
+        [
+            143,
+            "Producing cathode material by using waste fabric involves adding porous carbon into fluidized bed vapor deposition reactor, performing vapor deposition silicon reaction, introducing carbon source and inert gas for carbon coating reaction, cooling, depolymerizing, dispersing and sieving"
+        ],
+        [
+            236,
+            "High-efficiency chemical vapor deposition system used for preparing silicon-based cathode material, comprises rotary furnace connected with air inlet component, separator main body provided with recycling gas pipe, and waste gas pipes connected to post-processing device"
+        ],
+        [
+            317,
+            "Wet coating device for lithium battery silicon-carbon negative electrode material comprises stirring kettle, steam drying furnace which is cylinder body arranged along horizontal direction"
+        ],
+        [
+            368,
+            "Composite useful in negative electrode material for lithium ion battery comprises carbon-coated silicon nanoparticles"
+        ],
+        [
+            766,
+            "Preparation of cathode material for preparing lithium battery, involves discharging waste lithium-ion battery, disassembling waste graphite cathode sheet, cleaning, drying, heating obtained graphite, calcining, mixing with e.g. modified phenolic resin, stirring, filtering, drying, and carbonizing"
+        ],
+        [
+            767,
+            "Repairing and regenerating discarded lithium iron phosphate battery anode material comprises adding lithium iron phosphate battery anode material powder, carbon nanotube/graphene oxide/iron phosphate concentrate and cyclopyrrolidine to planetary ball mill, and performing high-temperature calcination"
+        ],
+        [
+            768,
+            "Method for recycling waste lithium iron phosphate pole piece, involves rolling pole piece without adhesive by rolling machine to separate aluminum foil and iron-lithium powder and completely separating active substance from current collector under action of roller sieve"
+        ],
+        [
+            769,
+            "Preparing ultra-high strength aluminum lithium alloy, comprises e.g. preparing aluminum alloy powder by mixing pure aluminum powder with simple substance powder, and preparing battery positive electrode material powder by ball milling and crushing"
+        ]
+    ],
+    "paper_ids": [
+        36,
+        136,
+        143,
+        236,
+        317,
+        368,
+        766,
+        767,
+        768,
+        769,
+        770,
+        771,
+        772,
+        773,
+        774,
+        775,
+        776,
+        777,
+        778,
+        779,
+        780,
+        781,
+        782,
+        783,
+        784,
+        785,
+        786,
+        787,
+        788,
+        789,
+        790,
+        791,
+        793,
+        794,
+        795,
+        796,
+        797,
+        798,
+        799,
+        800,
+        801,
+        802,
+        803,
+        804,
+        805,
+        806,
+        807,
+        808,
+        809,
+        810,
+        811,
+        812,
+        813,
+        814,
+        815,
+        816,
+        817,
+        818,
+        819,
+        820,
+        821,
+        822,
+        823,
+        824,
+        825,
+        827,
+        828,
+        829,
+        830,
+        831,
+        832,
+        833,
+        834,
+        835,
+        836,
+        837,
+        838,
+        839,
+        840,
+        841,
+        842,
+        843,
+        844,
+        845,
+        846,
+        847,
+        848,
+        849,
+        850,
+        851,
+        852,
+        853,
+        854,
+        855,
+        856,
+        857,
+        858,
+        859,
+        860,
+        861,
+        862,
+        863,
+        865,
+        866,
+        867,
+        868,
+        869,
+        870,
+        871,
+        872,
+        873,
+        874,
+        875,
+        876,
+        877,
+        878,
+        879,
+        880,
+        881,
+        882,
+        883,
+        884,
+        885,
+        886,
+        887,
+        888,
+        889,
+        890,
+        891,
+        892,
+        893,
+        894,
+        895,
+        896,
+        897,
+        898,
+        899,
+        900,
+        901,
+        902,
+        903,
+        904,
+        905,
+        906,
+        907,
+        908,
+        910,
+        911,
+        912,
+        913,
+        914,
+        915,
+        916,
+        917,
+        918,
+        919,
+        920,
+        921,
+        922,
+        923,
+        924,
+        925,
+        926,
+        927,
+        928,
+        929,
+        930,
+        931,
+        932,
+        933,
+        934,
+        935,
+        936,
+        937,
+        938,
+        939,
+        940,
+        941,
+        942,
+        943,
+        944,
+        945,
+        946,
+        947,
+        948,
+        949,
+        950,
+        951,
+        952,
+        953,
+        954,
+        955,
+        956,
+        957,
+        958,
+        1058,
+        1902,
+        2180,
+        2225,
+        2437,
+        2640,
+        2749,
+        2795,
+        2936,
+        3075,
+        3258,
+        3449,
+        3460,
+        3481,
+        3626,
+        3781,
+        3918
+    ],
+    "children": [
+        {
+            "label": "recycling_preprocessing",
+            "description": "The stage of safely dismantling and crushing spent batteries to produce intermediate materials (black mass, black alloy) suitable for subsequent processes is a crucial part of the recycling process. It is becoming increasingly important as the need for recycling spent batteries grows due to the proliferation of electric vehicles and energy storage systems (ESS). In this stage, valuable metals are recovered through the safe dismantling and crushing of spent batteries, which are then converted into intermediate materials that can be utilized in subsequent processes, such as black mass or black alloy.",
+            "level": 1,
+            "source": "Initial",
+            "example_papers": [
+                [
+                    36,
+                    "Method for coating modified graphite negative electrode material for lithium ion batteries, involves carbonizing industrial-grade artificial graphite, sodium chloride-potassium chloride as molten salt medium, asphalt as carbon source, cooling, washing with water, drying, and sieving"
+                ],
+                [
+                    768,
+                    "Method for recycling waste lithium iron phosphate pole piece, involves rolling pole piece without adhesive by rolling machine to separate aluminum foil and iron-lithium powder and completely separating active substance from current collector under action of roller sieve"
+                ],
+                [
+                    769,
+                    "Preparing ultra-high strength aluminum lithium alloy, comprises e.g. preparing aluminum alloy powder by mixing pure aluminum powder with simple substance powder, and preparing battery positive electrode material powder by ball milling and crushing"
+                ],
+                [
+                    773,
+                    "Lithium metal battery scrapped processing device, has activated carbon absorber arranged in filter cartridge and for absorbing organic matter, and silencing fan arranged in front part of activated carbon absorbent for discharging processed smoke"
+                ],
+                [
+                    777,
+                    "Continuous recycling device of lithium-ion battery positive plate has first driving piece in transmission connection with pulse piece to make pulse piece selectively against positive plate, and discharging mechanism set to discharge aluminum foil separated by positive plate"
+                ],
+                [
+                    778,
+                    "Waste lithium ion power lithium battery electric crushing processing device, has interval feeding mechanism, which is set on middle upper part of one side of processing box, and material cleaning mechanism set on middle lower part of one side of processing box"
+                ],
+                [
+                    781,
+                    "Method for disassembling and recycling multi-lamination electric core in technical field of new energy lithium battery, involves transferring negative and negative plates to positive and negative blanking elastic clip and transferred to discharge hole to recycle and store"
+                ],
+                [
+                    783,
+                    "Recycling of cathode material involves crushing mixture of anode and cathode in waste new energy battery to obtain crushed matter, removing current collector metal, separating water to obatin carbon powder, adding oxalic acid, pyrolyzing, vacuum distilling, and discharging generated carbonyl metal"
+                ],
+                [
+                    785,
+                    "Lithium battery crushing and recycling machine, comprises cylinder body set at lower end of screening box, and screening cylinder rotatably connected in cylinder body, where periphery of cylinder body is connected with liquid discharging pipe"
+                ],
+                [
+                    786,
+                    "Recycling graphite from carbon residue of waste lithium ion battery comprises performing scattering treatment on pyrolytic carbon residues and sieving, grinding small particle material, and grading to obtain graphite coarse powder"
+                ]
+            ],
+            "paper_ids": [
+                36,
+                768,
+                769,
+                773,
+                777,
+                778,
+                781,
+                783,
+                785,
+                786,
+                794,
+                796,
+                806,
+                810,
+                811,
+                814,
+                818,
+                828,
+                833,
+                836,
+                840,
+                842,
+                843,
+                844,
+                845,
+                849,
+                856,
+                863,
+                869,
+                871,
+                872,
+                878,
+                879,
+                880,
+                882,
+                883,
+                886,
+                887,
+                896,
+                898,
+                899,
+                900,
+                902,
+                907,
+                911,
+                915,
+                917,
+                919,
+                920,
+                924,
+                926,
+                929,
+                930,
+                931,
+                935,
+                938,
+                940,
+                942,
+                943,
+                945,
+                947,
+                954
+            ],
+            "children": [
+                {
+                    "label": "recycling_preprocessing_storage_diagnosis",
+                    "description": "The stage of safely storing collected waste batteries and diagnosing residual capacity, internal resistance, and exterior damage is one of the key processes in the recycling of waste batteries, which is increasing with the expansion of electric vehicles and energy storage systems (ESS). This stage emphasizes assessing the suitability of subsequent processes through measurements of residual capacity and internal resistance. In this process, electrochemical tests and non-destructive testing equipment are utilized to verify the performance and safety of the batteries, thereby providing essential information for the manufacture of intermediate materials (black mass, black alloy) necessary for safe disassembly and crushing. Related patents encompass technologies for the production of anode active materials for lithium secondary batteries, lithium extraction methods, cathode materials, and electrode surface modification technologies, demonstrating how each of these technologies contributes to the recycling and reuse of waste batteries. For instance, lithium metal anodes and lithium silicon alloy/carbon composite materials are essential for maximizing the performance of lithium-ion batteries due to their high electrical conductivity. Moreover, in lithium extraction technology, methods for enhancing impurity removal and efficiency are proposed by utilizing ion exchange reactors that selectively absorb lithium from brine. These technological innovations are expected to make significant contributions to the successful implementation of waste battery recycling and sustainable resource recovery.",
+                    "level": 2,
+                    "source": "Initial",
+                    "example_papers": [
+                        [
+                            36,
+                            "Method for coating modified graphite negative electrode material for lithium ion batteries, involves carbonizing industrial-grade artificial graphite, sodium chloride-potassium chloride as molten salt medium, asphalt as carbon source, cooling, washing with water, drying, and sieving"
+                        ],
+                        [
+                            781,
+                            "Method for disassembling and recycling multi-lamination electric core in technical field of new energy lithium battery, involves transferring negative and negative plates to positive and negative blanking elastic clip and transferred to discharge hole to recycle and store"
+                        ],
+                        [
+                            863,
+                            "Stripping agent for separating positive electrode active material from positive electrode current collector of waste lithium ion battery, comprises solvent component, that is used for swelling adhesive in positive electrode of waste lithium ion battery so as to reduce overflow of gas"
+                        ],
+                        [
+                            871,
+                            "Recycling and processing device of chemical battery for vehicle, has pairs of connecting rods which are respectively arranged on both sides of top end of driving sleeve, where free ends of each pair of connecting rods are connected with clamping plates"
+                        ],
+                        [
+                            886,
+                            "Method for recycling positive electrode material of ternary lithium battery by plasma, involves adjusting roasting temperature of plasma torch, continuously roasting nickel-cobalt oxide on furnace plate, and cooling and recycling gas"
+                        ],
+                        [
+                            899,
+                            "Synthesizing nickel-cobalt-manganese-based perovskite by waste lithium battery comprises mixing active substance containing nickel-cobalt-manganese simple substance with substance containing lanthanum, strontium, calcium or barium element and grinding, and calcining grinded mixture"
+                        ],
+                        [
+                            911,
+                            "Waste battery processing device for uses in waste battery processing system using photo-thermal source, has shell is provided with reaction cavity and feeding port and discharging port connected with reaction cavity, and second cavity connected with first cavity"
+                        ],
+                        [
+                            935,
+                            "Recycling used lithium batteries comprises recovering energy from used lithium battery and select suitable disassembly process, determining cascade utilization value of cells based on functionality evaluation index and safety performance test index, and grouping cells with cascade utilization value"
+                        ],
+                        [
+                            954,
+                            "Insulating resistance measuring device for primarily recycling and sorting lithium battery, has calculating module that calculates anode and cathode insulating resistances of lithium battery to shell ground based on Kirchhoff current law"
+                        ]
+                    ],
+                    "paper_ids": [
+                        36,
+                        781,
+                        863,
+                        871,
+                        886,
+                        899,
+                        911,
+                        935,
+                        954
+                    ]
+                },
+                {
+                    "label": "recycling_preprocessing_discharging_crushing",
+                    "description": "After removing residual charge using saline, low-temperature, and energy recovery methods, the process of crushing in a vacuum, nitrogen, and wet environment prevents fires and separates metals, plastics, and electrode materials. This is a critical stage of battery recycling, aimed at recovering precious metals and materials through safe disassembly and recycling. This technology includes charge removal during the pretreatment process, crushing under vacuum and nitrogen environments, and efficient separation of electrode materials, metals, and plastics, promoting the safe recycling of waste batteries overall. Related patents present various methodologies for extracting and refining precious metals such as lithium, nickel, and cobalt; for instance, devices like \"ion exchange reactors for generating lithium eluate solutions\" are utilized in these processes. Additionally, techniques such as \"methods for extracting lithium from saline\" have gained attention, incorporating the use of chemical additives to effectively separate lithium. These technologies contribute to the safe processing of waste batteries while maximizing resource recovery, with increasing importance in conjunction with the spread of electric vehicles and energy storage devices. This process focuses on the disassembly and crushing of waste batteries, excluding the safe handling of fertilizers and chemicals.",
+                    "level": 2,
+                    "source": "Initial",
+                    "example_papers": [
+                        [
+                            768,
+                            "Method for recycling waste lithium iron phosphate pole piece, involves rolling pole piece without adhesive by rolling machine to separate aluminum foil and iron-lithium powder and completely separating active substance from current collector under action of roller sieve"
+                        ],
+                        [
+                            769,
+                            "Preparing ultra-high strength aluminum lithium alloy, comprises e.g. preparing aluminum alloy powder by mixing pure aluminum powder with simple substance powder, and preparing battery positive electrode material powder by ball milling and crushing"
+                        ],
+                        [
+                            773,
+                            "Lithium metal battery scrapped processing device, has activated carbon absorber arranged in filter cartridge and for absorbing organic matter, and silencing fan arranged in front part of activated carbon absorbent for discharging processed smoke"
+                        ],
+                        [
+                            777,
+                            "Continuous recycling device of lithium-ion battery positive plate has first driving piece in transmission connection with pulse piece to make pulse piece selectively against positive plate, and discharging mechanism set to discharge aluminum foil separated by positive plate"
+                        ],
+                        [
+                            778,
+                            "Waste lithium ion power lithium battery electric crushing processing device, has interval feeding mechanism, which is set on middle upper part of one side of processing box, and material cleaning mechanism set on middle lower part of one side of processing box"
+                        ],
+                        [
+                            783,
+                            "Recycling of cathode material involves crushing mixture of anode and cathode in waste new energy battery to obtain crushed matter, removing current collector metal, separating water to obatin carbon powder, adding oxalic acid, pyrolyzing, vacuum distilling, and discharging generated carbonyl metal"
+                        ],
+                        [
+                            785,
+                            "Lithium battery crushing and recycling machine, comprises cylinder body set at lower end of screening box, and screening cylinder rotatably connected in cylinder body, where periphery of cylinder body is connected with liquid discharging pipe"
+                        ],
+                        [
+                            786,
+                            "Recycling graphite from carbon residue of waste lithium ion battery comprises performing scattering treatment on pyrolytic carbon residues and sieving, grinding small particle material, and grading to obtain graphite coarse powder"
+                        ],
+                        [
+                            794,
+                            "Lithium battery recovery device for electric vehicle, has peeling mechanism set on peeling station and used for disassembling inner film of electric core and recycling electrode sheet adhered on inner film"
+                        ],
+                        [
+                            796,
+                            "Device for preferentially extracting lithium from waste lithium ion battery material, comprises machine box, feeding box, motor, belt, where upper part of machine box connected with feeding box, right lower part connected with motor through bolt, front part crushing roller shaft connected with gear"
+                        ]
+                    ],
+                    "paper_ids": [
+                        768,
+                        769,
+                        773,
+                        777,
+                        778,
+                        783,
+                        785,
+                        786,
+                        794,
+                        796,
+                        806,
+                        811,
+                        814,
+                        818,
+                        828,
+                        833,
+                        836,
+                        840,
+                        842,
+                        843,
+                        844,
+                        845,
+                        849,
+                        856,
+                        869,
+                        872,
+                        878,
+                        879,
+                        880,
+                        882,
+                        883,
+                        887,
+                        896,
+                        898,
+                        900,
+                        902,
+                        907,
+                        915,
+                        917,
+                        919,
+                        920,
+                        924,
+                        926,
+                        929,
+                        930,
+                        931,
+                        938,
+                        940,
+                        942,
+                        943,
+                        945,
+                        947
+                    ],
+                    "children": [
+                        {
+                            "label": "lithium_battery_crushing_and_material_separation",
+                            "description": "This cluster focuses on the crushing and separation processes involved in recycling lithium batteries to recover valuable materials.",
+                            "level": 3,
+                            "source": "depth",
+                            "example_papers": [
+                                [
+                                    768,
+                                    "Method for recycling waste lithium iron phosphate pole piece, involves rolling pole piece without adhesive by rolling machine to separate aluminum foil and iron-lithium powder and completely separating active substance from current collector under action of roller sieve"
+                                ],
+                                [
+                                    769,
+                                    "Preparing ultra-high strength aluminum lithium alloy, comprises e.g. preparing aluminum alloy powder by mixing pure aluminum powder with simple substance powder, and preparing battery positive electrode material powder by ball milling and crushing"
+                                ],
+                                [
+                                    778,
+                                    "Waste lithium ion power lithium battery electric crushing processing device, has interval feeding mechanism, which is set on middle upper part of one side of processing box, and material cleaning mechanism set on middle lower part of one side of processing box"
+                                ],
+                                [
+                                    783,
+                                    "Recycling of cathode material involves crushing mixture of anode and cathode in waste new energy battery to obtain crushed matter, removing current collector metal, separating water to obatin carbon powder, adding oxalic acid, pyrolyzing, vacuum distilling, and discharging generated carbonyl metal"
+                                ],
+                                [
+                                    785,
+                                    "Lithium battery crushing and recycling machine, comprises cylinder body set at lower end of screening box, and screening cylinder rotatably connected in cylinder body, where periphery of cylinder body is connected with liquid discharging pipe"
+                                ],
+                                [
+                                    796,
+                                    "Device for preferentially extracting lithium from waste lithium ion battery material, comprises machine box, feeding box, motor, belt, where upper part of machine box connected with feeding box, right lower part connected with motor through bolt, front part crushing roller shaft connected with gear"
+                                ],
+                                [
+                                    806,
+                                    "Device for recycling positive electrode material of waste lithium battery, has charging barrel provided with material blocking component, feeding mechanism for feeding pole coil into charging barrel in batch, and cutting mechanism for cutting winding layer wound on rotating knife rest"
+                                ],
+                                [
+                                    811,
+                                    "Waste lithium battery pole piece recycling device, has magnet fixedly installed on inner wall of conveying groove, rotating column rotatably installed on surface of baffle plate, and vibration sheet fixedly installed on surface of baffle plate"
+                                ],
+                                [
+                                    814,
+                                    "Tearing processing method for electrolyte battery, involves transporting battery from confined space to shredding mechanism for shredding and transporting shredded material to drying pyrolysis equipment through closed conveying equipment"
+                                ],
+                                [
+                                    818,
+                                    "Recycling waste lithium iron phosphate core material comprises e.g. placing electric core in muffle furnace, air cooling, adding lithium carbonate, ammonium dihydrogen phosphate and ferrous oxalate to filtrate, uniformly stirring and drying, ball milling, calcining, and grinding"
+                                ]
+                            ],
+                            "paper_ids": [
+                                768,
+                                769,
+                                778,
+                                783,
+                                785,
+                                796,
+                                806,
+                                811,
+                                814,
+                                818,
+                                840,
+                                842,
+                                844,
+                                849,
+                                856,
+                                878,
+                                879,
+                                883,
+                                887,
+                                896,
+                                898,
+                                902,
+                                907,
+                                915,
+                                920,
+                                924,
+                                930,
+                                942,
+                                945,
+                                947
+                            ]
+                        },
+                        {
+                            "label": "lithium_battery_material_recycling_methods",
+                            "description": "This cluster encompasses various methods and technologies for recycling materials from lithium batteries, emphasizing material recovery.",
+                            "level": 3,
+                            "source": "depth",
+                            "example_papers": [
+                                [
+                                    768,
+                                    "Method for recycling waste lithium iron phosphate pole piece, involves rolling pole piece without adhesive by rolling machine to separate aluminum foil and iron-lithium powder and completely separating active substance from current collector under action of roller sieve"
+                                ],
+                                [
+                                    769,
+                                    "Preparing ultra-high strength aluminum lithium alloy, comprises e.g. preparing aluminum alloy powder by mixing pure aluminum powder with simple substance powder, and preparing battery positive electrode material powder by ball milling and crushing"
+                                ],
+                                [
+                                    773,
+                                    "Lithium metal battery scrapped processing device, has activated carbon absorber arranged in filter cartridge and for absorbing organic matter, and silencing fan arranged in front part of activated carbon absorbent for discharging processed smoke"
+                                ],
+                                [
+                                    777,
+                                    "Continuous recycling device of lithium-ion battery positive plate has first driving piece in transmission connection with pulse piece to make pulse piece selectively against positive plate, and discharging mechanism set to discharge aluminum foil separated by positive plate"
+                                ],
+                                [
+                                    783,
+                                    "Recycling of cathode material involves crushing mixture of anode and cathode in waste new energy battery to obtain crushed matter, removing current collector metal, separating water to obatin carbon powder, adding oxalic acid, pyrolyzing, vacuum distilling, and discharging generated carbonyl metal"
+                                ],
+                                [
+                                    786,
+                                    "Recycling graphite from carbon residue of waste lithium ion battery comprises performing scattering treatment on pyrolytic carbon residues and sieving, grinding small particle material, and grading to obtain graphite coarse powder"
+                                ],
+                                [
+                                    794,
+                                    "Lithium battery recovery device for electric vehicle, has peeling mechanism set on peeling station and used for disassembling inner film of electric core and recycling electrode sheet adhered on inner film"
+                                ],
+                                [
+                                    796,
+                                    "Device for preferentially extracting lithium from waste lithium ion battery material, comprises machine box, feeding box, motor, belt, where upper part of machine box connected with feeding box, right lower part connected with motor through bolt, front part crushing roller shaft connected with gear"
+                                ],
+                                [
+                                    811,
+                                    "Waste lithium battery pole piece recycling device, has magnet fixedly installed on inner wall of conveying groove, rotating column rotatably installed on surface of baffle plate, and vibration sheet fixedly installed on surface of baffle plate"
+                                ],
+                                [
+                                    818,
+                                    "Recycling waste lithium iron phosphate core material comprises e.g. placing electric core in muffle furnace, air cooling, adding lithium carbonate, ammonium dihydrogen phosphate and ferrous oxalate to filtrate, uniformly stirring and drying, ball milling, calcining, and grinding"
+                                ]
+                            ],
+                            "paper_ids": [
+                                768,
+                                769,
+                                773,
+                                777,
+                                783,
+                                786,
+                                794,
+                                796,
+                                811,
+                                818,
+                                840,
+                                856,
+                                869,
+                                872,
+                                879,
+                                880,
+                                883,
+                                887,
+                                898,
+                                907,
+                                915,
+                                919,
+                                920,
+                                924,
+                                926,
+                                929,
+                                931,
+                                938,
+                                942,
+                                943,
+                                947
+                            ]
+                        },
+                        {
+                            "label": "advanced_battery_recycling_technologies",
+                            "description": "This cluster includes innovative technologies and methods for the recycling of lithium batteries, highlighting advancements in efficiency and effectiveness.",
+                            "level": 3,
+                            "source": "depth",
+                            "example_papers": [
+                                [
+                                    773,
+                                    "Lithium metal battery scrapped processing device, has activated carbon absorber arranged in filter cartridge and for absorbing organic matter, and silencing fan arranged in front part of activated carbon absorbent for discharging processed smoke"
+                                ],
+                                [
+                                    777,
+                                    "Continuous recycling device of lithium-ion battery positive plate has first driving piece in transmission connection with pulse piece to make pulse piece selectively against positive plate, and discharging mechanism set to discharge aluminum foil separated by positive plate"
+                                ],
+                                [
+                                    796,
+                                    "Device for preferentially extracting lithium from waste lithium ion battery material, comprises machine box, feeding box, motor, belt, where upper part of machine box connected with feeding box, right lower part connected with motor through bolt, front part crushing roller shaft connected with gear"
+                                ],
+                                [
+                                    814,
+                                    "Tearing processing method for electrolyte battery, involves transporting battery from confined space to shredding mechanism for shredding and transporting shredded material to drying pyrolysis equipment through closed conveying equipment"
+                                ],
+                                [
+                                    828,
+                                    "Roller acupuncture discharge method for waste battery recycling, involves knocking mesh chain conveyor by knocking plate, adsorbing flue gas by activated carbon, and UV photolyzing, transporting and discharging flue gas by induced draft fan"
+                                ],
+                                [
+                                    843,
+                                    "Device for recycling energy of waste battery, has recycling box body rotatably connected with two groups of second rotating shafts and third rotating shafts, rotating roller sleeved with multiple extruding rings, where bottom of recycling box body is provided with electric energy recycling component"
+                                ],
+                                [
+                                    869,
+                                    "Method for recycling unqualified laminated pole core, involves expanding laminated pole core, using expanding process to separate laminated pole pieces in laminated pole core from diaphragm to obtain original pole piece, and sorting recycled pole pieces"
+                                ],
+                                [
+                                    898,
+                                    "Pyrolysis flotation separation method of anode and cathode powder of waste lithium iron phosphate battery, involves performing secondary flotation to primary foam product, and drying secondary foam product to obtain concentrate product"
+                                ],
+                                [
+                                    919,
+                                    "Lithium recycling device of waste lithium iron phosphate battery positive electrode material, comprises clamping mechanism and recycling mechanism arranged along feeding direction, and pressing rod movably passes through clamping seat and propped against pressing seat block"
+                                ],
+                                [
+                                    931,
+                                    "Method for reducing pyrolysis energy consumption of waste lithium battery positive electrode powder by enabling solid-state reducing agent in industrial solid waste material and electronic waste material processing and recycling field, involves discharging retired lithium-ion power battery"
+                                ]
+                            ],
+                            "paper_ids": [
+                                773,
+                                777,
+                                796,
+                                814,
+                                828,
+                                843,
+                                869,
+                                898,
+                                919,
+                                931,
+                                938,
+                                942
+                            ]
+                        },
+                        {
+                            "label": "lithium_battery_dismantling_and_recycling",
+                            "description": "This cluster focuses on the dismantling processes of lithium batteries for recycling, emphasizing methods for safe and effective disassembly.",
+                            "level": 3,
+                            "source": "depth",
+                            "example_papers": [
+                                [
+                                    794,
+                                    "Lithium battery recovery device for electric vehicle, has peeling mechanism set on peeling station and used for disassembling inner film of electric core and recycling electrode sheet adhered on inner film"
+                                ],
+                                [
+                                    796,
+                                    "Device for preferentially extracting lithium from waste lithium ion battery material, comprises machine box, feeding box, motor, belt, where upper part of machine box connected with feeding box, right lower part connected with motor through bolt, front part crushing roller shaft connected with gear"
+                                ],
+                                [
+                                    818,
+                                    "Recycling waste lithium iron phosphate core material comprises e.g. placing electric core in muffle furnace, air cooling, adding lithium carbonate, ammonium dihydrogen phosphate and ferrous oxalate to filtrate, uniformly stirring and drying, ball milling, calcining, and grinding"
+                                ],
+                                [
+                                    833,
+                                    "Peeling mechanism for lithium-ion monomer battery e.g. secondary battery, has cover portion whose outer wall is connected with servo motor through bolt, where right end of screw rod is passed through inner ring of bearing and is fixedly connected with output shaft of servo motor"
+                                ],
+                                [
+                                    836,
+                                    "Waste battery disassembling and crushing device, has crushing cylinder that is fixedly installed on top portion of crushing chamber and is connected with conveying mechanism, side wall and bottom portion of crushing cylinder are provided with multiple through holes"
+                                ],
+                                [
+                                    840,
+                                    "Lithium battery solid waste recycling device has arc-shaped base whose one side is provided with blocking component, and supporting plate provided with rotating motor, and output end of rotating motor that drives winding cylinder to rotate by adjusting rotating component"
+                                ],
+                                [
+                                    844,
+                                    "Recycling and processing device for waste lithium battery, has limiting mechanism which limits position of waste lithium battery and push rod that pushes waste lithium battery in placement slot to move to right so that waste lithium batteries pass through holes and move to groove in sequence"
+                                ],
+                                [
+                                    845,
+                                    "Recycling thermal cutting processing device for recycling ladder lithium battery, has feeding frame installed on higher side of frame, and rotating disc whose outer circumferential wall is provided with telescopic supporting piece corresponding to battery placing hole in annular array"
+                                ],
+                                [
+                                    880,
+                                    "Recycling positive plate in waste lithium iron phosphate battery by discharging waste lithium-iron phosphate battery in salt solution, disassembling, crushing anode sheet to obtain anode powder and placing anode powder in vacuum furnace for vacuum distillation"
+                                ],
+                                [
+                                    882,
+                                    "Device for disassembling and recycling automobile battery, has fence whose side wall is symmetrically and fixedly connected with portal frame, telescopic rod whose outer wall is connected with protective cover, and conveying belt whose lower part is provided with steering mechanism"
+                                ]
+                            ],
+                            "paper_ids": [
+                                794,
+                                796,
+                                818,
+                                833,
+                                836,
+                                840,
+                                844,
+                                845,
+                                880,
+                                882,
+                                917,
+                                920,
+                                924,
+                                940,
+                                942
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "label": "recycling_dry_process",
+            "description": "The method of melting waste batteries at high temperatures to recover metals in alloy form and separating non-metal components as slag is a form of recycling developed to address the processing of increasing waste batteries due to the proliferation of electric vehicles and energy storage systems (ESS). This process contributes to the efficient recovery of metallic components from waste batteries while minimizing environmental pollution by separating the resulting non-metallic components as slag. Related patents include various technical applications such as the manufacturing of electrode active materials for lithium-ion batteries, lithium extraction, and ion exchange reactors. For instance, the electrolyte injection method utilizing electrodes containing lithium enhances the efficiency of metal recovery during the high-temperature processing. Moreover, in the slag separation process, the removal of impurities and the improvement of material purity ensure the quality of the recycled metals. This method focuses on metal recovery technology through high-temperature melting, aiming for effective energy use and improved economic viability. The slag generated in this process is used as a means to safely handle non-metal materials, emphasizing an environmentally friendly approach. Thus, this technology has established itself as a core component of waste battery recycling and plays a crucial role in fostering a sustainable resource circulation society.",
+            "level": 1,
+            "source": "Initial",
+            "example_papers": [
+                [
+                    876,
+                    "Method for controlling electrolyte drying waste lithium battery by using electronic device, involves collecting and processing data in process of drying electrolyte based on combination of multiple environment monitoring sensors in drying chamber to obtain corresponding monitoring data"
+                ],
+                [
+                    886,
+                    "Method for recycling positive electrode material of ternary lithium battery by plasma, involves adjusting roasting temperature of plasma torch, continuously roasting nickel-cobalt oxide on furnace plate, and cooling and recycling gas"
+                ]
+            ],
+            "paper_ids": [
+                876,
+                886
+            ],
+            "children": [
+                {
+                    "label": "recycling_dry_process_melting",
+                    "description": "The method of charging spent batteries into a smelter at high temperatures to recover metals in alloy form, while separating non-metallic components as slag, is a crucial step in the recycling process and is a technology for effectively recovering valuable metals from batteries that have reached the end of their life in electric vehicles and energy storage systems (ESS). This technology consumes a large amount of power but has the advantage of simultaneously recovering various metals. Key technological applications include innovations related to the manufacturing of active materials for cathodes and anodes of lithium-ion batteries, with a focus especially on the recovery of valuable metals such as lithium, nickel, and cobalt. Relevant patents cover technologies such as the grinding of mixtures for the production of active materials for lithium-ion battery anodes, ion exchange reactors for lithium extraction, and electrolyte injection methods. These technologies contribute to enhancing the efficiency of metal recovery and improving product quality through impurity removal. For example, non-metallic components separated as slag can be treated in an environmentally safe manner, and the high-temperature melting process enables the simultaneous recovery of various metals, increasing economic viability. The patented technologies in this process focus on maximizing the efficiency of lithium extraction and providing high-purity metal materials that can be utilized in the production of new products.",
+                    "level": 2,
+                    "source": "Initial"
+                },
+                {
+                    "label": "recycling_dry_process_slag",
+                    "description": "The non-metallic byproduct generated after melting, which includes lithium, aluminum, manganese, etc., is an important part of the waste battery recycling process, where valuable metals are recovered through subsequent processing (cooling, crushing, magnetic separation) or recycled as construction and cement raw materials. This process is based on the technology of melting waste batteries at high temperatures to recover metals in alloy form and separating non-metal components as slag. Related patents cover various technical applications such as the production of active materials for lithium-ion battery cathodes, lithium extraction methods for ammonia production, and lithium carbonate extraction methods from salt lakes. For example, methods are proposed for recovering valuable metals or utilizing them as construction resources through cooling and crushing after slag is generated at high temperatures. These technologies enhance the efficiency of the recycling process, reduce environmental impact, and promote the reuse of critical resources such as lithium. Additionally, devices like ion exchange reactors for lithium extraction have been developed, including technologies that selectively absorb lithium from various liquid resources and generate eluent solutions. Such innovative approaches contribute to the sustainability of the recycling industry and promote a circular economy for resources. However, these processes focus on recovering valuable metals from specific resources such as waste batteries, distinguishing them from other industrial applications or the simple use of non-metallic resources.",
+                    "level": 2,
+                    "source": "Initial"
+                }
+            ]
+        },
+        {
+            "label": "recycling_wet_process",
+            "description": "Leaching black mass with acidic or basic solutions to extract metals in solution, followed by precipitation and purification, is an advanced recycling technology aimed at recovering precious metals from end-of-life products such as waste batteries. This process involves treating black mass with acidic or basic solutions during the pretreatment stage to extract metal ions into the solution, and in the post-treatment stage, the solution is precipitated and refined to obtain high-purity metals. This technology particularly focuses on the recovery of critical metals such as lithium, cobalt, and nickel, employing various chemicals and ion exchange technologies throughout the process. For instance, ion exchange reactors for lithium extraction or back-extraction processes to obtain lithium carbonate are utilized, enabling the removal of impurities and optimized metal recovery. Moreover, the increasing demand for lithium-ion batteries due to the proliferation of electric vehicles and energy storage devices further highlights the importance of this technology. Such technologies contribute to maximizing efficiency, minimizing environmental impact, and enhancing the economic viability of battery recycling. This technology has become an essential element throughout the entire process of waste battery recycling, promoting sustainable resource circulation through the reuse of new metal materials.",
+            "level": 1,
+            "source": "Initial",
+            "example_papers": [
+                [
+                    317,
+                    "Wet coating device for lithium battery silicon-carbon negative electrode material comprises stirring kettle, steam drying furnace which is cylinder body arranged along horizontal direction"
+                ],
+                [
+                    770,
+                    "Device for peeling and repairing pole piece of lithium ion battery, has feeding mechanism whose feeding end is located in hot water tank, and recycling mechanism for recycling separated positive electrode material and aluminum foil"
+                ],
+                [
+                    771,
+                    "A method for selectively recycling lithium from retired battery powder comprises e.g. mixing and roasting retired battery powder, metal source additive and reducing agent to obtain reduced battery powder, pulping, carrying out carbonization reaction and oxidation selective lithium extraction"
+                ],
+                [
+                    774,
+                    "Recycling iron phosphate from mixed lithium ion battery anode leaching liquid, comprises mixing rough product of ferric phosphate dihydrate with acid liquid, and mixing with phosphorus source to adjust iron/phosphorus ratio, and performing hydrothermal recrystallization and solid-liquid separation"
+                ],
+                [
+                    775,
+                    "Selectively recovering lithium from waste lithium iron phosphate battery positive electrode coarse powder, comprises determining content of lithium iron phosphate in waste lithium iron phosphate positive electrode coarse powder, dropping hydrogen peroxide solution, and filtering reaction mixture"
+                ],
+                [
+                    776,
+                    "Ternary eutectic solvent used as leaching agent of valuable metal in positive electrode material of lithium ion battery, comprises choline chloride, L-ascorbic acid and glycol"
+                ],
+                [
+                    779,
+                    "Recycling and treating waste lithium iron phosphate battery, comprises mixing lithium iron phosphate anode material, sodium bisulfate and sodium chloride, roasting, adding solvent, adding saturated sodium carbonate to lithium extracting solution, regulating pH, adding hydrogen peroxide and aging"
+                ],
+                [
+                    780,
+                    "Preparing electroplating-grade nickel sulfate by using waste nickel-cobalt-lithium battery black powder comprises collecting nickel-cobalt-lithium battery black powder, evaporating electroplating nickel sulfate solution, transferring solution to crystallization reaction kettle, and crystallizing"
+                ],
+                [
+                    782,
+                    "Method for recycling lithium element from waste lithium iron manganese phosphate anode material, comprises e.g. soaking nitrated roasting material in water, selectively leaching lithium during leaching process, and adding sodium carbonate to lithium-rich solution to prepare lithium carbonate"
+                ],
+                [
+                    784,
+                    "Method for recycling lithium element from negative electrode disassembling material, involves e.g. disassembly of recycled negative electrode pole piece, carbonizing, mixing with dilute hydrochloric acid, filtering, adding alkaline solution, heating, concentrating, filtering and drying"
+                ]
+            ],
+            "paper_ids": [
+                317,
+                770,
+                771,
+                774,
+                775,
+                776,
+                779,
+                780,
+                782,
+                784,
+                788,
+                789,
+                790,
+                795,
+                797,
+                799,
+                800,
+                801,
+                803,
+                804,
+                805,
+                807,
+                808,
+                809,
+                812,
+                816,
+                817,
+                818,
+                819,
+                821,
+                822,
+                823,
+                824,
+                827,
+                829,
+                830,
+                831,
+                835,
+                837,
+                838,
+                839,
+                841,
+                846,
+                848,
+                850,
+                851,
+                852,
+                853,
+                854,
+                855,
+                858,
+                859,
+                860,
+                861,
+                865,
+                866,
+                867,
+                868,
+                870,
+                874,
+                875,
+                877,
+                881,
+                884,
+                885,
+                888,
+                889,
+                890,
+                892,
+                893,
+                894,
+                895,
+                897,
+                898,
+                901,
+                903,
+                904,
+                905,
+                906,
+                908,
+                910,
+                913,
+                914,
+                918,
+                920,
+                921,
+                922,
+                923,
+                925,
+                932,
+                933,
+                934,
+                936,
+                941,
+                944,
+                946,
+                948,
+                950,
+                952,
+                953,
+                955,
+                956,
+                957,
+                958,
+                2437,
+                2640
+            ],
+            "children": [
+                {
+                    "label": "lithium_recovery_recycling_wet_process",
+                    "description": "The process of leaching black mass in acid-base solution to extract lithium in solution form, followed by precipitation and purification in the forms of lithium carbonate and lithium hydroxide, is a crucial step in waste battery recycling, focusing on the recovery of valuable metals such as lithium. This process enhances lithium purity and maximizes recovery efficiency through various post-treatment technologies such as pH control, ion exchange, and electrolysis. Relevant patents propose various chemical compositions for adjusting the pH of slurries, washing solid precipitates, removing impurities, and increasing the solubility of lithium ions. For instance, in the decomposition process of lithium cobalt oxide, concentrated sulfuric acid is added to adjust the pH, and subsequently, sodium carbonate is added to precipitate lithium carbonate. These technologies are continuously evolving to meet the growing need for lithium recovery driven by the proliferation of electric vehicles and energy storage devices. The key characteristics of this process include a high lithium recovery rate, low operational costs, and material regeneration considering environmental sustainability. Furthermore, related technologies are also applied in the purification of lithium hydroxide, contributing to the enhancement of the overall performance of lithium batteries. Overall, this process can be viewed as an innovative approach for the efficient treatment of waste batteries and resource reuse.",
+                    "level": 2,
+                    "source": "Initial",
+                    "example_papers": [
+                        [
+                            317,
+                            "Wet coating device for lithium battery silicon-carbon negative electrode material comprises stirring kettle, steam drying furnace which is cylinder body arranged along horizontal direction"
+                        ],
+                        [
+                            770,
+                            "Device for peeling and repairing pole piece of lithium ion battery, has feeding mechanism whose feeding end is located in hot water tank, and recycling mechanism for recycling separated positive electrode material and aluminum foil"
+                        ],
+                        [
+                            771,
+                            "A method for selectively recycling lithium from retired battery powder comprises e.g. mixing and roasting retired battery powder, metal source additive and reducing agent to obtain reduced battery powder, pulping, carrying out carbonization reaction and oxidation selective lithium extraction"
+                        ],
+                        [
+                            774,
+                            "Recycling iron phosphate from mixed lithium ion battery anode leaching liquid, comprises mixing rough product of ferric phosphate dihydrate with acid liquid, and mixing with phosphorus source to adjust iron/phosphorus ratio, and performing hydrothermal recrystallization and solid-liquid separation"
+                        ],
+                        [
+                            775,
+                            "Selectively recovering lithium from waste lithium iron phosphate battery positive electrode coarse powder, comprises determining content of lithium iron phosphate in waste lithium iron phosphate positive electrode coarse powder, dropping hydrogen peroxide solution, and filtering reaction mixture"
+                        ],
+                        [
+                            776,
+                            "Ternary eutectic solvent used as leaching agent of valuable metal in positive electrode material of lithium ion battery, comprises choline chloride, L-ascorbic acid and glycol"
+                        ],
+                        [
+                            779,
+                            "Recycling and treating waste lithium iron phosphate battery, comprises mixing lithium iron phosphate anode material, sodium bisulfate and sodium chloride, roasting, adding solvent, adding saturated sodium carbonate to lithium extracting solution, regulating pH, adding hydrogen peroxide and aging"
+                        ],
+                        [
+                            782,
+                            "Method for recycling lithium element from waste lithium iron manganese phosphate anode material, comprises e.g. soaking nitrated roasting material in water, selectively leaching lithium during leaching process, and adding sodium carbonate to lithium-rich solution to prepare lithium carbonate"
+                        ],
+                        [
+                            784,
+                            "Method for recycling lithium element from negative electrode disassembling material, involves e.g. disassembly of recycled negative electrode pole piece, carbonizing, mixing with dilute hydrochloric acid, filtering, adding alkaline solution, heating, concentrating, filtering and drying"
+                        ],
+                        [
+                            788,
+                            "Method for recycling waste electrode materials by in-situ thermal reduction coupled with electrochemistry comprises electrolyzing water immersion solution by cation exchange membrane, dissolving lithium hydroxide, evaporating and crystallizing, and separating solid-liquid leaching solution"
+                        ]
+                    ],
+                    "paper_ids": [
+                        317,
+                        770,
+                        771,
+                        774,
+                        775,
+                        776,
+                        779,
+                        782,
+                        784,
+                        788,
+                        789,
+                        790,
+                        795,
+                        797,
+                        799,
+                        800,
+                        801,
+                        803,
+                        807,
+                        808,
+                        809,
+                        812,
+                        816,
+                        817,
+                        818,
+                        819,
+                        821,
+                        822,
+                        823,
+                        824,
+                        827,
+                        829,
+                        830,
+                        831,
+                        835,
+                        837,
+                        838,
+                        839,
+                        841,
+                        846,
+                        848,
+                        850,
+                        852,
+                        853,
+                        854,
+                        855,
+                        858,
+                        859,
+                        860,
+                        861,
+                        865,
+                        866,
+                        867,
+                        868,
+                        870,
+                        874,
+                        875,
+                        877,
+                        881,
+                        884,
+                        885,
+                        888,
+                        889,
+                        890,
+                        892,
+                        894,
+                        895,
+                        897,
+                        898,
+                        901,
+                        903,
+                        905,
+                        906,
+                        908,
+                        910,
+                        913,
+                        914,
+                        918,
+                        920,
+                        921,
+                        922,
+                        923,
+                        925,
+                        932,
+                        933,
+                        934,
+                        936,
+                        944,
+                        946,
+                        948,
+                        950,
+                        952,
+                        953,
+                        955,
+                        956,
+                        957,
+                        2437,
+                        2640
+                    ],
+                    "children": [
+                        {
+                            "label": "lithium_iron_phosphate_recycling_process",
+                            "description": "lithium_iron_phosphate_recycling_process focuses on the recycling methods specifically aimed at recovering lithium and other valuable materials from lithium iron phosphate batteries.",
+                            "level": 3,
+                            "source": "depth",
+                            "example_papers": [
+                                [
+                                    774,
+                                    "Recycling iron phosphate from mixed lithium ion battery anode leaching liquid, comprises mixing rough product of ferric phosphate dihydrate with acid liquid, and mixing with phosphorus source to adjust iron/phosphorus ratio, and performing hydrothermal recrystallization and solid-liquid separation"
+                                ],
+                                [
+                                    775,
+                                    "Selectively recovering lithium from waste lithium iron phosphate battery positive electrode coarse powder, comprises determining content of lithium iron phosphate in waste lithium iron phosphate positive electrode coarse powder, dropping hydrogen peroxide solution, and filtering reaction mixture"
+                                ],
+                                [
+                                    779,
+                                    "Recycling and treating waste lithium iron phosphate battery, comprises mixing lithium iron phosphate anode material, sodium bisulfate and sodium chloride, roasting, adding solvent, adding saturated sodium carbonate to lithium extracting solution, regulating pH, adding hydrogen peroxide and aging"
+                                ],
+                                [
+                                    782,
+                                    "Method for recycling lithium element from waste lithium iron manganese phosphate anode material, comprises e.g. soaking nitrated roasting material in water, selectively leaching lithium during leaching process, and adding sodium carbonate to lithium-rich solution to prepare lithium carbonate"
+                                ],
+                                [
+                                    797,
+                                    "Recycling and regenerating iron phosphate for lithium battery from waste lithium battery anode iron phosphate lithium, comprises taking proper amount of Sodium persulfate to dissolve in deionized water, adding proper amount of Lithium iron phosphate sample, stirring, filtering, and drying"
+                                ],
+                                [
+                                    803,
+                                    "Recycle of lithium from lithium iron phosphate battery, involves acid leaching lithium iron phosphate battery powder, oxidizing ferrous ions in acid leaching solution, adjusting molar ratio of chloride ions and lithium ions, and extracting acid leaching solution to extract lithium"
+                                ],
+                                [
+                                    809,
+                                    "Purifying and removing impurities from lithium iron phosphate anode waste leaching liquid, comprises e.g. adding acid solution with alkali, using resin to remove calcium and magnesium, heating impurity removing liquid, adding trisodium phosphate solution, reacting and washing crude lithium phosphate"
+                                ],
+                                [
+                                    812,
+                                    "Recycling waste lithium iron phosphate involves placing pole piece containing waste lithium-iron phosphate into acid solution containing first oxidant for leaching to obtain leaching solution and residue, adjusting pH lixivium, precipitating impurities and filtering to obatin primary filtrate"
+                                ],
+                                [
+                                    816,
+                                    "Selectively removing copper and aluminum from waste lithium iron phosphate black powder lithium extracting slag, comprises mixing waste lithium iron phosphate black powder extracting lithium slag with trivalent iron solution, and reacting to obtain reacted slurry, and separating slurry"
+                                ],
+                                [
+                                    818,
+                                    "Recycling waste lithium iron phosphate core material comprises e.g. placing electric core in muffle furnace, air cooling, adding lithium carbonate, ammonium dihydrogen phosphate and ferrous oxalate to filtrate, uniformly stirring and drying, ball milling, calcining, and grinding"
+                                ]
+                            ],
+                            "paper_ids": [
+                                774,
+                                775,
+                                779,
+                                782,
+                                797,
+                                803,
+                                809,
+                                812,
+                                816,
+                                818,
+                                819,
+                                823,
+                                827,
+                                829,
+                                831,
+                                841,
+                                846,
+                                850,
+                                855,
+                                860,
+                                870,
+                                874,
+                                875,
+                                877,
+                                881,
+                                885,
+                                890,
+                                892,
+                                894,
+                                897,
+                                898,
+                                906,
+                                934,
+                                936,
+                                950,
+                                955,
+                                957
+                            ]
+                        },
+                        {
+                            "label": "selective_lithium_extraction_recycling",
+                            "description": "selective_lithium_extraction_recycling emphasizes techniques for selectively extracting lithium from various battery materials, enhancing purity and recovery rates.",
+                            "level": 3,
+                            "source": "depth",
+                            "example_papers": [
+                                [
+                                    771,
+                                    "A method for selectively recycling lithium from retired battery powder comprises e.g. mixing and roasting retired battery powder, metal source additive and reducing agent to obtain reduced battery powder, pulping, carrying out carbonization reaction and oxidation selective lithium extraction"
+                                ],
+                                [
+                                    775,
+                                    "Selectively recovering lithium from waste lithium iron phosphate battery positive electrode coarse powder, comprises determining content of lithium iron phosphate in waste lithium iron phosphate positive electrode coarse powder, dropping hydrogen peroxide solution, and filtering reaction mixture"
+                                ],
+                                [
+                                    782,
+                                    "Method for recycling lithium element from waste lithium iron manganese phosphate anode material, comprises e.g. soaking nitrated roasting material in water, selectively leaching lithium during leaching process, and adding sodium carbonate to lithium-rich solution to prepare lithium carbonate"
+                                ],
+                                [
+                                    788,
+                                    "Method for recycling waste electrode materials by in-situ thermal reduction coupled with electrochemistry comprises electrolyzing water immersion solution by cation exchange membrane, dissolving lithium hydroxide, evaporating and crystallizing, and separating solid-liquid leaching solution"
+                                ],
+                                [
+                                    789,
+                                    "Recycling and purifying lithium-ion in ferrophosphorus comprises taking ferrophosphorus slag, pouring phosphorus iron slag calcined, adding deionized water, transferring ferrophosphorus slag slurry, adding pure water to material liquid filling, concentrating and recycling ferrophosphorus slag slurry"
+                                ],
+                                [
+                                    807,
+                                    "Method for selectively recovering lithium from lithium-ion batteries, comprises roasting positive electrode sheets, mixing and ball-milling negative electrode material, roasting mixed powder and ball-milling twice and subjecting ball-milled powder to carbonic acid water leaching"
+                                ],
+                                [
+                                    808,
+                                    "Synergistic extraction of lithium and transition metal from waste battery, involves adding amine-based ionic liquid with trialkylphosphine oxide to battery leachate aqueous phase, extracting into phase of e.g. nickel and cobalt and lithium-enriched raffinate, and adding sodium carbonate to raffinate"
+                                ],
+                                [
+                                    817,
+                                    "Extracting lithium from black powder involves pre-slurrying battery black powder with waste acid and waste water, adding slurry into dissolving reaction kettle, adding sulfuric acid to fully dissolve, and adding black powder to slurrying liquid"
+                                ],
+                                [
+                                    837,
+                                    "Method for selectively extracting lithium by roasting anode and cathode of waste lithium cobalt acid battery comprises e.g. discharging, disassembling, separating and calcining anode material, mixing anode and cathode with ferrous sulfate, roasting mixture and precipitating lithium sulfate solution"
+                                ],
+                                [
+                                    839,
+                                    "Extracting lithium from positive electrode material of waste lithium-ion battery by uniformly mixing waste positive electrode materials, sulfur-containing compound and adhesive and pelletizing, coating layer of carbon powder, roasting second pellet and leaching sintered material by water"
+                                ]
+                            ],
+                            "paper_ids": [
+                                771,
+                                775,
+                                782,
+                                788,
+                                789,
+                                807,
+                                808,
+                                817,
+                                837,
+                                839,
+                                853,
+                                859,
+                                874,
+                                889,
+                                908,
+                                910,
+                                914,
+                                952,
+                                953
+                            ]
+                        },
+                        {
+                            "label": "lithium_carbonate_recycling_process",
+                            "description": "lithium_carbonate_recycling_process involves the methods and technologies used to recycle lithium carbonate from spent battery materials.",
+                            "level": 3,
+                            "source": "depth",
+                            "example_papers": [
+                                [
+                                    800,
+                                    "Cleaning and recycling key metal of retired lithium battery in short range, comprises discharging, disassembling and peeling retired lithium battery, adding sodium carbonate to leaching solution to perform lithium precipitation reaction to obtain lithium precipitation slurry"
+                                ],
+                                [
+                                    801,
+                                    "Recycling lithium carbonate from waste ternary lithium battery anode material comprises e.g. mixing and roasting anode material of waste ternary lithium battery and reducing agent, performing water immersion and solid-liquid separation and mixing lithium-containing aqueous phase in carbonate"
+                                ],
+                                [
+                                    807,
+                                    "Method for selectively recovering lithium from lithium-ion batteries, comprises roasting positive electrode sheets, mixing and ball-milling negative electrode material, roasting mixed powder and ball-milling twice and subjecting ball-milled powder to carbonic acid water leaching"
+                                ],
+                                [
+                                    822,
+                                    "Recycling valuable metal from waste ternary lithium ion battery comprises e. g. disassembling, crushing waste ternary lithium ion battery, mixing reduced black powder with acid solution, adding additive into nickel-cobalt manganese-lithium mixed solution, performing double decomposition reaction"
+                                ],
+                                [
+                                    830,
+                                    "Recycling waste lithium batteries, comprises e.g. disassembling and crushing waste lithium battery, soaking in first organic solvent, filtering, evaporating, dissolving in second organic solvent and mixing with water and salt composed of hydrophobic cations and hydrophilic anions"
+                                ],
+                                [
+                                    901,
+                                    "Preparing lithium carbonate and purifying by using mixed acid to dissolve waste lithium battery comprises e.g. decomposing anode of waste lithium battery, adding mixed acid obtained by mixing hydrochloric acid and sulfuric acid, mixing and vibrating washed extract agent, filtering and separating"
+                                ],
+                                [
+                                    950,
+                                    "Method for processing waste lithium iron phosphate positive electrode material and co-producing lithium carbonate involves ball milling e.g. waste lithium iron phosphate positive electrode material and modifier, and separating solid and liquid to obtain lithium liquid and iron phosphate slag"
+                                ]
+                            ],
+                            "paper_ids": [
+                                800,
+                                801,
+                                807,
+                                822,
+                                830,
+                                901,
+                                950
+                            ]
+                        },
+                        {
+                            "label": "lithium_extraction_and_regeneration_recycling",
+                            "description": "lithium_extraction_and_regeneration_recycling focuses on methods for extracting lithium and regenerating battery materials from waste.",
+                            "level": 3,
+                            "source": "depth",
+                            "example_papers": [
+                                [
+                                    770,
+                                    "Device for peeling and repairing pole piece of lithium ion battery, has feeding mechanism whose feeding end is located in hot water tank, and recycling mechanism for recycling separated positive electrode material and aluminum foil"
+                                ],
+                                [
+                                    776,
+                                    "Ternary eutectic solvent used as leaching agent of valuable metal in positive electrode material of lithium ion battery, comprises choline chloride, L-ascorbic acid and glycol"
+                                ],
+                                [
+                                    784,
+                                    "Method for recycling lithium element from negative electrode disassembling material, involves e.g. disassembly of recycled negative electrode pole piece, carbonizing, mixing with dilute hydrochloric acid, filtering, adding alkaline solution, heating, concentrating, filtering and drying"
+                                ],
+                                [
+                                    788,
+                                    "Method for recycling waste electrode materials by in-situ thermal reduction coupled with electrochemistry comprises electrolyzing water immersion solution by cation exchange membrane, dissolving lithium hydroxide, evaporating and crystallizing, and separating solid-liquid leaching solution"
+                                ],
+                                [
+                                    790,
+                                    "Preparation of cross-scale lithium air battery anode material by using waste lithium battery used in energy storage system, involves e.g. dismantling waste nickel-cobalt-manganese ternary lithium-ion battery, soaking in N-N,dimethylpyrrolidone solution and ultrasonically obtaining leaching solution"
+                                ],
+                                [
+                                    795,
+                                    "Method for regenerating positive electrode material of waste lithium-ion battery used in e.g. energy automobile, involves performing hydrothermal treatment to raw material solution of additive, and separating solid and liquid to obtain filtrate and filter residue"
+                                ],
+                                [
+                                    799,
+                                    "Recycling waste lithium-ion battery anode and cathode materials, comprises e.g. discharging waste lithium-ion battery, placing in air for disassembly, transferring complete anode and cathode sheets and separators to stripper, soaking, calcining sorting by eddy current, and filtering"
+                                ],
+                                [
+                                    808,
+                                    "Synergistic extraction of lithium and transition metal from waste battery, involves adding amine-based ionic liquid with trialkylphosphine oxide to battery leachate aqueous phase, extracting into phase of e.g. nickel and cobalt and lithium-enriched raffinate, and adding sodium carbonate to raffinate"
+                                ],
+                                [
+                                    824,
+                                    "Processing anode powder cleaning waste alkali liquid in lithium battery recycling comprises performing homogeneous membrane electrodialysis treatment on waste alkali liquid, concentrating residual waste alkali liquid, oxidizing concentrated solution, evaporating and crystallizing oxidized product"
+                                ],
+                                [
+                                    835,
+                                    "Preparing expanded graphite used for absorbing heavy metal ion by regenerating waste lithium battery graphite slag comprises crushing the waste lithium battery, roasting, leaching, and filtering, adding the expanded graphite into mixed solution, reducing and removing the heavy metal"
+                                ]
+                            ],
+                            "paper_ids": [
+                                770,
+                                776,
+                                784,
+                                788,
+                                790,
+                                795,
+                                799,
+                                808,
+                                824,
+                                835,
+                                838,
+                                848,
+                                854,
+                                858,
+                                861,
+                                865,
+                                866,
+                                867,
+                                868,
+                                884,
+                                888,
+                                895,
+                                905,
+                                908,
+                                913,
+                                918,
+                                920,
+                                921,
+                                922,
+                                932,
+                                933,
+                                944,
+                                946,
+                                948,
+                                953,
+                                956,
+                                2437
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "label": "recycling_hydrometallurgy_precious_metal_recovery",
+                    "description": "The process of selectively leaching, solvent extraction, chemical precipitation, and electrochemical recovery of metals such as nickel, cobalt, manganese, and copper provides a technical approach for efficiently recovering valuable metals from waste batteries and metal scraps. This process is an important component of the recycling process, which includes pretreatment and post-treatment stages, and adjusts conditions such as temperature, pH, and reducing agents to achieve optimal recovery rates and purity. Related patents suggest methods such as adding pH adjusters to improve metal separation from the anode materials of waste lithium-ion batteries or using sodium carbonate solutions to adjust pH during the pretreatment process. Additionally, technological innovations include methods for increasing pH above a specific threshold during the synthesis of metal precursors. These technologies contribute to increasing the recovery efficiency of valuable metals and providing environmentally friendly solutions. For example, a biochemical removal process that adjusts organic phosphorus concentrations and controls pH in lithium battery recycling wastewater has been proposed, playing a crucial role in enhancing the sustainability of recycling. These processes ensure the safety of lithium-ion batteries, maximize efficiency in wastewater treatment, and promote the transition to renewable resources. Technologies like these are essential in the recycling and resource recovery processes of lithium-ion batteries and contribute to the sustainable development of the battery industry.",
+                    "level": 2,
+                    "source": "Initial",
+                    "example_papers": [
+                        [
+                            780,
+                            "Preparing electroplating-grade nickel sulfate by using waste nickel-cobalt-lithium battery black powder comprises collecting nickel-cobalt-lithium battery black powder, evaporating electroplating nickel sulfate solution, transferring solution to crystallization reaction kettle, and crystallizing"
+                        ],
+                        [
+                            799,
+                            "Recycling waste lithium-ion battery anode and cathode materials, comprises e.g. discharging waste lithium-ion battery, placing in air for disassembly, transferring complete anode and cathode sheets and separators to stripper, soaking, calcining sorting by eddy current, and filtering"
+                        ],
+                        [
+                            805,
+                            "Extracting nickel and cobalt from waste material of high-nickel battery comprises firstly extracting leaching liquid by first extracting agent, extracting nickel-cobalt by second extracting agent, separation of nickel and cobalt, and performing secondary washing with sulfuric acid"
+                        ],
+                        [
+                            822,
+                            "Recycling valuable metal from waste ternary lithium ion battery comprises e. g. disassembling, crushing waste ternary lithium ion battery, mixing reduced black powder with acid solution, adding additive into nickel-cobalt manganese-lithium mixed solution, performing double decomposition reaction"
+                        ],
+                        [
+                            851,
+                            "Modifying and regenerating waste activated carbon, comprises performing chemical complexation of waste activated carbon, performing chemical modification, and performing heating modification and regeneration"
+                        ],
+                        [
+                            904,
+                            "Supercritical recovery of cobalt from waste lithium ion battery, involves disassembling waste battery and separating anode, and leaching anode by supercritical water or ethanol system to obtain leaching slag rich in cobalt, where water or ethanol system comprises water, ethanol and auxiliary agent"
+                        ],
+                        [
+                            922,
+                            "Recycling lithium nickel cobalt manganate waste comprises mixing lithium nickel cobalt manganate waste material with carbon powder, calcining, adding concentrated sulfuric acid, stirring, roasting, cooling, continuously separating, adding sulfuric acid into lithium sulfate solution to adjust pH"
+                        ],
+                        [
+                            941,
+                            "Treating waste water and recycling resource for disassembling and recycling nickel cobalt-manganese from waste battery comprises entering raffinate into adjusting tank 1, conveying waste water in pH tempering tank 1 to precise filter through pump, and recycling ammonia and removing heavy metal"
+                        ],
+                        [
+                            958,
+                            "Selectively recovering manganese from high-manganese ternary battery involves adding acid into anode material of high manganese ternary battery, stirring and reacting, adding reducing agent to dissolve anode material, adding acid into filter residue, filtering solid-liquid mixed solution and washing"
+                        ]
+                    ],
+                    "paper_ids": [
+                        780,
+                        799,
+                        805,
+                        822,
+                        851,
+                        904,
+                        922,
+                        941,
+                        958
+                    ]
+                }
+            ]
+        },
+        {
+            "label": "recycling_material_remanufacturing",
+            "description": "The stage of reprocessing recovered precious metals and graphite into new battery materials involves the recovery of precious metals from waste batteries and metal scrap, and the process of converting these into new battery materials. This process is a crucial part of recycling and is becoming increasingly important with the spread of electric vehicles and energy storage systems (ESS). Technically, it includes various methods such as the manufacturing of cathode active materials for lithium secondary batteries, lithium extraction, and recrystallization. For example, it encompasses techniques for extracting lithium carbonate from salt lake brine or forming core-shell structures of cathode materials like lithium-cobalt oxide. Additionally, innovative methods such as polymer synthesis for manufacturing lithium metal anodes or preparing lithium-silicon alloys/carbon composites are being developed. This reprocessing stage contributes to improving the electrical properties of materials and enhancing energy efficiency by recycling resources in an environmentally sustainable manner. Specifically, to maximize the performance of electric vehicle batteries, composite oxide precursors with nickel-manganese-cobalt structures can be used, thereby improving the capacity and lifespan of the batteries. This process is essential for increasing reusability and supporting the circular economy in the battery industry. However, this stage may be restricted by specific waste management and environmental regulations.",
+            "level": 1,
+            "source": "Initial",
+            "example_papers": [
+                [
+                    136,
+                    "Device for preparing silicon-carbon composite material by plasma, has silicon-carbon material processing mechanism that is fixedly mounted on outer surface of hollow sleeve and is provided to synchronously process prepared silicon-carbon material in real time"
+                ],
+                [
+                    143,
+                    "Producing cathode material by using waste fabric involves adding porous carbon into fluidized bed vapor deposition reactor, performing vapor deposition silicon reaction, introducing carbon source and inert gas for carbon coating reaction, cooling, depolymerizing, dispersing and sieving"
+                ],
+                [
+                    236,
+                    "High-efficiency chemical vapor deposition system used for preparing silicon-based cathode material, comprises rotary furnace connected with air inlet component, separator main body provided with recycling gas pipe, and waste gas pipes connected to post-processing device"
+                ],
+                [
+                    368,
+                    "Composite useful in negative electrode material for lithium ion battery comprises carbon-coated silicon nanoparticles"
+                ],
+                [
+                    766,
+                    "Preparation of cathode material for preparing lithium battery, involves discharging waste lithium-ion battery, disassembling waste graphite cathode sheet, cleaning, drying, heating obtained graphite, calcining, mixing with e.g. modified phenolic resin, stirring, filtering, drying, and carbonizing"
+                ],
+                [
+                    767,
+                    "Repairing and regenerating discarded lithium iron phosphate battery anode material comprises adding lithium iron phosphate battery anode material powder, carbon nanotube/graphene oxide/iron phosphate concentrate and cyclopyrrolidine to planetary ball mill, and performing high-temperature calcination"
+                ],
+                [
+                    772,
+                    "Method for regenerating positive electrode material of waste lithium-ion battery, involves coating slurry containing high-voltage lithium salt, conductive carbon material and adhesive on surface of battery diaphragm to obtain lithium-supplementing high-voltage diaphragm"
+                ],
+                [
+                    787,
+                    "Preparing sodium ion layered positive electrode material, comprises e.g. preparing sodium source and lithium-ion electric core recycling liquid into solution, mixing with sodium electric layered positive electrode material, filtering and drying mixed slurry and sintering precursor powder"
+                ],
+                [
+                    791,
+                    "System for storing lithium battery echelon utilization energy for electric appliance power supply and low power discharge fields, has monitoring mechanism detects voltage and service life parameter of waste lithium battery by voltage detection chip for real-time monitoring of state of battery"
+                ],
+                [
+                    793,
+                    "Method for selectively separating and regenerating graphite from waste battery black powder, involves slurring waste black powder of positive electrode active material by water to obtain slurry, blowing oxygen into slurry and performing first section modification treatment"
+                ]
+            ],
+            "paper_ids": [
+                136,
+                143,
+                236,
+                368,
+                766,
+                767,
+                772,
+                787,
+                791,
+                793,
+                797,
+                798,
+                802,
+                813,
+                815,
+                820,
+                825,
+                832,
+                834,
+                862,
+                863,
+                873,
+                891,
+                897,
+                912,
+                916,
+                919,
+                926,
+                927,
+                928,
+                929,
+                937,
+                939,
+                949,
+                951,
+                2180,
+                2225,
+                2936,
+                3075,
+                3258,
+                3460,
+                3626
+            ],
+            "children": [
+                {
+                    "label": "recycling_cathode_material_remanufacturing",
+                    "description": "The technology of remanufacturing retrieved metals into cathode active materials such as NCM and LFP through precursor synthesis and lithiation processes describes the process of recovering precious metals from waste batteries and metal scrap for use in the manufacture of new batteries. The main objective of this technology is to enhance the sustainability of the supply chain through resource recycling and to effectively produce cathode active materials required for electric vehicles and energy storage systems (ESS). Various patented technologies include methods to control optimal particle size and composition through the grinding and mixing of lithium compounds, nickel compounds, manganese compounds, and cobalt compounds during the manufacturing process of cathode active materials for lithium-ion batteries. For instance, methods such as modifying the surface of cathode active materials with nano alumina to enhance electrochemical performance, or producing lithium composite oxide precursors utilizing the core-shell structure of nickel-manganese hydroxide are included. These technologies contribute to maximizing the energy density and cycle life of batteries. Moreover, they focus on reducing the impurity content through lithium extraction and recrystallization processes, thereby securing a more pure lithium source. Such technologies play a critical role throughout the entire recycling and material reprocessing stages and contribute to promoting a circular economy for resources in the long term. This technology encompasses advanced processes aiming to maximize battery performance, including high-temperature heat treatment and various chemical treatments in addition to precursor synthesis and lithiation processes. It aims for sustainable battery manufacturing through various approaches that enhance stability and efficiency in the recycling process.",
+                    "level": 2,
+                    "source": "Initial",
+                    "example_papers": [
+                        [
+                            143,
+                            "Producing cathode material by using waste fabric involves adding porous carbon into fluidized bed vapor deposition reactor, performing vapor deposition silicon reaction, introducing carbon source and inert gas for carbon coating reaction, cooling, depolymerizing, dispersing and sieving"
+                        ],
+                        [
+                            236,
+                            "High-efficiency chemical vapor deposition system used for preparing silicon-based cathode material, comprises rotary furnace connected with air inlet component, separator main body provided with recycling gas pipe, and waste gas pipes connected to post-processing device"
+                        ],
+                        [
+                            766,
+                            "Preparation of cathode material for preparing lithium battery, involves discharging waste lithium-ion battery, disassembling waste graphite cathode sheet, cleaning, drying, heating obtained graphite, calcining, mixing with e.g. modified phenolic resin, stirring, filtering, drying, and carbonizing"
+                        ],
+                        [
+                            772,
+                            "Method for regenerating positive electrode material of waste lithium-ion battery, involves coating slurry containing high-voltage lithium salt, conductive carbon material and adhesive on surface of battery diaphragm to obtain lithium-supplementing high-voltage diaphragm"
+                        ],
+                        [
+                            787,
+                            "Preparing sodium ion layered positive electrode material, comprises e.g. preparing sodium source and lithium-ion electric core recycling liquid into solution, mixing with sodium electric layered positive electrode material, filtering and drying mixed slurry and sintering precursor powder"
+                        ],
+                        [
+                            891,
+                            "Directly regenerating positive electrode material used in waste lithium iron phosphate battery, comprises e.g. adding waste lithium iron phosphate black powder in eutectic solvent, soaking heat treated solid-liquid mixture by de-ionized water, filtering, dehydrating filtrate, and drying filter cake"
+                        ],
+                        [
+                            919,
+                            "Lithium recycling device of waste lithium iron phosphate battery positive electrode material, comprises clamping mechanism and recycling mechanism arranged along feeding direction, and pressing rod movably passes through clamping seat and propped against pressing seat block"
+                        ],
+                        [
+                            926,
+                            "Method for recovering positive electrode material of manganese-iron-lithium phosphate battery used in e.g. camera, involves placing waste battery in chamber, mixing magnesium oxide and ammonium sulfate, separating product e.g. intermediate and lithium sulfate, and converting in plasma"
+                        ],
+                        [
+                            937,
+                            "Fine separation method for full component of waste lithium ion battery, comprises cutting shell of waste lithium ion battery, collecting volatile organic component, taking cathode powder as heat treatment auxiliary material, performing heat treatment and coordinated denitration, and discharging"
+                        ],
+                        [
+                            939,
+                            "Regenerating cathode active material involves heat-treating waste anode including current collector and cathode active material layer coated on it in air, washing recovered cathode active material with water, and adding lithium precursor to washed cathode active material and annealing it in air"
+                        ]
+                    ],
+                    "paper_ids": [
+                        143,
+                        236,
+                        766,
+                        772,
+                        787,
+                        891,
+                        919,
+                        926,
+                        937,
+                        939,
+                        2225,
+                        2936,
+                        3075,
+                        3258,
+                        3626
+                    ]
+                },
+                {
+                    "label": "recycling_anode_material_remanufacturing",
+                    "description": "The technology for reusing graphite and silicon-based anode materials involves washing, classifying, and surface-modifying materials recovered from used batteries for the purpose of recycling them into new battery manufacturing. This technology has developed in response to the increasing importance of recycling used batteries due to the proliferation of electric vehicles and energy storage systems (ESS), and it primarily consists of the steps of washing, classification, and surface modification. Relevant patents describe methodologies for restoring the electrochemical properties of graphite and silicon particles, particularly emphasizing particle size control and impurity removal techniques. For example, in the case of silicon-graphite composites, methods are proposed to enhance electrical conductivity and cycle life through high-temperature heating and chemical surface modification. Additionally, this technology is closely related to the preprocessing and post-processing stages for recovering valuable metals from used batteries, aiming to achieve optimal performance through particle size adjustment and securing electrochemical properties. Such technological applications contribute to the sustainable development of the battery industry and play a crucial role in minimizing environmental impact. However, the performance of this technology can vary depending on specific chemical additives or process conditions, making the development of optimized processes essential.",
+                    "level": 2,
+                    "source": "Initial",
+                    "example_papers": [
+                        [
+                            136,
+                            "Device for preparing silicon-carbon composite material by plasma, has silicon-carbon material processing mechanism that is fixedly mounted on outer surface of hollow sleeve and is provided to synchronously process prepared silicon-carbon material in real time"
+                        ],
+                        [
+                            368,
+                            "Composite useful in negative electrode material for lithium ion battery comprises carbon-coated silicon nanoparticles"
+                        ],
+                        [
+                            767,
+                            "Repairing and regenerating discarded lithium iron phosphate battery anode material comprises adding lithium iron phosphate battery anode material powder, carbon nanotube/graphene oxide/iron phosphate concentrate and cyclopyrrolidine to planetary ball mill, and performing high-temperature calcination"
+                        ],
+                        [
+                            793,
+                            "Method for selectively separating and regenerating graphite from waste battery black powder, involves slurring waste black powder of positive electrode active material by water to obtain slurry, blowing oxygen into slurry and performing first section modification treatment"
+                        ],
+                        [
+                            797,
+                            "Recycling and regenerating iron phosphate for lithium battery from waste lithium battery anode iron phosphate lithium, comprises taking proper amount of Sodium persulfate to dissolve in deionized water, adding proper amount of Lithium iron phosphate sample, stirring, filtering, and drying"
+                        ],
+                        [
+                            798,
+                            "Device for removing deep impurity from waste graphite negative electrode of retired battery, has impurity removing kettle whose bottom center is rotatably connected with rotating shaft, and sealing cover whose top part is provided with driving motor for driving rotating shaft to rotate"
+                        ],
+                        [
+                            813,
+                            "Method for regenerating graphite material by plasma in battery, involves heating and processing graphite negative electrode of waste battery by using plasma under inert atmosphere conditions, and cooling to obtain regenerated graphite material"
+                        ],
+                        [
+                            815,
+                            "Integrally treating material in waste battery by full chain comprises e.g. grafting on anode pole piece in waste battery, cross-linking diaphragm and anode pole adhesive, swelling grafted material, separating anode current collector from anode active material bonded with membrane"
+                        ],
+                        [
+                            820,
+                            "Method for recycling graphite material in retired battery involves adding acid and hydrogen peroxide to lithium battery black powder for dipping, dispersing with water, oscillating and sieving, adding metal complexing agent, performing gas phase digestion, carbonizing, and demagnetizing"
+                        ],
+                        [
+                            832,
+                            "Regeneration method for graphite negative electrode of lithium ion battery for vehicle, involves mixing the carbon source and modified primary graphite powder, calcining in nitrogen atmosphere, and then lowering to room temperature to obtain regenerated graphite material"
+                        ]
+                    ],
+                    "paper_ids": [
+                        136,
+                        368,
+                        767,
+                        793,
+                        797,
+                        798,
+                        813,
+                        815,
+                        820,
+                        832,
+                        834,
+                        862,
+                        897,
+                        912,
+                        916,
+                        927,
+                        928,
+                        937,
+                        949,
+                        951,
+                        2180,
+                        3460
+                    ],
+                    "children": [
+                        {
+                            "label": "graphite_material_recycling",
+                            "description": "This cluster focuses on the recycling techniques and methods specifically aimed at regenerating and reusing graphite materials from used batteries.",
+                            "level": 3,
+                            "source": "depth",
+                            "example_papers": [
+                                [
+                                    793,
+                                    "Method for selectively separating and regenerating graphite from waste battery black powder, involves slurring waste black powder of positive electrode active material by water to obtain slurry, blowing oxygen into slurry and performing first section modification treatment"
+                                ],
+                                [
+                                    798,
+                                    "Device for removing deep impurity from waste graphite negative electrode of retired battery, has impurity removing kettle whose bottom center is rotatably connected with rotating shaft, and sealing cover whose top part is provided with driving motor for driving rotating shaft to rotate"
+                                ],
+                                [
+                                    813,
+                                    "Method for regenerating graphite material by plasma in battery, involves heating and processing graphite negative electrode of waste battery by using plasma under inert atmosphere conditions, and cooling to obtain regenerated graphite material"
+                                ],
+                                [
+                                    820,
+                                    "Method for recycling graphite material in retired battery involves adding acid and hydrogen peroxide to lithium battery black powder for dipping, dispersing with water, oscillating and sieving, adding metal complexing agent, performing gas phase digestion, carbonizing, and demagnetizing"
+                                ],
+                                [
+                                    832,
+                                    "Regeneration method for graphite negative electrode of lithium ion battery for vehicle, involves mixing the carbon source and modified primary graphite powder, calcining in nitrogen atmosphere, and then lowering to room temperature to obtain regenerated graphite material"
+                                ],
+                                [
+                                    834,
+                                    "Fast regeneration device for waste lithium-ion battery graphite negative electrode material, has feeding groove and storage groove are vertical to horizontal plane, heating body has conductive film, which is tightly covered on inner surface of metal middle layer"
+                                ],
+                                [
+                                    3460,
+                                    "Preparing artificial graphite material, involves pre-processing coal tar pitch coke, performing high-temperature carbonization treatment on composite precursor, mixing with liquid phase coating agent, and graphitizing carbonized precursor"
+                                ]
+                            ],
+                            "paper_ids": [
+                                793,
+                                798,
+                                813,
+                                820,
+                                832,
+                                834,
+                                3460
+                            ]
+                        },
+                        {
+                            "label": "lithium_iron_phosphate_anode_material_recycling",
+                            "description": "This cluster encompasses the recycling processes and methodologies related to lithium iron phosphate anode materials, focusing on their regeneration and reuse.",
+                            "level": 3,
+                            "source": "depth",
+                            "example_papers": [
+                                [
+                                    767,
+                                    "Repairing and regenerating discarded lithium iron phosphate battery anode material comprises adding lithium iron phosphate battery anode material powder, carbon nanotube/graphene oxide/iron phosphate concentrate and cyclopyrrolidine to planetary ball mill, and performing high-temperature calcination"
+                                ],
+                                [
+                                    797,
+                                    "Recycling and regenerating iron phosphate for lithium battery from waste lithium battery anode iron phosphate lithium, comprises taking proper amount of Sodium persulfate to dissolve in deionized water, adding proper amount of Lithium iron phosphate sample, stirring, filtering, and drying"
+                                ],
+                                [
+                                    897,
+                                    "Resource recycling of waste lithium iron phosphate battery useful in preparing lithium iron phosphate battery, comprises crushing waste lithium iron phosphate waste in waste lithium iron phosphate battery, mixing waste powder with organic solvent and water, layering, and separating"
+                                ],
+                                [
+                                    916,
+                                    "Recycle and regeneration of anode material used for lithium iron phosphate battery, involves obtaining lithium iron phosphate powder using waste battery, adding lithium source and yttrium vanadate, adding carbon source under stirring and autothermally evaporating to obtain precursor, and sintering"
+                                ],
+                                [
+                                    927,
+                                    "Recycling automobile shredder residue fine fragments, comprises e.g. mixing first anode piece of used lithium-ion battery and first ASR fine fragments evenly, heating and reacting, decomposing binder in first anode sheet, cooling taking second anode sheet, cleaning and drying, and recycling"
+                                ],
+                                [
+                                    928,
+                                    "Resource utilizing of waste lithium iron phosphate anode plate comprises feeding shredded and low-temperature pretreated aluminum foil, transporting sintered lithium iron phosphate cathode material, mixing crushed lithium iron phosphate anode material, demagnetizing, and packaging"
+                                ],
+                                [
+                                    949,
+                                    "Method for repairing and regenerating anode material of waste lithium iron phosphate battery in resource recovery of waste battery, involves mixing lithium source, reducing monomer, and solvent for lithium replenishment, stirring and reacting at normal temperature, and filtering reaction product"
+                                ]
+                            ],
+                            "paper_ids": [
+                                767,
+                                797,
+                                897,
+                                916,
+                                927,
+                                928,
+                                949
+                            ]
+                        },
+                        {
+                            "label": "ternary_anode_material_recycling",
+                            "description": "This cluster highlights the recycling strategies for ternary anode materials, focusing on nickel, manganese, and cobalt oxide compositions.",
+                            "level": 3,
+                            "source": "depth",
+                            "example_papers": [
+                                [
+                                    862,
+                                    "Regeneration of high-nickel ternary anode material e.g. lithium-nickel-cobalt-manganese oxide used in energy vehicle, involves sieving ternary anode material disassembled from disabled lithium-ion battery, activating, ball-milling, dispersing processed material in hydrothermal solution, and reacting"
+                                ],
+                                [
+                                    912,
+                                    "Directly regenerating nickel manganese cobalt oxide anode active material by ternary molten salt comprises recycling waste NCM material in anode pole piece, mixing waste NCM material with nickel , manganese and cobalt sources, adding ternary molten salt, sintering and grinding"
+                                ],
+                                [
+                                    951,
+                                    "Repairing and recycling molten salt of waste ternary anode material comprises mixing precursor powder with molten salt, nickel source, manganese source and cobalt source, crushing anode material, washing by water and drying, and calcining, grinding and sieving in oxidizing atmosphere"
+                                ]
+                            ],
+                            "paper_ids": [
+                                862,
+                                912,
+                                951
+                            ]
+                        },
+                        {
+                            "label": "fine_separation_of_anode_materials",
+                            "description": "This cluster is dedicated to the techniques and processes involved in the fine separation of various anode materials for recycling purposes.",
+                            "level": 3,
+                            "source": "depth",
+                            "example_papers": [
+                                [
+                                    815,
+                                    "Integrally treating material in waste battery by full chain comprises e.g. grafting on anode pole piece in waste battery, cross-linking diaphragm and anode pole adhesive, swelling grafted material, separating anode current collector from anode active material bonded with membrane"
+                                ],
+                                [
+                                    937,
+                                    "Fine separation method for full component of waste lithium ion battery, comprises cutting shell of waste lithium ion battery, collecting volatile organic component, taking cathode powder as heat treatment auxiliary material, performing heat treatment and coordinated denitration, and discharging"
+                                ]
+                            ],
+                            "paper_ids": [
+                                815,
+                                937
+                            ]
+                        },
+                        {
+                            "label": "carbon-coated_silicon_anode_material_production",
+                            "description": "This cluster focuses on the production and recycling techniques specifically related to carbon-coated silicon anode materials.",
+                            "level": 3,
+                            "source": "depth",
+                            "example_papers": [
+                                [
+                                    136,
+                                    "Device for preparing silicon-carbon composite material by plasma, has silicon-carbon material processing mechanism that is fixedly mounted on outer surface of hollow sleeve and is provided to synchronously process prepared silicon-carbon material in real time"
+                                ],
+                                [
+                                    368,
+                                    "Composite useful in negative electrode material for lithium ion battery comprises carbon-coated silicon nanoparticles"
+                                ]
+                            ],
+                            "paper_ids": [
+                                136,
+                                368
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "label": "recycling_materials_remanufacturing_other_industries",
+                    "description": "The technology for recycling recovered metals and carbon materials into industries outside of batteries (such as alloys, catalysts, electronic materials, and construction materials) is a process that efficiently recycles valuable metals and carbon materials from waste batteries and metal scrap for new industrial applications. The goal of this technology is to enhance environmental sustainability through resource circulation, minimize the use of raw materials, and create economic value. Key technological applications include the manufacturing of cathode and anode materials for lithium-ion batteries, production of catalysts and electronic materials, and recycling of construction materials.",
+                    "level": 2,
+                    "source": "Initial",
+                    "example_papers": [
+                        [
+                            791,
+                            "System for storing lithium battery echelon utilization energy for electric appliance power supply and low power discharge fields, has monitoring mechanism detects voltage and service life parameter of waste lithium battery by voltage detection chip for real-time monitoring of state of battery"
+                        ],
+                        [
+                            802,
+                            "Method for preparing supported catalyst by waste lithium battery and attapulgite used for photo-catalytic reduction of carbon dioxide in pure water comprises dispersing attapulgite in modified acid solution, adding acidified attapulgite for microwave hydrothermal reaction, and centrifuging"
+                        ],
+                        [
+                            825,
+                            "Preparing active mesoporous carbon nano-material used for absorbing nickel-cobalt-manganese ion, comprises stirring mixture, heating for grinding and sieving, pyrolyzing material, washing product, placing unactivated material in crucible, and heating in oxygen atmosphere to finish activation process"
+                        ],
+                        [
+                            863,
+                            "Stripping agent for separating positive electrode active material from positive electrode current collector of waste lithium ion battery, comprises solvent component, that is used for swelling adhesive in positive electrode of waste lithium ion battery so as to reduce overflow of gas"
+                        ],
+                        [
+                            873,
+                            "Preparing doped-porous-cobalt-based nanomaterial using waste lithium cobalt oxide battery used in solid waste recycling by recrystallizing nanomaterial and forming in hydrothermal reaction-high temperature phase change to form lithium-aluminum doped porous rod-shaped cobalt tetroxide nanoparticle"
+                        ],
+                        [
+                            929,
+                            "Pyrogenic recovery device for waste lithium-ion battery powder has vibration sieving mechanism for sieving and filtering lithium battery powder, and extruding agent discharging mechanism adds cosolvent when mixing lithium battery powder"
+                        ]
+                    ],
+                    "paper_ids": [
+                        791,
+                        802,
+                        825,
+                        863,
+                        873,
+                        929
+                    ]
+                }
+            ]
+        },
+        {
+            "label": "next_generation_recycling",
+            "description": "The new process, which reduces environmental load and increases efficiency compared to existing dry and wet methods, aims to efficiently recover valuable metals and materials from end-of-life products such as waste batteries. This is achieved through innovations in the entire recycling process. The process is divided into pre-treatment, post-treatment, and material remanufacturing stages, and the need for waste battery recycling is rapidly increasing, particularly with the proliferation of electric vehicles and energy storage systems (ESS). Related patents include methods for manufacturing active materials for lithium-ion battery cathodes, devices for extracting lithium from salt lakes, and technologies for generating lithium leachate through ion exchange reactors. For instance, a method involves mixing lithium compounds with nickel, manganese, and cobalt compounds and grinding them to manufacture cathode materials for lithium-ion batteries, which enhances battery performance. Additionally, a technology has been developed to recover lithium carbonate by mixing organic extractants and using back-extraction solutions and recrystallization processes for lithium extraction from salt lakes. These technologies contribute overall to reducing environmental burden, maximizing resource recovery efficiency, and providing sustainable energy storage solutions. However, this process may have limitations, such as the use of specific chemicals and maintaining product quality stability.",
+            "level": 1,
+            "source": "Initial",
+            "children": [
+                {
+                    "label": "next_generation_recycling",
+                    "description": "The new process, which reduces environmental burden and enhances efficiency compared to existing dry and wet recycling processes, represents an innovative transformation in the recycling industry. This process focuses on recycling resources such as waste batteries and metal scrap to recover valuable metals and materials, particularly due to the rapid increase in demand for waste battery recycling in line with the expansion of electric vehicles and energy storage systems (ESS). Related technological applications include zero-liquid discharge wet processes, low-temperature and low-pressure melting technologies, electrochemical metal recovery methods, and biological leaching technologies. For example, the electrochemical metal recovery technology is carried out through the grinding of mixtures containing lithium compounds and nickel-manganese-cobalt compounds for the manufacture of anode active materials for lithium-ion batteries. Additionally, this process involves the development of devices such as ion exchange reactors for the removal of impurities and the generation of lithium eluent solutions in the lithium recovery process of sodium-ion batteries. These technologies aim to minimize environmental impact, reduce energy consumption, and maximize resource recycling efficiency. However, existing high-temperature processes or methods using chemical solvents are excluded from the scope of this taxonomy.",
+                    "level": 2,
+                    "source": "Initial",
+                    "example_papers": [
+                        [
+                            862,
+                            "Regeneration of high-nickel ternary anode material e.g. lithium-nickel-cobalt-manganese oxide used in energy vehicle, involves sieving ternary anode material disassembled from disabled lithium-ion battery, activating, ball-milling, dispersing processed material in hydrothermal solution, and reacting"
+                        ],
+                        [
+                            911,
+                            "Waste battery processing device for uses in waste battery processing system using photo-thermal source, has shell is provided with reaction cavity and feeding port and discharging port connected with reaction cavity, and second cavity connected with first cavity"
+                        ]
+                    ],
+                    "paper_ids": [
+                        862,
+                        911
+                    ]
+                },
+                {
+                    "label": "next_generation_recycling_direct",
+                    "description": "The method of directly recycling electrode active materials is part of recycling, which recovers valuable metals and materials from waste batteries and metal scraps for reuse, primarily aiming for the efficient processing of waste batteries generated from electric vehicles and energy storage systems (ESS). This process includes restoring and reusing active materials through technologies like relithiation, solid-state synthesis, and hydrothermal synthesis, allowing for a reduction in processing time and costs by omitting the metal extraction stage.",
+                    "level": 2,
+                    "source": "Initial"
+                }
+            ]
+        }
+    ]
+}

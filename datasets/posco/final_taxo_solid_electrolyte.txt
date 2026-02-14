@@ -1,0 +1,558 @@
+Label: battery
+Dimension: solid_electrolyte
+Description: The electrolyte that conducts lithium ions in the solid state is a key material for solid-state batteries (SSB), as it enables ion movement within a solid lattice or amorphous structure, providing higher stability and safety compared to liquid electrolytes. This electrolyte influences the battery's efficiency and lifespan depending on various performance factors such as interfacial characteristics with electrodes, ionic conductivity, and mechanical stability. Relevant patents focus on the composition and structural diversity of solid electrolytes, including new oxide-based solid electrolytes, high ionic conductivity polymer electrolytes, and composite solid electrolyte films. In particular, lithium thioborate compositions and lithium nitride-based oxides play a crucial role in enhancing lithium ion conductivity. Furthermore, solid electrolyte systems combined with organic solvents maximize ionic conductivity while ensuring mechanical stability. Such technologies contribute to maximizing performance in various application fields related to the commercialization of solid-state batteries. However, the cost-effectiveness and scalability of solid electrolytes remain challenges to be addressed.
+Level: 0
+Source: Initial
+# of Papers: 460
+Example Papers: [(0, 'Electrochemical cell, e.g., solid-state battery, comprises solid-state electrolyte, anode, and interfacial layer between the solid-state electrolyte and the anode, where interfacial layer comprises lithium metal sulfide'), (3, 'Lithium cell used for lithium metal battery, comprises electrolyte material, cathode structure arranged on one side of electrolyte material, cathode structure including cathode electrode and cathode current collector, and anode structure arranged on opposite side of electrolyte material'), (10, 'Solid electrolyte material used for electrolyte of lithium-ion battery, comprises lithium, phosphorus and sulfur as constitutent element, and amounts of constitutent element satisfies specified relation')]
+----------------------------------------
+Children:
+     Label: solid_electrolyte_solid
+     Dimension: solid_electrolyte
+     Description: Inorganic and organic solid materials with lithium-ion conductivity are core materials for solid-state batteries (SSB), serving to conduct lithium ions in a solid state instead of using liquid electrolytes. These solid electrolytes can be subdivided into sulfide, oxide, polymer, and halide systems, each forming ion migration pathways within their specific crystalline or amorphous structures. Key technological applications include sintering, coating, and doping techniques focused on optimizing interfacial contact with electrodes, enhancing ionic conductivity, and increasing mechanical stability. For example, there are anode active materials that apply nano-alumina surface modification technology to enhance lithium metal absence and lithium-ion conductivity, maximizing the battery's performance. Additionally, technologies such as devices for efficiently extracting lithium ions and ion exchange reactors are specified in related patents. These technologies contribute to enhancing the overall performance of solid-state batteries by facilitating the movement of lithium ions and improving interactions with electrodes. However, these solid electrolytes may have limitations related to interfacial stability issues between the electrolyte and the electrodes, necessitating further research to address these challenges.
+     Level: 1
+     Source: Initial
+     # of Papers: 263
+     Example Papers: [(3, 'Lithium cell used for lithium metal battery, comprises electrolyte material, cathode structure arranged on one side of electrolyte material, cathode structure including cathode electrode and cathode current collector, and anode structure arranged on opposite side of electrolyte material'), (10, 'Solid electrolyte material used for electrolyte of lithium-ion battery, comprises lithium, phosphorus and sulfur as constitutent element, and amounts of constitutent element satisfies specified relation'), (15, 'Material used in anode of lithium battery cell, comprises lithium metal foil having lithium foil thickness and comprising lithium metal and crystalline defects containing lithium and other element chosen from hydrogen, oxygen and nitrogen')]
+     ----------------------------------------
+     Children:
+          Label: solid_electrolyte_single_phase
+          Dimension: solid_electrolyte
+          Description: A solid electrolyte composed of a single series material is a key component of solid-state batteries (SSB), designed to enable effective conduction of lithium ions in a solid state. This solid electrolyte focuses on optimizing interfacial characteristics with the electrodes, ionic conductivity, and mechanical stability by forming ionic transport pathways within crystalline or amorphous structures. Relevant patents address the development of various inorganic and organic solid materials with lithium-ion conductivity, particularly methods to improve ionic conduction pathways through solid electrolytes based on sulfides, oxides, polymers, and halides.
+          Level: 2
+          Source: Initial
+          # of Papers: 127
+          Example Papers: [(10, 'Solid electrolyte material used for electrolyte of lithium-ion battery, comprises lithium, phosphorus and sulfur as constitutent element, and amounts of constitutent element satisfies specified relation'), (69, 'Solid electrolyte layer for all-solid-state batteries, comprises a stabilized zirconia having a tetragonal crystal structure that containing a stabilized zirconia in the solid electrolyte layer with certain volume with cathode and anode'), (85, 'Solid electrolyte sheet used in all-solid-type lithium ion battery used for e.g. portable apparatus such as mobile phone, notebook personal computer has inorganic solid electrolyte material having lithium ion conductivity, as main component')]
+          ----------------------------------------
+          Children:
+               Label: solid_sulfide_electrolyte
+               Dimension: solid_electrolyte
+               Description: Sulfur (S) based lithium compounds are key materials for solid-state batteries (SSB), serving as electrolytes that effectively conduct lithium ions in solid form. This compound creates a three-dimensional continuous lithium ion conduction pathway within its crystal structure, achieving low interfacial resistance and high ionic conductivity through interparticle contact. Related patents propose various compositions and manufacturing methods to enhance the ionic conductivity of solid electrolytes. For instance, sintering and doping techniques are employed to improve the mechanical stability of the electrolyte, contributing to the optimization of interfacial properties with the electrodes. Additionally, polymer electrolyte compositions or various ionic conductive matrices are utilized to improve ionic conductivity. These technologies contribute to maximizing the performance of lithium-ion batteries and enhancing the efficiency of electrochemical devices. This classification does not include other ionic conductive solid electrolytes apart from sulfur-based lithium compounds, and comparisons or alternative technologies with these materials are excluded.
+               Level: 3
+               Source: Initial
+               # of Papers: 103
+               Example Papers: [(10, 'Solid electrolyte material used for electrolyte of lithium-ion battery, comprises lithium, phosphorus and sulfur as constitutent element, and amounts of constitutent element satisfies specified relation'), (123, 'Solid electrolyte glass used for solid electrolyte glass-ceramic, comprises alkali metal element(s), phosphorus element, sulfur element, and iodine, chlorine, bromine or fluorine, and has two mutually separated exothermic peaks'), (202, 'Sulfide solid electrolyte material, useful in lithium solid state battery such as car-mounted battery, comprises an ion conductor with an ortho-composition and lithium iodide')]
+               ----------------------------------------
+               Label: solid_electrolyte_solid_single_oxide
+               Dimension: solid_electrolyte
+               Description: Oxygen (O) based lithium compounds serve as electrolytes that provide lithium ion conductivity in solid states and are primarily used as key materials in solid-state batteries (SSB). This material is designed to allow lithium ions to migrate along the arrangement of oxygen ions within the crystal lattice, achieving a dense structure and stable conduction pathways through high-temperature sintering processes. Related patents propose various technical approaches to optimize the migration paths of lithium ions, improve interfacial properties with electrodes, and enhance mechanical stability. For example, methods for manufacturing active materials for the anodes of lithium-ion batteries include technologies for mixing and grinding lithium compounds with nickel, manganese, and cobalt compounds. Additionally, in lithium extraction devices, technologies for selectively absorbing and recovering lithium through ion exchange structures are being commercialized. These technologies focus on maximizing the performance of solid-state batteries, enhancing the ion conductivity of electrolytes, and optimizing interactions with electrodes. Exclusions include technologies using liquid electrolytes other than lithium ion movement within solid electrolytes and battery technologies unrelated to solid-state batteries.
+               Level: 3
+               Source: Initial
+               # of Papers: 10
+               Example Papers: [(69, 'Solid electrolyte layer for all-solid-state batteries, comprises a stabilized zirconia having a tetragonal crystal structure that containing a stabilized zirconia in the solid electrolyte layer with certain volume with cathode and anode'), (552, 'Solid electrolyte used for manufacturing all-solid-state battery, comprises sodium super ionic conductor-type crystal structure and complex of lithium-zirconium-phosphate in which portion of lithium and phosphorus are optionally substituted'), (574, 'Preparation of lithium aluminum titanium phosphate solid electrolyte by mixing titanium dioxide and aluminum oxide, binder and conductive agent, pressing into tablet, and assembling tablet as cathode and lithium as anode into battery')]
+               ----------------------------------------
+               Label: solid_electrolyte_solid_single_polymer_system
+               Dimension: solid_electrolyte
+               Description: The technology of uniformly dispersing lithium salts in an organic polymer matrix to facilitate the movement of lithium ions represents a significant innovation in the field of solid-state batteries (SSB). This technology focuses on maximizing ionic conductivity in the solid state, improving the interfacial characteristics with the electrodes, as well as ionic conductivity and mechanical stability. Related patents propose various solutions to optimize the conductivity of lithium ions, including surface modification techniques for active materials such as lithium metal anodes, lithium cobalt oxide, and nickel-manganese composites. These technologies form pathways for the movement of lithium ions within the solid electrolyte and optimize contact with the electrodes to enhance battery performance. Additionally, the manufacturing process of solid electrolytes places importance on the application of organic extractants and ion exchange resins, enabling the selective adsorption and desorption of lithium. These technologies lay the groundwork for the commercialization and performance improvement of solid-state batteries. Therefore, this taxonomy includes key concepts of solid electrolyte development aimed at further enhancing the performance of lithium-ion batteries.
+               Level: 3
+               Source: Initial
+               ----------------------------------------
+               Label: solid_electrolyte_solid_single_halide_based
+               Dimension: solid_electrolyte
+               Description: Halogen (Cl, Br, I, etc.) based lithium compounds serve as electrolytes that conduct lithium ions in solid state, utilized as key materials in solid-state batteries (SSBs). These compounds stabilize the conduction pathways of lithium ions through the arrangement of halogen ions in their crystalline structure, allowing for a wider electrochemical window and stable operation even in high-voltage environments. Related patents mention solid electrolytes composed of lithium, chlorine, oxygen, and various metals (e.g., zirconium, hafnium, tantalum, niobium), proposing new compositions for improving lithium-ion battery performance. Furthermore, innovative technologies such as gel electrolytes and polymer electrolytes with self-healing functionalities are integrated, exploring various combinations to optimize interfacial contact and ionic conductivity with electrodes. For example, high-nickel ternary cathode materials are optimized with halogen elements such as fluorine or chlorine to enhance electrochemical stability while maintaining high energy density. These technologies contribute to the commercialization of solid-state batteries and play a crucial role in maximizing the performance of electric vehicles and energy storage systems. This taxonomy focuses on halogen-based lithium compounds and excludes discussions on other lithium-ion conducting materials (e.g., sulfide-based, oxide-based, polymer-based, etc.).
+               Level: 3
+               Source: Initial
+               # of Papers: 4
+               Example Papers: [(563, 'Solid electrolyte used in electrode mixture, comprises elemental lithium, elemental phosphorus, elemental sulfur, and elemental chlorine, elemental bromine and/or elemental iodine, and has peak belonging to elemental fluorine in X-ray photoelectron spectroscopy surface analysis'), (600, 'Solid electrolyte for electrolyte solutions used in many liquid-based batteries, has crystal phase whose crystallite size has aldirodite-type crystal structure is in specific range and X-ray diffraction pattern is measured by X-ray diffraction device'), (694, 'Solid electrolyte used for electrode mixture, electrode layer and battery, comprises lithium element, phosphorus element, sulfur element and element comprising halogen element')]
+               ----------------------------------------
+               Label: solid_electrolyte_solid_single_solid_electrolyte
+               Dimension: solid_electrolyte
+               Description: This classification of 'inorganic-organic composite electrolytes' includes electrolytes that conduct lithium ions in a solid state and particularly addresses a variety of composite electrolytes excluding sulfide-based, oxide-based, polymer-based, and halide-based materials. The primary purpose of these electrolytes is to maximize the performance of solid-state batteries (SSB), achieved through the optimization of ion conduction pathways, improvement of interfacial properties with electrodes, and enhancement of mechanical stability. Key technological applications involve the implementation of customized ion conduction pathways through specific crystal structures or nano-composite designs, which increase compatibility with various electrode materials. Examples covered in related patents include the optimization of inorganic and organic solid materials with lithium ion conductivity, the application of sintering and coating technologies, and the enhancement of ionic conductivity through doping techniques. Throughout this process, the surface modification of electrode active materials and the utilization of nano materials play crucial roles, with particular emphasis on interactions with electrode materials such as lithium cobalt oxide or nickel-manganese oxide. These electrolytes improve the overall safety and charging performance of solid-state batteries, thus opening up possibilities for applications in next-generation energy storage systems.
+               Level: 3
+               Source: Initial
+               # of Papers: 6
+               Example Papers: [(85, 'Solid electrolyte sheet used in all-solid-type lithium ion battery used for e.g. portable apparatus such as mobile phone, notebook personal computer has inorganic solid electrolyte material having lithium ion conductivity, as main component'), (577, 'Superconducting glass ceramic solid electrolyte used in full-solid-state lithium, comprises substrate which is superconducting type fast ionic conductor and glass powder'), (609, 'Solid electrolyte sheet for solid-state battery e.g. solid lithium ion state battery, has main portion that is provided with solid electrolyte, and transmittance of light at specific wavelength is in predetermined range')]
+               ----------------------------------------
+          ----------------------------------------
+          Label: solid_electrolyte_hybrid
+          Dimension: solid_electrolyte
+          Description: The composite solid electrolyte, which combines two or more different series materials to leverage the advantages of each, is a core technology of all-solid-state batteries (SSB), enabling efficient conduction of lithium ions. This composite solid electrolyte typically includes both inorganic and organic solid materials, optimizing the ion transport pathways within crystalline or amorphous structures. Relevant patents have proposed manufacturing methods for sulfide-based, oxide-based, and polymer-based electrolytes, utilizing sintering, coating, and doping techniques to improve interface characteristics with electrodes and enhance ionic conductivity. For example, a composite containing lithium cobalt oxide-based cathode active materials increases the efficiency of ionic conduction and improves the structural stability of electrode materials. Furthermore, the application of composite solid electrolytes plays a critical role not only in lithium-ion batteries but also in maximizing the performance of all-solid-state batteries. This technology ensures optimization of conduction pathways in electrodes and mechanical stability at high temperatures, establishing itself as an essential element for the commercialization of all-solid-state batteries. However, unlike traditional lithium-ion batteries that use liquid electrolytes, composite solid electrolytes may have limited ionic conductivity, necessitating ongoing research to overcome these limitations.
+          Level: 2
+          Source: Initial
+          ----------------------------------------
+          Children:
+               Label: solid_electrolyte_sulfide_composite
+               Dimension: solid_electrolyte
+               Description: The technology that combines sulfide materials with different crystal phases or compositions optimizes the contact structure between particles and enhances the continuity of conduction pathways, representing an innovative approach to electrolytes that conduct lithium ions in the solid state. This technology plays a crucial role in solid-state batteries (SSBs) by improving interfacial characteristics and ionic conductivity with the electrodes, thereby enhancing the overall performance of the batteries. The main applications include energy storage systems such as lithium-ion batteries, electric vehicles, and renewable energy systems, where sulfide-based solid electrolytes offer high ionic conductivity and mechanical stability. Relevant patents present methods for manufacturing composite solid electrolytes by combining different series of sulfide materials through sintering and coating technologies. For example, there is technology that applies sulfide electrolytes to lithium cobalt oxide-based anode active materials to maximize electrochemical performance. This innovation contributes to the commercialization of solid-state batteries and ensures long-term reliability through optimized conductivity pathway design. However, attention is needed as this technology may be limited to specific sulfide compositions and can only exhibit optimal performance under certain temperatures and conditions.
+               Level: 3
+               Source: Initial
+               ----------------------------------------
+               Label: solid_electrolyte_hybrid_sulfide_oxide
+               Dimension: solid_electrolyte
+               Description: This classification covers the development of solid electrolytes that combine the high conductivity of sulfides with the stability of oxides to suppress interfacial reactions in solid-state batteries (SSB), enhance moisture stability, and form composite interfacial structures. Solid electrolytes are key materials that conduct lithium ions, utilizing sintering, coating, and doping techniques to optimize ion transport pathways and improve interfacial contact with electrodes. In particular, complexes of sulfide and oxide provide high ionic conductivity and mechanical stability, contributing to maximizing the performance of solid-state batteries. For example, numerous patents have been registered for technologies that enhance ionic conductivity and strengthen resistance to moisture and temperature changes by mixing sulfides and oxides of specific compositions. These innovative approaches are also applied in the manufacturing of active electrode materials and the lithium extraction process, ensuring efficient conduction of lithium ions and stable charge-discharge cycles. Furthermore, composite electrolytes have the potential to accelerate the commercialization of solid-state batteries and contribute to advancements in next-generation battery technology. This classification primarily focuses on the electrolyte compositions based on sulfides and oxides, techniques for improving interfacial interactions with electrodes, and methodologies for securing both lithium ion conductivity and stability simultaneously.
+               Level: 3
+               Source: Initial
+               ----------------------------------------
+               Label: solid_electrolyte_hybrid_sulfide_polymer
+               Dimension: solid_electrolyte
+               Description: By dispersing sulfide particles in a polymer matrix, it simultaneously achieves inorganic conduction pathways and organic flexibility, enabling the manufacturing of thin films and large-area applications. This technology has established itself as a key material for solid-state electrolytes that conduct lithium ions in a solid state, particularly in all-solid-state batteries (SSB). Sulfide-based solid electrolytes provide excellent ionic conductivity and mechanical stability, contributing to the optimization of interfacial contact and conduction pathways with electrodes. In particular, the technologies covered in related patents include methodologies to improve conduction pathways and maximize electrode performance through sintering, coating, and doping of sulfide particles. For instance, in the manufacturing process of cathode active materials for lithium-ion batteries, various mixing and post-processing techniques are employed to enhance ionic conductivity. This composite solid electrolyte system increases the potential for large-area applications and is expected to find use in next-generation applications such as flexible electronic devices. This technology is significant for overcoming the disadvantages of liquid electrolytes and providing stability at high temperatures. Technologies excluded include systems using traditional liquid electrolytes and single-material-based electrolyte technologies.
+               Level: 3
+               Source: Initial
+               ----------------------------------------
+               Label: solid_electrolyte_hybrid_oxides
+               Dimension: solid_electrolyte
+               Description: The technology of mixing different oxide-based materials to simultaneously improve conductivity and mechanical strength through doping and changes in crystal structure focuses on developing electrolytes that conduct lithium ions in a solid state. This technology is a key element in enhancing the performance of next-generation energy storage devices, such as solid-state batteries (SSB). By primarily utilizing the characteristics of ion movement in solid lattices or amorphous structures, various inorganic and organic solid materials possessing lithium ion conductivity are mixed to optimize different conduction pathways and mechanical stability.
+               Level: 3
+               Source: Initial
+               ----------------------------------------
+               Label: solid_electrolyte_solid_hybrid_oxide_polymer
+               Dimension: solid_electrolyte
+               Description: The technology of incorporating oxide particles into a polymer matrix to enhance interfacial adhesion and processability while enabling low-temperature manufacturing serves as a core material for electrolytes that conduct lithium ions in the solid state, playing a significant role in the all-solid-state battery (SSB) field. This technology aims to achieve both high ionic conductivity and mechanical stability through solid materials with lithium-ion conductivity. In particular, the technical approach using composite materials of oxide-based and polymer-based components focuses on optimizing interfacial contact with the electrodes and improving conductivity through sintering and doping techniques. Various technologies are mentioned in related patents, including methods for manufacturing anode active materials for lithium secondary batteries and ionic exchange reactors for lithium extraction, all contributing to the enhancement of electrolyte performance and efficiency of the manufacturing process. For example, the combination of oxide-based electrode materials and polymer matrices can improve adhesion to the electrodes, maximizing the overall performance of the battery. A key feature of this technology is its capability for low-temperature manufacturing, which reduces energy consumption and minimizes environmental impact through environmentally friendly process design. However, this technology relies on specific material combinations and requires careful selection of materials while considering the physical properties and chemical reactivity of each component.
+               Level: 3
+               Source: Initial
+               ----------------------------------------
+               Label: solid_electrolyte_systems
+               Dimension: solid_electrolyte
+               Description: Through various combinations of halides, sulfides, oxides, and polymers, the technology that implements composite electrolytes optimized for specific battery structures or environmental conditions focuses on developing electrolytes that conduct lithium ions in solid state. These composite electrolytes are key materials for solid-state batteries (SSB), enabling ion movement within solid lattices or amorphous structures, thereby improving interfacial characteristics, ionic conductivity, and mechanical stability with electrodes. The applied technologies include sintering, coating, and doping techniques, which contribute to the formation of inorganic and organic solid materials with lithium-ion conductivity. Relevant patents present various technical applications such as methods for manufacturing cathode active materials in lithium secondary batteries, ion exchange reactors for lithium extraction, and polymer structures of lithium metal anodes. For example, the anode active materials in lithium-ion batteries include feedstocks with high electrical conductivity, such as natural spherical graphite, and can maximize electrode performance through specific chemical compositions. Additionally, for lithium metal batteries, technologies have been developed that use lithium-affine carbon microspheres to maintain high conductivity while ensuring mechanical stability. Therefore, research in this field aims for continuous innovations to enhance the efficiency and stability of solid-state batteries.
+               Level: 3
+               Source: Initial
+               ----------------------------------------
+          ----------------------------------------
+          Label: solid_electrolyte_polymer
+          Dimension: solid_electrolyte
+          Description: This cluster encompasses solid electrolytes that utilize polymer matrices to enhance ionic conductivity and mechanical properties in solid-state batteries.
+          Level: 2
+          Source: width
+          # of Papers: 15
+          Example Papers: [(3, 'Lithium cell used for lithium metal battery, comprises electrolyte material, cathode structure arranged on one side of electrolyte material, cathode structure including cathode electrode and cathode current collector, and anode structure arranged on opposite side of electrolyte material'), (185, 'Anti-dendritic crystal lithium metal cathode comprises active material layer and control layer arranged on active material layer and contacted with active material layer; where active material layer is lithium metal and/or lithium alloy layer; control layer is three-dimensional network structure'), (190, 'Silicon cathode material used as secondary battery in electric device, comprises silicon-based particle and rapid ion conductor, where silicon-based particle has porous structure, and rapid ion conductor is filled in pore canal of porous structure')]
+          ----------------------------------------
+          Label: solid_electrolyte_composite
+          Dimension: solid_electrolyte
+          Description: This cluster focuses on composite solid electrolytes that combine various materials to improve ionic conductivity and interfacial stability in solid-state batteries.
+          Level: 2
+          Source: width
+          # of Papers: 83
+          Example Papers: [(25, 'Composite particle used in electrode mixture for electrode layer of battery, comprises active material containing silicon element or tin element, and binder'), (62, 'Silicon-carbon composite cathode material useful in cathode plate for lithium-ion battery, comprises porous carbon, nano-silicon particles dispersed in pores of porous carbon, conductive nanomaterial, solid electrolyte material and carbon coating layer coating outer surface of porous carbon'), (76, 'Cathode used in solid-state battery, comprises cathode material distributed in three-dimensional network structure, and cathode protection layer located on at least one side surface of composite current collector')]
+          ----------------------------------------
+          Children:
+               Label: sulfide_composite_solid_electrolyte
+               Dimension: solid_electrolyte
+               Description: This cluster focuses on composite solid electrolytes that incorporate sulfide materials to enhance ionic conductivity and stability in solid-state batteries.
+               Level: 3
+               Source: depth
+               # of Papers: 52
+               Example Papers: [(82, 'Solid electrolyte coated silicon-carbon cathode material useful in all-solid-state battery, comprises e.g. silicon-carbon cathode material and solid electrolyte coating layer arranged on surface of silicon-carbon cathode material, and solid electrolyte coating layer comprises sulfide'), (105, 'Composite cathode material comprises base material layer, first coating layer and second coating layer, first coating layer located on surface of base material layer, and matrix material layer includes skeleton carbon material and nano silicon located in skeleton carbon material'), (190, 'Silicon cathode material used as secondary battery in electric device, comprises silicon-based particle and rapid ion conductor, where silicon-based particle has porous structure, and rapid ion conductor is filled in pore canal of porous structure')]
+               ----------------------------------------
+               Label: silicon-carbon_composite_solid_electrolyte
+               Dimension: solid_electrolyte
+               Description: This cluster encompasses composite solid electrolytes that combine silicon and carbon materials to improve performance in solid-state batteries.
+               Level: 3
+               Source: depth
+               # of Papers: 7
+               Example Papers: [(25, 'Composite particle used in electrode mixture for electrode layer of battery, comprises active material containing silicon element or tin element, and binder'), (62, 'Silicon-carbon composite cathode material useful in cathode plate for lithium-ion battery, comprises porous carbon, nano-silicon particles dispersed in pores of porous carbon, conductive nanomaterial, solid electrolyte material and carbon coating layer coating outer surface of porous carbon'), (82, 'Solid electrolyte coated silicon-carbon cathode material useful in all-solid-state battery, comprises e.g. silicon-carbon cathode material and solid electrolyte coating layer arranged on surface of silicon-carbon cathode material, and solid electrolyte coating layer comprises sulfide')]
+               ----------------------------------------
+               Label: lithium_phosphate_composite_solid_electrolyte
+               Dimension: solid_electrolyte
+               Description: This cluster focuses on composite solid electrolytes that utilize lithium phosphate materials to enhance ionic conductivity and battery performance.
+               Level: 3
+               Source: depth
+               # of Papers: 8
+               Example Papers: [(543, 'Composite solid electrolyte for use in all-solid-state lithium metal battery, comprises lithium-aluminum-germanium-phosphorus powder, polyaniline and lithium bistrifluoromethylsulfonylimide'), (562, 'All-solid-state secondary battery used as power source for portable electronic device, consists of sintered material having positive electrode layer, negative electrode layer, and solid electrolyte layer comprising main phase containing electrolyte and sub-phase containing boron-containing compound'), (583, 'Solid electrolyte used for lithium secondary battery, comprises lithium calcium zirconium phosphorus oxide based composite')]
+               ----------------------------------------
+               Label: functional_composite_solid_electrolyte
+               Dimension: solid_electrolyte
+               Description: This cluster covers composite solid electrolytes that integrate various functional materials to enhance their electrochemical properties.
+               Level: 3
+               Source: depth
+               # of Papers: 9
+               Example Papers: [(185, 'Anti-dendritic crystal lithium metal cathode comprises active material layer and control layer arranged on active material layer and contacted with active material layer; where active material layer is lithium metal and/or lithium alloy layer; control layer is three-dimensional network structure'), (540, 'Composite particles used for all-solid-state battery, comprise inorganic solid electrolyte as main component, and composite of organic polymer on surface'), (546, 'Solid electrolyte used for electrochemical cell, comprises inorganic particles and ionic bifunctional molecule')]
+               ----------------------------------------
+          ----------------------------------------
+          Label: solid_electrolyte_multilayer
+          Dimension: solid_electrolyte
+          Description: This cluster includes multilayer solid electrolytes designed to optimize ionic conductivity and stability through layered structures.
+          Level: 2
+          Source: width
+          # of Papers: 9
+          Example Papers: [(200, 'Anode composition used in lithium-based rechargeable battery, comprises first anode layer in operable contact with second anode layer, first anode layer and second anode layer each comprising anode active material, and binder, where second anode layer further comprises solid electrolyte material'), (436, 'Article, useful for preparing electrochemical cell, comprises electrode capable of cyclically plating and stripping of lithium metal and lithium ion conducting electrolyte'), (673, 'High-stability multilayer solid electrolyte for solid-state battery, comprises several layers of solid electrolyte units comprising solid electrolyte layer and spacer layer containing lithium hydroxide, lithium fluoride as raw material')]
+          ----------------------------------------
+          Label: solid_electrolyte_defect_engineered
+          Dimension: solid_electrolyte
+          Description: This cluster focuses on solid electrolytes that have been engineered to introduce defects to enhance ionic conductivity and performance.
+          Level: 2
+          Source: width
+          # of Papers: 1
+          Example Papers: [(15, 'Material used in anode of lithium battery cell, comprises lithium metal foil having lithium foil thickness and comprising lithium metal and crystalline defects containing lithium and other element chosen from hydrogen, oxygen and nitrogen')]
+          ----------------------------------------
+          Label: solid_electrolyte_core_shell
+          Dimension: solid_electrolyte
+          Description: This cluster encompasses core-shell solid electrolytes that leverage the unique properties of layered structures to enhance ionic transport.
+          Level: 2
+          Source: width
+          # of Papers: 11
+          Example Papers: [(564, 'Core-shell sulfide solid electrolyte comprises sulfuric acid electrolyte as core, and lithium halide compounds are coated on surface of sulfide solid electrolyte to form shell, where electrolyte ensures high lithium ion conductivity'), (602, 'Three-layer core-shell structure of sulfide solid electrolyte, comprises lithium-argyrodite solid electrolyte and lithium germanium phosphorus sulfide type solid electrolyte'), (606, 'Stable lithium sulfide solid electrolyte comprises core, argyodite sulfide surface coating, and lithium-phosphorus-sulfur composite material shell layer')]
+          ----------------------------------------
+     ----------------------------------------
+     Label: solid_electrolyte_hybrid
+     Dimension: solid_electrolyte
+     Description: The structure that combines solid electrolytes and liquid electrolytes to simultaneously secure the stability of solids and the high ionic conductivity of liquids is a key technology for solid-state batteries (SSB). This hybrid structure operates by either embedding liquid electrolytes in a polymer matrix or ceramic fillers, or by coating the surface of the solid electrolyte with a liquid electrolyte to reduce interfacial resistance. Such technology improves interfacial characteristics with electrodes, enhances ionic conductivity, and strengthens mechanical stability, thereby optimizing the performance of solid-state batteries. Relevant patents include methods for manufacturing cathode active materials for lithium secondary batteries, ion exchange reactors for lithium extraction, and production methods for lithium-silicon alloy/carbon composite materials. These technologies contribute to the development of composite electrolyte systems for efficient lithium ion conduction and provide an important foundation for the commercialization of solid-state batteries. The interaction between solid and liquid electrolytes and optimized interface design is essential for improving the safety and performance of solid-state batteries. The application of this technology is expected to have a significant impact on the advancement of high-performance battery systems such as electric vehicles. This technology focuses on the development of solid-state batteries using solid electrolytes and is distinct from traditional lithium-ion battery technologies that utilize liquid electrolytes.
+     Level: 1
+     Source: Initial
+     # of Papers: 88
+     Example Papers: [(277, 'Preparing gas-liquid mixed plasma one-step constructing artificial hybrid solid electrolyte layer modified lithium metal cathode used for modifying lithium metal cathode in battery field, involves placing metal lithium sheet in plasma device, and performing plasma reaction'), (1996, 'Electrode material modified based on ion/electron mixed conductive layer useful in battery device, comprises main body and ion/electron mixed conductive layer coated on surface of main body'), (3830, 'Composite metal lithium cathode material used for lithium metal battery, comprises lithium metal cathode and artificial solid electrolyte interface film, where artificial solid electrolyte interface film is hybrid lithium bismuthide/lithium fluoride artificial solid electrolyte interface film')]
+     ----------------------------------------
+     Label: solid_electrolyte_gel
+     Dimension: solid_electrolyte
+     Description: The technology that captures liquid electrolytes in a polymer network structure to form a quasi-solid state serves as a core material for all-solid-state batteries (SSBs) and provides an innovative electrolyte system that enhances flexibility and processability. The objective of this technology is to improve the interfacial properties with the electrodes, increase ionic conductivity, and strengthen mechanical stability. Related patents address various applications, including methods for producing anode active materials for lithium-ion batteries, lithium extraction devices, and lithium metal anode structures. For instance, the liquid electrolyte is responsible for the movement of ions within the polymer structure, while the polymer structure provides mechanical support and leakage prevention, aiming to maximize the battery's performance. Additionally, in the case of lithium metal anodes, a method has been proposed to enhance the utility of polymer materials and improve ionic conductivity through surface polymerization of the lithium layer. These technical characteristics are suitable for high-voltage and high-capacity ionic conductive battery systems, making them applicable to electric vehicles and energy storage systems. However, further research is needed to address the stability of the electrolyte and performance degradation issues in high-temperature environments.
+     Level: 1
+     Source: Initial
+     # of Papers: 4
+     Example Papers: [(3, 'Lithium cell used for lithium metal battery, comprises electrolyte material, cathode structure arranged on one side of electrolyte material, cathode structure including cathode electrode and cathode current collector, and anode structure arranged on opposite side of electrolyte material'), (1184, 'Lithium iron phosphate/gel electrolyte composite cathode material used for solid state lithium battery comprises current collector, and active material composition including lithium iron phosphate powder and conductive carbon black'), (1996, 'Electrode material modified based on ion/electron mixed conductive layer useful in battery device, comprises main body and ion/electron mixed conductive layer coated on surface of main body')]
+     ----------------------------------------
+     Label: solid_electrolyte_next_generation
+     Dimension: solid_electrolyte
+     Description: The new materials being developed to overcome the limitations of existing sulfide, oxide, and polymer systems are establishing themselves as key materials for solid-state batteries (SSB) as electrolytes that conduct lithium ions in a solid state. These new electrolytes include nanocomposite structures, ionic liquid-solid composites, and electrolytes with enhanced high-voltage stability, with goals to inhibit interfacial reactions, achieve ultra-high ionic conductivity, and respond to low and high-temperature environments. Related patents demonstrate various technical approaches to enhance lithium-ion conductivity, such as methods for producing cathode active materials for lithium-ion batteries, ion exchange reactors for lithium extraction, and preparation methods for lithium-silicon alloy/carbon composite materials. These technologies focus on enabling ion movement within solid lattices or amorphous structures to improve interfacial characteristics with electrodes and enhance ionic conductivity and mechanical stability. Additionally, innovative methods like the manufacture of surface-modified cathode active materials with nano-alumina contribute to maximizing ionic conductivity. These technologies aim to maximize the performance of solid-state batteries and develop high-performance electrolytes that can operate stably in various environments. However, these new materials are not yet at the commercialization stage and are still limited to research and development phases.
+     Level: 1
+     Source: Initial
+     # of Papers: 11
+     Example Papers: [(244, 'Negative electrode plate for bipolar pole piece, comprises first current collector comprising first side and second side opposite to each other, first active material layer and second active material layer arranged in sequence on first side away from first current collector'), (555, 'New sulfur-silver-germanium type sulfide solid electrolyte useful in solid-state lithium battery for electric vehicle'), (579, 'Aqueous-stable inorganic sulfide electrolyte useful in lithium secondary battery, comprises inorganic sulfide electrolyte material and hydrophobic layer covering surface of inorganic sulfide electrolyte material')]
+     ----------------------------------------
+     Label: solid_electrolyte_manufacturing_technologies
+     Dimension: solid_electrolyte
+     Description: The technologies for manufacturing, processing, and applying solid electrolytes to enhance their performance focus on optimizing the ionic conductivity and mechanical stability of solid electrolytes, which are key materials in solid-state batteries (SSB). This includes electrode-electrolyte interface coating, additives such as binders and dispersants, roll-to-roll thin film production, low-temperature sintering, and in-situ solidification techniques. For example, to prepare an 'in-situ gel electrolyte', a method involves mixing 1,3-dioxolane with succinonitrile and adding lithium salt for heat treatment. This technology improves the physicochemical properties of the electrolyte, enhancing the overall performance of the battery. Additionally, methods to directly cure the electrolyte inside the battery through the 'in-situ solidification' process are being developed, contributing to increased safety and lifespan of the batteries. Research is also being conducted to strengthen the physical properties of solid electrolytes by using various additives and binders to improve interface compatibility with electrodes and enhance conductivity. These technologies can optimize the electrode-electrolyte interface characteristics of solid electrolytes, increase the mechanical strength of the electrolytes, and secure thermal stability, thereby accelerating the commercialization of solid-state batteries. However, in this field, there is more focus on processing and design technologies rather than the properties of the electrolyte materials themselves, resulting in a development emphasis on manufacturing and processing technologies over changes in the chemical composition of the electrolyte.
+     Level: 1
+     Source: Initial
+     # of Papers: 94
+     Example Papers: [(10, 'Solid electrolyte material used for electrolyte of lithium-ion battery, comprises lithium, phosphorus and sulfur as constitutent element, and amounts of constitutent element satisfies specified relation'), (51, 'Preparing solid electrolyte silicon based modified cathode material useful in electrode pole piece of battery, involves e.g. uniformly dispersing silicon-carbon cathode, single-wall carbon nanotube and carbon source with solvent, and drying uniformly mixed and dispersed slurry in inert atmosphere'), (53, 'Preparing silicon-based cathode material useful as cathode sheet for all-solid-state battery i.e. lithium-ion battery, involves mixing silicon and lithium tetrafluoroborate in certain proportion to obtain mixture, and annealing the mixture at high temperature under the protection of inert gas')]
+     ----------------------------------------
+     Children:
+          Label: sulfide_solid_electrolyte_manufacturing
+          Dimension: solid_electrolyte
+          Description: This cluster focuses on the manufacturing techniques and processes specifically related to sulfide-based solid electrolytes, which are critical for enhancing ionic conductivity in solid-state batteries.
+          Level: 2
+          Source: depth
+          # of Papers: 48
+          Example Papers: [(10, 'Solid electrolyte material used for electrolyte of lithium-ion battery, comprises lithium, phosphorus and sulfur as constitutent element, and amounts of constitutent element satisfies specified relation'), (78, 'Lithium dispenser system for manufacturing battery electrode of lithium-based rechargeable battery, has conductive foil layer deposited onto solid-state electrolyte (SSE) layer through gravitational force on foil layer and surface energy between foil and SSE layers'), (112, 'Preparing sulfide all-solid-state battery silicon alloy cathode used in sulfide all-solid-state battery involves mixing metal powder, silicon powder and phosphorus powder and ball milling, coating cathode slurry on surface of current collector, and drying and cutting')]
+          ----------------------------------------
+          Children:
+               Label: lithium_sulfide_based_solid_electrolyte
+               Dimension: solid_electrolyte
+               Description: This cluster encompasses papers focused on lithium sulfide-based solid electrolytes, which are pivotal for enhancing ionic conductivity in solid-state batteries.
+               Level: 3
+               Source: depth
+               # of Papers: 24
+               Example Papers: [(10, 'Solid electrolyte material used for electrolyte of lithium-ion battery, comprises lithium, phosphorus and sulfur as constitutent element, and amounts of constitutent element satisfies specified relation'), (218, 'Manufacture of sulfide-type solid electrolyte used in battery for communication apparatus, involves reacting alkali sulfide metal and halogen in solvent'), (325, 'Manufacture of solid electrolyte e.g. crystallized solid electrolyte for manufacturing negative and positive electrode composite, involves mixing lithium compound and phosphorus sulfide containing tetraphosphorus nonasulfide')]
+               ----------------------------------------
+               Label: sulfide_based_solid_electrolyte_electrode_manufacturing
+               Dimension: solid_electrolyte
+               Description: This cluster includes papers discussing the manufacturing processes of electrodes that utilize sulfide-based solid electrolytes.
+               Level: 3
+               Source: depth
+               # of Papers: 7
+               Example Papers: [(78, 'Lithium dispenser system for manufacturing battery electrode of lithium-based rechargeable battery, has conductive foil layer deposited onto solid-state electrolyte (SSE) layer through gravitational force on foil layer and surface energy between foil and SSE layers'), (112, 'Preparing sulfide all-solid-state battery silicon alloy cathode used in sulfide all-solid-state battery involves mixing metal powder, silicon powder and phosphorus powder and ball milling, coating cathode slurry on surface of current collector, and drying and cutting'), (325, 'Manufacture of solid electrolyte e.g. crystallized solid electrolyte for manufacturing negative and positive electrode composite, involves mixing lithium compound and phosphorus sulfide containing tetraphosphorus nonasulfide')]
+               ----------------------------------------
+               Label: sulfide_glass_electrolyte_manufacturing
+               Dimension: solid_electrolyte
+               Description: This cluster focuses on the manufacturing techniques for sulfide glass electrolytes, which play a crucial role in solid-state battery technology.
+               Level: 3
+               Source: depth
+               # of Papers: 1
+               Example Papers: [(123, 'Solid electrolyte glass used for solid electrolyte glass-ceramic, comprises alkali metal element(s), phosphorus element, sulfur element, and iodine, chlorine, bromine or fluorine, and has two mutually separated exothermic peaks')]
+               ----------------------------------------
+               Label: phosphorus_doped_sulfide_solid_electrolyte
+               Dimension: solid_electrolyte
+               Description: This cluster covers research on phosphorus-doped sulfide solid electrolytes, enhancing their ionic conductivity and performance in batteries.
+               Level: 3
+               Source: depth
+               # of Papers: 2
+               Example Papers: [(218, 'Manufacture of sulfide-type solid electrolyte used in battery for communication apparatus, involves reacting alkali sulfide metal and halogen in solvent'), (601, 'Production of sulfide solid electrolyte used in battery, involves mixing raw material containing lithium and phosphorus atoms with poor solvent to obtain fluid, mixing with another fluid containing good solvent using in-line mixer to obtain precursor-containing solution and supplying to heat medium')]
+               ----------------------------------------
+               Label: sulfide_solid_electrolyte_composition
+               Dimension: solid_electrolyte
+               Description: This cluster includes studies on the compositional aspects of sulfide solid electrolytes, focusing on the materials that optimize their properties.
+               Level: 3
+               Source: depth
+               # of Papers: 24
+               Example Papers: [(10, 'Solid electrolyte material used for electrolyte of lithium-ion battery, comprises lithium, phosphorus and sulfur as constitutent element, and amounts of constitutent element satisfies specified relation'), (253, 'Manufacture of sulfide solid electrolyte used in lithium secondary battery for electronic devices, involves using lithium alkoxide and phosphorus sulfide, as raw materials'), (415, 'Manufacture of solid electrolyte used for lithium-ion secondary battery, involves contacting alkali metal sulfide, sulfur compounds chosen from e.g. silicon sulfide, germanium sulfide and boron sulfide, and halogen compound in solvent')]
+               ----------------------------------------
+          ----------------------------------------
+          Label: composite_solid_electrolyte_manufacturing
+          Dimension: solid_electrolyte
+          Description: This cluster encompasses the manufacturing processes for composite solid electrolytes which combine different materials to enhance performance in solid-state batteries.
+          Level: 2
+          Source: depth
+          # of Papers: 17
+          Example Papers: [(193, 'Preparing three-dimensional lithium metal composite pole piece used in lithium metal battery, involves mixing metal powder, lithium salt and solid electrolyte powder, grinding, placing mixed pressing sheet between metal lithium sheets, pressing mixed sheet into metal lithium sheets, folding, rolling'), (204, 'Method for preparing composite cathode of solid state battery involves compounding single side or double sides of lithium metal substrate and metal sheet, and thermally pressing to make lithium metal substrate and metal sheet contact to form lithium metal substrate modified by lithium alloy layer'), (327, 'Dual-face composite lithium belt manufacturing device, has electrode power supply unit connected to composite base, and cathode lithium belt supply part connected with cathode power supply that is matched with electric roller')]
+          ----------------------------------------
+          Children:
+               Label: lithium_metal_composite_pole_piece_manufacturing
+               Dimension: solid_electrolyte
+               Description: This cluster focuses on the manufacturing processes specific to composite pole pieces used in lithium metal batteries.
+               Level: 3
+               Source: depth
+               # of Papers: 3
+               Example Papers: [(193, 'Preparing three-dimensional lithium metal composite pole piece used in lithium metal battery, involves mixing metal powder, lithium salt and solid electrolyte powder, grinding, placing mixed pressing sheet between metal lithium sheets, pressing mixed sheet into metal lithium sheets, folding, rolling'), (2591, 'Preparing composite pole piece, comprises sintering mixed material containing solid electrolyte, spraying sintered powder material or slurry containing sintered powder material to positive pole piece or negative pole piece by electrostatic spraying so as to form cooperative layer'), (3373, 'Manufacturing composite pole piece used in lithium ion battery, involves forming carbon nano-material layer on surface of electrode base body by mechanical rolling manner, where thickness of lithium metal negative electrode is in specific range')]
+               ----------------------------------------
+               Label: lithium_metal_composite_cathode_manufacturing
+               Dimension: solid_electrolyte
+               Description: This cluster encompasses the techniques involved in manufacturing composite cathodes designed for lithium metal batteries.
+               Level: 3
+               Source: depth
+               # of Papers: 1
+               Example Papers: [(204, 'Method for preparing composite cathode of solid state battery involves compounding single side or double sides of lithium metal substrate and metal sheet, and thermally pressing to make lithium metal substrate and metal sheet contact to form lithium metal substrate modified by lithium alloy layer')]
+               ----------------------------------------
+               Label: dual-face_composite_lithium_belt_manufacturing
+               Dimension: solid_electrolyte
+               Description: This cluster covers the manufacturing methods for dual-face composite lithium belts utilized in battery applications.
+               Level: 3
+               Source: depth
+               # of Papers: 1
+               Example Papers: [(327, 'Dual-face composite lithium belt manufacturing device, has electrode power supply unit connected to composite base, and cathode lithium belt supply part connected with cathode power supply that is matched with electric roller')]
+               ----------------------------------------
+               Label: solid_electrolyte_sheet_manufacturing
+               Dimension: solid_electrolyte
+               Description: This cluster focuses on the production processes for solid electrolyte sheets used in solid-state batteries.
+               Level: 3
+               Source: depth
+               # of Papers: 7
+               Example Papers: [(533, 'Manufacturing method for solid electrolyte containing sheet, involves mixing inorganic solid electrolyte particles of bigger and smaller average particle diameter into respective binders'), (612, 'Method for manufacturing solid electrolyte layer, involves forming electrolyte layer using solid electrolyte composition, and forming solid electrolyte layer with respect to average length of organic filler'), (637, 'Ion electron conductor composite membrane comprises base film and coating material')]
+               ----------------------------------------
+               Label: sulfide_based_composite_solid_electrolyte_manufacturing
+               Dimension: solid_electrolyte
+               Description: This cluster encompasses the manufacturing techniques for sulfide-based composite solid electrolytes, enhancing ionic conductivity.
+               Level: 3
+               Source: depth
+               # of Papers: 6
+               Example Papers: [(533, 'Manufacturing method for solid electrolyte containing sheet, involves mixing inorganic solid electrolyte particles of bigger and smaller average particle diameter into respective binders'), (537, 'Manufacture of composite solid electrolyte used in battery, involves coating surface of sulfide-based solid electrolyte with coating material containing halogenated compound and aromatic compound, and heating precursor obtained'), (619, 'Composite sulfide electrolyte membrane used in all-solid-state battery, comprises base body, sulfide electrolyte bottom membrane and modified sulfide electrolyte membrane are overlapped, where modified sulfide electrolyte membrane includes two layer of glass fiber doped sulfide electrolyte membranes')]
+               ----------------------------------------
+          ----------------------------------------
+          Label: solid_electrolyte_membrane_manufacturing
+          Dimension: solid_electrolyte
+          Description: This cluster focuses on the technologies and methods for producing solid electrolyte membranes, which are essential components in solid-state batteries.
+          Level: 2
+          Source: depth
+          # of Papers: 5
+          Example Papers: [(274, 'Solid electrolyte membrane for lithium-ion secondary battery, is formed by dense crosslinkage of polymer filament into net-type three-dimensional structure, in which inorganic solid electrolyte is incorporated and distributed in structure'), (581, 'Method for treating solid electrolyte membrane core layer structure, involves providing solid electrolyte membrane, and forming electrode active material layer on solid electrolyte membrane, followed by predetermined pressing pressure'), (588, 'Preparing solid electrolyte membrane useful in preparation of all-solid-state battery comprises e.g. preparing binder solution including nitrile butadiene rubber binder and first solvent, and preparing second solvent having surface tension')]
+          ----------------------------------------
+          Label: polymer_solid_electrolyte_manufacturing
+          Dimension: solid_electrolyte
+          Description: This cluster covers manufacturing techniques related to polymer-based solid electrolytes, which are known for their flexibility and potential for enhanced ionic conductivity.
+          Level: 2
+          Source: depth
+          # of Papers: 5
+          Example Papers: [(129, 'Manufacturing anode electrode involves forming first lithium metal layer on first support and second lithium metal layer on second support, and pressing first lithium metal layer and second lithium metal layer into anode current collector to form anode electrode'), (216, 'Binder used for all-solid-state batteries, comprises copolymer of aromatic vinyl compound and conjugated diene compound'), (638, 'Dry solid electrolyte layer used for solid-state battery, comprises solid electrolyte and binder having preset fibrillation degree in dry solid electrolyte layer having preset peel strength from battery electrode')]
+          ----------------------------------------
+          Label: silicon_based_solid_electrolyte_manufacturing
+          Dimension: solid_electrolyte
+          Description: This cluster focuses on the manufacturing processes and techniques for silicon-based solid electrolytes, which are known for their high ionic conductivity and potential application in solid-state batteries.
+          Level: 2
+          Source: width
+          # of Papers: 5
+          Example Papers: [(51, 'Preparing solid electrolyte silicon based modified cathode material useful in electrode pole piece of battery, involves e.g. uniformly dispersing silicon-carbon cathode, single-wall carbon nanotube and carbon source with solvent, and drying uniformly mixed and dispersed slurry in inert atmosphere'), (53, 'Preparing silicon-based cathode material useful as cathode sheet for all-solid-state battery i.e. lithium-ion battery, involves mixing silicon and lithium tetrafluoroborate in certain proportion to obtain mixture, and annealing the mixture at high temperature under the protection of inert gas'), (161, 'Preparing silicon-based cathode all solid-state battery, involves mixing silicon based composite material-conductive agent powder material, assembling and sealing, padding insulating PEEK sheet, screwing down nut, moving out of glove box, and using torque spanner to screw down nut again')]
+          ----------------------------------------
+          Label: metallic_solid_electrolyte_manufacturing
+          Dimension: solid_electrolyte
+          Description: This cluster encompasses the techniques and methods for manufacturing metallic solid electrolytes, which are essential for enhancing conductivity in various solid-state applications.
+          Level: 2
+          Source: width
+          ----------------------------------------
+          Label: titanium_lithium_phosphate_electrolyte_manufacturing
+          Dimension: solid_electrolyte
+          Description: This cluster focuses on the manufacturing processes specific to titanium lithium phosphate solid electrolytes, which offer unique properties for solid-state battery applications.
+          Level: 2
+          Source: width
+          # of Papers: 1
+          Example Papers: [(599, 'Preparing pure-phase titanium lithium phosphate electrolyte, comprises wet ball milling lithium hydroxide monohydrate, titanium oxide, ammonium phosphate, aluminum oxide and polyol retarder to obtain mixed raw material, and sieving')]
+          ----------------------------------------
+          Label: lithium_phosphate_solid_electrolyte_manufacturing
+          Dimension: solid_electrolyte
+          Description: This cluster covers the manufacturing methods for lithium phosphate solid electrolytes, recognized for their stability and ionic conductivity in solid-state batteries.
+          Level: 2
+          Source: width
+          # of Papers: 10
+          Example Papers: [(299, 'Negative electrode layer of all-solid-state lithium ion secondary battery has lithium metal that is deposited on surface of spaces, and spaces contain connected space, and lithium metal has precipitated over all areas of surface'), (610, 'Making lithium phosphate-based solid electrolyte, involves preparing precursor solution including e.g. lithium and phosphate compounds, forming intermediate by performing hydrothermal reaction on the solution, and crystallizing intermediate'), (636, 'Manufacture of electrode material used in all-solid state battery, involves manufacturing solid electrolyte comprising metal phosphate compound, firing electrolyte, adjusting concentration of ammonia, and dissolving materials of electrolyte')]
+          ----------------------------------------
+          Label: sodium_ion_solid_electrolyte_manufacturing
+          Dimension: solid_electrolyte
+          Description: This cluster focuses on the techniques for manufacturing sodium-ion solid electrolytes, which are crucial for developing sustainable and cost-effective battery technologies.
+          Level: 2
+          Source: width
+          # of Papers: 2
+          Example Papers: [(664, 'Solid electrolyte sheet for, e.g. all-solid-state sodium ion secondary batteries, has preset thickness and flatness, and comprises sodium ion conducting crystal(s) chosen from beta-alumina and sodium superionic conductor crystal'), (722, 'Preparing sodium silicon oxynitride-type solid electrolyte aluminum-containing phosphate, by adding lithium salt to phosphoric acid solution for dissolving, adding aluminum hydroxide, adding metal-containing compound, drying and sintering')]
+          ----------------------------------------
+     ----------------------------------------
+     Label: solid_electrolyte_interface_layer
+     Dimension: solid_electrolyte
+     Description: This cluster encompasses technologies focused on enhancing the interface between solid electrolytes and electrodes to improve ionic conductivity and battery performance.
+     Level: 1
+     Source: width
+     # of Papers: 54
+     Example Papers: [(0, 'Electrochemical cell, e.g., solid-state battery, comprises solid-state electrolyte, anode, and interfacial layer between the solid-state electrolyte and the anode, where interfacial layer comprises lithium metal sulfide'), (15, 'Material used in anode of lithium battery cell, comprises lithium metal foil having lithium foil thickness and comprising lithium metal and crystalline defects containing lithium and other element chosen from hydrogen, oxygen and nitrogen'), (21, 'Production of silicon-carbon composite used as negative electrode active material in all-solid-state battery, involves supplying silicon particles into reactor, forming inorganic layer on silicon particles, forming carbon film on obtained composite, and removing portion of inorganic layer')]
+     ----------------------------------------
+     Children:
+          Label: artificial_solid_electrolyte_interface_layer
+          Dimension: solid_electrolyte
+          Description: This cluster focuses on artificial layers designed to enhance the performance of solid electrolyte interfaces in battery applications.
+          Level: 2
+          Source: depth
+          # of Papers: 9
+          Example Papers: [(21, 'Production of silicon-carbon composite used as negative electrode active material in all-solid-state battery, involves supplying silicon particles into reactor, forming inorganic layer on silicon particles, forming carbon film on obtained composite, and removing portion of inorganic layer'), (48, 'Negative electrode plate for lithium metal battery, comprises current collector comprising first and second side opposite to each other, first active material layer comprising metallic lithium and first artificial solid electrolyte interphase layer comprising lithium compound and metal lithium alloy'), (234, 'Preparing metal lithium cathode with dual protection of aluminum alloy and artificial solid electrolyte interphase involves in situ growing lithium alloy layer and fluorine-containing lithium salt dual protection layer on surface of lithium metal by electrochemical deposition, and cleaning')]
+          ----------------------------------------
+          Label: lithium_metal_interface_layer
+          Dimension: solid_electrolyte
+          Description: This cluster encompasses layers specifically engineered to optimize the interface between lithium metal and solid electrolytes for improved battery efficacy.
+          Level: 2
+          Source: depth
+          # of Papers: 12
+          Example Papers: [(0, 'Electrochemical cell, e.g., solid-state battery, comprises solid-state electrolyte, anode, and interfacial layer between the solid-state electrolyte and the anode, where interfacial layer comprises lithium metal sulfide'), (15, 'Material used in anode of lithium battery cell, comprises lithium metal foil having lithium foil thickness and comprising lithium metal and crystalline defects containing lithium and other element chosen from hydrogen, oxygen and nitrogen'), (44, 'Lithium metal electrode used in energy storage device, comprises metal lithium and artificial solid-liquid interface layer modified on surface of metal lithium, where composition of artificial solid-liquid interface layer comprises nitrogen element, and zirconium element')]
+          ----------------------------------------
+          Label: composite_solid_electrolyte_interface_layer
+          Dimension: solid_electrolyte
+          Description: This cluster includes layers that combine various materials to create composite interfaces for solid electrolytes, enhancing ionic conductivity and stability.
+          Level: 2
+          Source: depth
+          # of Papers: 13
+          Example Papers: [(204, 'Method for preparing composite cathode of solid state battery involves compounding single side or double sides of lithium metal substrate and metal sheet, and thermally pressing to make lithium metal substrate and metal sheet contact to form lithium metal substrate modified by lithium alloy layer'), (207, 'Composite interface layer useful in composite cathode of battery has lithium conducting buffer layer including e.g. oxide electrolyte, and three-dimensional carbon material and conductive guide layer including carbon powder, lithium-philic metal nano-material and second binder, which are laminated'), (272, 'Composite artificial solid electrolyte interface layer used for lithium ion battery, comprises halogen functionalized metal-organic framework material, nitrate, and polymer binder')]
+          ----------------------------------------
+          Label: polymer_solid_electrolyte_interface_layer
+          Dimension: solid_electrolyte
+          Description: This cluster focuses on the implementation of polymer-based materials in the construction of solid electrolyte interfaces for batteries.
+          Level: 2
+          Source: depth
+          # of Papers: 8
+          Example Papers: [(124, 'Alloying interface protection cathode used in lithium ion all-solid-state battery, comprises current collector, where current collector provided with metal lithium layer, lithium-philic material layer and polymer layer, and polymer layer includes polyvinyl carbonate and ion conductor'), (171, 'Preparing polymer solid electrolyte interface layer for lithium metal cathode modification useful in field of lithium-sodium-zinc ion battery, involves dissolving covalent organic framework graphene oxide material in dimethoxyethane solution, and stirring'), (529, 'Reactive polymer composite used for manufacturing electrode, comprises reactive functionalized polymer comprising main polymer chain with functionalization comprising one or more functional groups which reacts with metal electrode')]
+          ----------------------------------------
+          Label: surface_modification_solid_electrolyte_interface_layer
+          Dimension: solid_electrolyte
+          Description: This cluster covers techniques and strategies for modifying the surface of solid electrolytes to improve interface performance and longevity.
+          Level: 2
+          Source: depth
+          # of Papers: 9
+          Example Papers: [(1468, 'Ionic liquid treatment of garnet-type solid electrolyte and anode interface used for solid-state lithium ion battery, comprises assembling battery by anode electrolyte ceramic plate of anode, and applying ionic liquid on interface of anode and garnet solid electrolyte ceramic sheet'), (1582, 'Anode active material, comprises active material body and electrolyte coating layer (comprising lithium metal oxychloride compound) coated on surface of active material body'), (1713, 'Boronizing anode material interface of lithium battery, by depositing metal boride on surface of anode material of lithium battery by the magnetron sputtering technique, enriching interface of anode material of lithium battery with boron, and obtaining anode material of lithium battery')]
+          ----------------------------------------
+     ----------------------------------------
+     Label: solid_electrolyte_nanocomposite
+     Dimension: solid_electrolyte
+     Description: This cluster includes solid electrolyte systems that utilize nanocomposite structures to enhance ionic conductivity and mechanical stability.
+     Level: 1
+     Source: width
+     # of Papers: 14
+     Example Papers: [(62, 'Silicon-carbon composite cathode material useful in cathode plate for lithium-ion battery, comprises porous carbon, nano-silicon particles dispersed in pores of porous carbon, conductive nanomaterial, solid electrolyte material and carbon coating layer coating outer surface of porous carbon'), (121, 'Graphene-coated silicon nanoparticles comprise reduced graphene oxide/carbon shell coated on outer layer, silicon nanoparticle core, and cavity layer located between reduced graphene oxide/carbon shell and silicon nanoparticle core'), (506, 'Composite active particulate anode component for use in lithium ion batteries comprises a mixture of heterogeneous matrix comprising carbon phase intermixed with silicon nanoparticles, and pores, and lithium metal sulfide carried within the pores of heterogeneous matrix')]
+     ----------------------------------------
+     Label: solid_electrolyte_positive_active_material
+     Dimension: solid_electrolyte
+     Description: This cluster focuses on the development of solid electrolytes that incorporate positive active materials to optimize the performance of solid-state batteries.
+     Level: 1
+     Source: width
+     # of Papers: 53
+     Example Papers: [(188, 'Solid-state battery silicon-based composite cathode material comprises silicon inner core and composite coating layer coated on surface of silicon inner core, where composite coating layer orderly includes lithium silicate coating layer and sulfur-silver-germanium ore phase LPSX coating layer'), (261, 'Silicon-based composite material useful in technical field of secondary batteries, comprises e.g. carbon-containing substrate including porous carbon substrate and silicon-containing particles including nano-silicon particles'), (376, 'Active material used in electrode composition for all-solid lithium secondary battery, comprises matrix having multiple voids and containing amorphous carbon, and silicon-based material containing silicon or its alloy')]
+     ----------------------------------------
+     Children:
+          Label: lithium_complex_oxide_positive_active_material
+          Dimension: solid_electrolyte
+          Description: This cluster focuses on the research and development of lithium complex oxides as positive active materials in solid-state batteries.
+          Level: 2
+          Source: depth
+          # of Papers: 17
+          Example Papers: [(966, 'Positive electrode active material for battery comprises lithium composite oxide containing fluorine, chlorine, nitrogen, sulfur, bromine, and/or iodine, and covering material that covers surface of lithium composite oxide'), (1435, 'Positive electrode coating material used for an all-solid-state battery, is a polyanion oxide whose compound is lithium-phosphorus-oxide based compound'), (1573, 'Positive electrode active material for non-aqueous secondary battery comprises active material particle containing lithium complex oxide, and coating layer which coats the surface of active material particle')]
+          ----------------------------------------
+          Children:
+               Label: lithium_fluorine_doped_complex_oxide_positive_active_material
+               Dimension: solid_electrolyte
+               Description: This cluster focuses on lithium complex oxides doped with fluorine to enhance electrochemical properties for positive active materials.
+               Level: 3
+               Source: depth
+               # of Papers: 3
+               Example Papers: [(966, 'Positive electrode active material for battery comprises lithium composite oxide containing fluorine, chlorine, nitrogen, sulfur, bromine, and/or iodine, and covering material that covers surface of lithium composite oxide'), (2867, 'Producing positive electrode active material for all-solid-state batteries, by placing container comprising mixture of lithium oxide, fluoride and magnesium compounds in heating furnace, arranging fluoride outside container and heating'), (3111, 'Active material used in positive electrode mixture, comprises core material particle, coating layer arranged on surface of particle, and halogen element present on surface of material particle, and has at least one peak in preset wavelength')]
+               ----------------------------------------
+               Label: lithium_lanthanum_zirconium_oxide_positive_active_material
+               Dimension: solid_electrolyte
+               Description: This cluster includes lithium complex oxides composed of lanthanum and zirconium, designed for high-performance positive active materials.
+               Level: 3
+               Source: depth
+               # of Papers: 1
+               Example Papers: [(1573, 'Positive electrode active material for non-aqueous secondary battery comprises active material particle containing lithium complex oxide, and coating layer which coats the surface of active material particle')]
+               ----------------------------------------
+               Label: lithium_transition_metal_composite_oxide_with_coating
+               Dimension: solid_electrolyte
+               Description: This cluster encompasses lithium complex oxides featuring transition metals and protective coatings for enhanced stability and performance.
+               Level: 3
+               Source: depth
+               # of Papers: 7
+               Example Papers: [(1435, 'Positive electrode coating material used for an all-solid-state battery, is a polyanion oxide whose compound is lithium-phosphorus-oxide based compound'), (1952, 'Positive electrode active material for electrode used in storage battery element, such as all-solid-state battery, comprises active material particles containing lithium transition metal composite oxide, and coating layer comprising compound containing lithium, aluminum, silicon, and oxygen'), (2060, 'Preparing ternary lithium anode target material of thin film lithium battery used in all-solid-state thin film lithium battery, comprises adding adhesive in ball milling tank, taking sieved synthetic powder, pouring powder into vibrating mold, placing ternary lithium anode target blank, and cooling')]
+               ----------------------------------------
+               Label: lithium_nickel_cobalt_manganese_molybdenum_oxide
+               Dimension: solid_electrolyte
+               Description: This cluster focuses on the development of lithium complex oxides that incorporate nickel, cobalt, manganese, and molybdenum for advanced positive active materials.
+               Level: 3
+               Source: depth
+               # of Papers: 4
+               Example Papers: [(1647, 'Preparing high-nickel positive electrode material coated gap type oxygen ion conductor, comprises e.g. mixing nickel-cobalt-manganese, lithium hydroxide, and zirconium, calcining and mixing doped high-nickel positive electrode material and nano-gap oxygen ion conductor particles'), (2436, 'Positive electrode material used for positive electrode-solid-state battery used in electric automobile, comprises lithium-nickel-coablt-manganese-molybdenum'), (2763, 'Positive electrode active material for battery e.g. lithium-ion secondary battery, comprises lithium metal oxide compound including manganese, nickel, cobalt, gold and chlorine and having crystal structure belongs to specific space group')]
+               ----------------------------------------
+               Label: double_layer_coated_positive_electrode_material
+               Dimension: solid_electrolyte
+               Description: This cluster includes lithium complex oxides with a double-layer coating to improve electrochemical performance and stability.
+               Level: 3
+               Source: depth
+               # of Papers: 2
+               Example Papers: [(2402, 'Double-layer coated positive electrode material useful for preparing all-solid-state batteries, comprises positive electrode material main body e.g. lithium nickel manganese cobalt 811 and lithium nickel cobalt manganese oxide 622 and double-layer coating layer e.g. titanium dioxide and zirconium'), (2664, 'Preparing double-coated single crystal positive electrode material useful in solid-state battery material, comprises making first contact between single crystal positive electrode material and fast ion conductor, performing first heat treatment and performing second heat treatment')]
+               ----------------------------------------
+          ----------------------------------------
+          Label: sulfide_based_positive_electrode_active_material
+          Dimension: solid_electrolyte
+          Description: This cluster encompasses sulfide-based materials used as positive active electrode materials in solid-state battery applications.
+          Level: 2
+          Source: depth
+          # of Papers: 8
+          Example Papers: [(1452, 'Preparing positive electrode material layer for positive electrode sheet, involves mixing fiberizable polymer powder, coating modified positive electrode active material, sulfide solid electrolyte and conductive agent'), (1952, 'Positive electrode active material for electrode used in storage battery element, such as all-solid-state battery, comprises active material particles containing lithium transition metal composite oxide, and coating layer comprising compound containing lithium, aluminum, silicon, and oxygen'), (2119, 'Single-layer transition metal sulfide/graphene composite material used in a positive electrode material for an all-solid-state lithium metal battery, comprises reduced graphene oxide and transition metal sulfide, single-layer transition metal sulfide nanosheets are loaded on reduced graphene oxide')]
+          ----------------------------------------
+          Label: composite_positive_active_material
+          Dimension: solid_electrolyte
+          Description: This cluster includes various composite materials designed for use as positive active materials in solid-state batteries.
+          Level: 2
+          Source: depth
+          # of Papers: 30
+          Example Papers: [(188, 'Solid-state battery silicon-based composite cathode material comprises silicon inner core and composite coating layer coated on surface of silicon inner core, where composite coating layer orderly includes lithium silicate coating layer and sulfur-silver-germanium ore phase LPSX coating layer'), (261, 'Silicon-based composite material useful in technical field of secondary batteries, comprises e.g. carbon-containing substrate including porous carbon substrate and silicon-containing particles including nano-silicon particles'), (376, 'Active material used in electrode composition for all-solid lithium secondary battery, comprises matrix having multiple voids and containing amorphous carbon, and silicon-based material containing silicon or its alloy')]
+          ----------------------------------------
+          Children:
+               Label: silicon-based_composite_positive_active_material
+               Dimension: solid_electrolyte
+               Description: This cluster focuses on composite positive active materials that incorporate silicon-based components to enhance battery performance.
+               Level: 3
+               Source: depth
+               # of Papers: 4
+               Example Papers: [(188, 'Solid-state battery silicon-based composite cathode material comprises silicon inner core and composite coating layer coated on surface of silicon inner core, where composite coating layer orderly includes lithium silicate coating layer and sulfur-silver-germanium ore phase LPSX coating layer'), (261, 'Silicon-based composite material useful in technical field of secondary batteries, comprises e.g. carbon-containing substrate including porous carbon substrate and silicon-containing particles including nano-silicon particles'), (376, 'Active material used in electrode composition for all-solid lithium secondary battery, comprises matrix having multiple voids and containing amorphous carbon, and silicon-based material containing silicon or its alloy')]
+               ----------------------------------------
+               Label: sulfide_based_composite_positive_active_material
+               Dimension: solid_electrolyte
+               Description: This cluster encompasses composite positive active materials utilizing sulfide-based compositions for improved electrochemical properties.
+               Level: 3
+               Source: depth
+               # of Papers: 4
+               Example Papers: [(2119, 'Single-layer transition metal sulfide/graphene composite material used in a positive electrode material for an all-solid-state lithium metal battery, comprises reduced graphene oxide and transition metal sulfide, single-layer transition metal sulfide nanosheets are loaded on reduced graphene oxide'), (2200, 'Double-coated ternary positive electrode material used in sulfide solid-state lithium battery, comprises rigid oxide layer, and flexible polymer layer'), (2353, 'Composite positive electrode active material for sulfide all-solid-state battery, includes lithium metal oxide as positive electrode active material and covering layer covering portion of surface of positive electrode active material, and covering layer contains lithium element')]
+               ----------------------------------------
+               Label: composite_positive_electrode_active_material
+               Dimension: solid_electrolyte
+               Description: This cluster includes various composite materials specifically designed for use as positive electrode active materials in solid-state batteries.
+               Level: 3
+               Source: depth
+               # of Papers: 15
+               Example Papers: [(1895, 'Surface modified lithium-rich manganese-based anode material with multilayer core-shell structure used in all-solid-state battery comprises single crystal or polycrystalline lithium-rich manganese-based anode material, lithium gradient layer and lithium salt coating layer of lithium ion conductor'), (1997, 'Composite positive electrode active material of battery, has positive electrode active material and lithium-ion conducting oxide containing elemental boron and phosphorous on part of surface of positive electrode active material, which has solid electrolyte surface of lithium-ion conducting oxide'), (2092, 'Composite positive electrode material of solid electrolyte epitaxial coating in battery, comprises inner positive electrode active material and epitaxial layer coated on outside of inner positive electrode active material which is configurational entropy ultra-high nickel positive electrode material')]
+               ----------------------------------------
+               Label: coated_positive_electrode_active_material
+               Dimension: solid_electrolyte
+               Description: This cluster focuses on positive electrode active materials that have been enhanced through various coating techniques to improve performance.
+               Level: 3
+               Source: depth
+               # of Papers: 13
+               Example Papers: [(1065, 'Lithium lanthanum titanate/nano-sheet lithium cobalt oxide composite positive electrode material comprises nano-scale sheet lithium cobalt oxide and lithium lanthanum titanate solid electrolyte material coating layer coating the nano-scale sheet lithium cobalt oxide'), (1506, 'High voltage composite spinel coated positive electrode material useful in lithium ion battery comprises lithium cobaltate core having porous structure, spinel-type nickel lithium manganate intermediate layer, and solid electrolyte surface layer'), (1534, 'Positive electrode material of lithium-ion battery e.g. all-solid-state lithium-ion battery, comprises positive electrode material particles')]
+               ----------------------------------------
+          ----------------------------------------
+     ----------------------------------------
+     Label: solid_electrolyte_drying_technologies
+     Dimension: solid_electrolyte
+     Description: This cluster covers the technologies and methods related to drying solid electrolytes to enhance their performance and stability in solid-state batteries.
+     Level: 1
+     Source: width
+     # of Papers: 1
+     Example Papers: [(876, 'Method for controlling electrolyte drying waste lithium battery by using electronic device, involves collecting and processing data in process of drying electrolyte based on combination of multiple environment monitoring sensors in drying chamber to obtain corresponding monitoring data')]
+     ----------------------------------------
+     Label: solid_electrolyte_liquid
+     Dimension: solid_electrolyte
+     Description: This cluster includes research on the integration of liquid components with solid electrolytes to enhance ionic mobility and battery efficiency.
+     Level: 1
+     Source: width
+     # of Papers: 2
+     Example Papers: [(516, 'Lithium battery used in microelectronics, comprises cathode made of lithium containing material and having cathode thickness, anode further comprising lithium nucleation layer made of single crystal porous-silicon on top and electrically connected to metallic substrate non-reactive to lithium'), (2147, 'Electrochemical device used for electronic device, comprises anode plate and electrolyte, where electrolyte comprises ethylene carbonate, propylene carbonate, diethyl carbonate, ethyl propionate and propyl propionate')]
+     ----------------------------------------
+----------------------------------------

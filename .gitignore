@@ -1,0 +1,49 @@
+# Environment files
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# API keys and secrets
+*.key
+secrets.txt
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Large data files
+*.csv
+*.xlsx
+*.xls
+datasets/*.csv
+datasets/*.xlsx
+datasets/*.xls
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Large files
+*.zip
+*.tar.gz
+replace_secrets.txt
